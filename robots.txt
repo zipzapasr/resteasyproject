@@ -1,0 +1,14 @@
+
+User-agent: *
+Allow: /
+
+# Backend / non-public paths
+Disallow: /assets/inc/
+Disallow: /api/
+Disallow: /cache/
+Disallow: /includes/
+Disallow: /admin/
+Disallow: /data/
+
+Sitemap: https://resteasyservices.com.au/sitemap.xml
+Sitemap: https://resteasyservices.com.au/sitemap-blog

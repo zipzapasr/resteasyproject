@@ -1,0 +1,568 @@
+RewriteEngine On
+
+# Custom 404 page
+ErrorDocument 404 /404.php
+
+# Force HTTPS and remove WWW (skip local XAMPP / dev hosts)
+RewriteCond %{HTTP_HOST} !^localhost [NC]
+RewriteCond %{HTTP_HOST} !^127\.0\.0\.1 [NC]
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\.resteasyservices\.com\.au$ [NC]
+RewriteRule ^(.*)$ https://resteasyservices.com.au/$1 [R=301,L]
+
+# ---------------------------------------------------------------------------
+# Legacy URL redirects
+# IMPORTANT: These rules must stay BEFORE the generic .php-to-clean-URL rule.
+# ---------------------------------------------------------------------------
+Redirect 301 /cleaning-services-burwood/cleaning-services-keysborough https://resteasyservices.com.au/cleaning-services-keysborough
+Redirect 301 /cleaning-services-keysborough/cleaning-services-wheelers-hill https://resteasyservices.com.au/cleaning-services-wheelers-hill
+Redirect 301 /cleaning-services-somerville/airbnb-cleaning https://resteasyservices.com.au/airbnb-cleaning
+Redirect 301 /cleaning-services-toorak/reviews https://resteasyservices.com.au/reviews
+Redirect 301 /cleaning-services-vermont/window-cleaning https://resteasyservices.com.au/window-cleaning
+Redirect 301 /cleaning-services-toorak/blog https://resteasyservices.com.au/blog
+Redirect 301 /cleaning-services-keysborough/locksmith-services https://resteasyservices.com.au/locksmith-services
+Redirect 301 /cleaning-services-mornington/vacate-cleaning https://resteasyservices.com.au/vacate-cleaning
+Redirect 301 /cleaning-services-langwarrin/cleaning-services-patterson-lakes https://resteasyservices.com.au/cleaning-services-patterson-lakes
+Redirect 301 /cleaning-services-camberwell/blog https://resteasyservices.com.au/blog
+Redirect 301 /cleaning-services-burwood/linen-hire https://resteasyservices.com.au/linen-hire
+Redirect 301 /cleaning-services-toorak/cleaning-services-patterson-lakes https://resteasyservices.com.au/cleaning-services-patterson-lakes
+Redirect 301 /cleaning-services-vermont/blog https://resteasyservices.com.au/blog
+Redirect 301 /cleaning-services-mornington/cleaning-services-langwarrin https://resteasyservices.com.au/cleaning-services-langwarrin
+Redirect 301 /cleaning-services-mt-waverley/contact https://resteasyservices.com.au/contact
+Redirect 301 /cleaning-services-toorak/contact.php https://resteasyservices.com.au/contact
+Redirect 301 /cleaning-services-toorak/cleaning-services-mt-waverley https://resteasyservices.com.au/cleaning-services-mt-waverley
+Redirect 301 /cleaning-services-mornington/cleaning-services-brighton https://resteasyservices.com.au/cleaning-services-brighton
+Redirect 301 /cleaning-services-mornington/cleaning-services-carrum-downs https://resteasyservices.com.au/cleaning-services-carrum-downs
+Redirect 301 /cleaning-services-chelsea-heights/vacate-cleaning https://resteasyservices.com.au/vacate-cleaning
+Redirect 301 /cleaning-services-keysborough/cleaning-services-keysborough https://resteasyservices.com.au/cleaning-services-keysborough
+Redirect 301 /cleaning-services-toorak/cleaning-services-dromana https://resteasyservices.com.au/cleaning-services-dromana
+Redirect 301 /cleaning-services-dromana/carpet-cleaning https://resteasyservices.com.au/carpet-cleaning
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-donvale https://resteasyservices.com.au/cleaning-services-donvale
+Redirect 301 /cleaning-services-mt-waverley/termsandcondition https://resteasyservices.com.au/termsandcondition
+Redirect 301 /cleaning-services-patterson-lakes/ndis-cleaning-services https://resteasyservices.com.au/ndis-cleaning-services
+Redirect 301 /cleaning-services-toorak/cleaning-services-glen-waverley https://resteasyservices.com.au/cleaning-services-glen-waverley
+Redirect 301 /cleaning-services-chelsea-heights/house-cleaning https://resteasyservices.com.au/house-cleaning
+Redirect 301 /cleaning-services-vermont/cleaning-services-somerville https://resteasyservices.com.au/cleaning-services-somerville
+Redirect 301 /cleaning-services-chelsea-heights/contact https://resteasyservices.com.au/contact
+Redirect 301 /cleaning-services-chelsea-heights/ndis-cleaning-services https://resteasyservices.com.au/ndis-cleaning-services
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-rosebud https://resteasyservices.com.au/cleaning-services-rosebud
+Redirect 301 /cleaning-services-mt-waverley/house-maintenance https://resteasyservices.com.au/house-maintenance
+Redirect 301 /cleaning-services-burwood/cleaning-services-camberwell https://resteasyservices.com.au/cleaning-services-camberwell
+Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-mornington https://resteasyservices.com.au/cleaning-services-mornington
+Redirect 301 /cleaning-services-mornington/cleaning-services-wheelers-hill https://resteasyservices.com.au/cleaning-services-wheelers-hill
+Redirect 301 /cleaning-services-toorak/cleaning-services-wheelers-hill https://resteasyservices.com.au/cleaning-services-wheelers-hill
+Redirect 301 /cleaning-services-burwood/cleaning-services-carrum-downs https://resteasyservices.com.au/cleaning-services-carrum-downs
+Redirect 301 /cleaning-services-mornington/cleaning-services-donvale https://resteasyservices.com.au/cleaning-services-donvale
+Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-rosebud https://resteasyservices.com.au/cleaning-services-rosebud
+Redirect 301 /cleaning-services-mt-waverley/car-park-cleaning https://resteasyservices.com.au/car-park-cleaning
+Redirect 301 /cleaning-services-burwood/index.php https://resteasyservices.com.au/cleaning-services-burwood
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-frankston https://resteasyservices.com.au/cleaning-services-frankston
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-skye https://resteasyservices.com.au/cleaning-services-skye
+Redirect 301 /cleaning-services-patterson-lakes/garden-maintenance-services https://resteasyservices.com.au/garden-maintenance-services
+Redirect 301 /cleaning-services-chelsea-heights/areas-we-serve https://resteasyservices.com.au/cleaning-services-chelsea-heights
+Redirect 301 /cleaning-services-camberwell/cleaning-services-frankston https://resteasyservices.com.au/cleaning-services-frankston
+Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-chelsea-heights https://resteasyservices.com.au/cleaning-services-chelsea-heights
+Redirect 301 /cleaning-services-patterson-lakes/areas-we-serve https://resteasyservices.com.au/cleaning-services-patterson-lakes
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-keysborough https://resteasyservices.com.au/cleaning-services-keysborough
+Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-doncaster https://resteasyservices.com.au/cleaning-services-doncaster
+Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-burwood https://resteasyservices.com.au/cleaning-services-burwood
+Redirect 301 /cleaning-services-keysborough/cleaning-services-brighton https://resteasyservices.com.au/cleaning-services-brighton
+Redirect 301 /cleaning-services-keysborough/cleaning-services-skye https://resteasyservices.com.au/cleaning-services-skye
+Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-mt-waverley https://resteasyservices.com.au/cleaning-services-mt-waverley
+Redirect 301 /cleaning-services-patterson-lakes/index.php https://resteasyservices.com.au/cleaning-services-patterson-lakes
+Redirect 301 /cleaning-services-mornington/airbnb-cleaning https://resteasyservices.com.au/airbnb-cleaning
+Redirect 301 /cleaning-services-keysborough/vacate-cleaning https://resteasyservices.com.au/vacate-cleaning
+Redirect 301 /cleaning-services-chelsea-heights/blog https://resteasyservices.com.au/blog
+Redirect 301 /cleaning-services-keysborough/car-park-cleaning https://resteasyservices.com.au/car-park-cleaning
+Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-wheelers-hill https://resteasyservices.com.au/cleaning-services-wheelers-hill
+Redirect 301 /cleaning-services-burwood/cleaning-services-patterson-lakes https://resteasyservices.com.au/cleaning-services-patterson-lakes
+Redirect 301 /cleaning-services-burwood/blog https://resteasyservices.com.au/blog
+Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-boxhill https://resteasyservices.com.au/cleaning-services-boxhill
+Redirect 301 /cleaning-services-burwood/window-cleaning https://resteasyservices.com.au/window-cleaning
+Redirect 301 /cleaning-services-burwood/cleaning-services-boxhill https://resteasyservices.com.au/cleaning-services-boxhill
+Redirect 301 /cleaning-services-burwood/house-cleaning https://resteasyservices.com.au/house-cleaning
+Redirect 301 /cleaning-services-burwood/cleaning-services-glen-waverley https://resteasyservices.com.au/cleaning-services-glen-waverley
+Redirect 301 /cleaning-services-burwood/cleaning-services-mount-eliza https://resteasyservices.com.au/cleaning-services-mount-eliza
+Redirect 301 /cleaning-services-burwood/cleaning-services-doncaster https://resteasyservices.com.au/cleaning-services-doncaster
+Redirect 301 /cleaning-services-burwood/cleaning-services-skye https://resteasyservices.com.au/cleaning-services-skye
+Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-skye https://resteasyservices.com.au/cleaning-services-skye
+Redirect 301 /cleaning-services-mornington/cleaning-services-burwood https://resteasyservices.com.au/cleaning-services-burwood
+Redirect 301 /cleaning-services-burwood/cleaning-services-rye https://resteasyservices.com.au/cleaning-services-rye
+Redirect 301 /cleaning-services-burwood/contact https://resteasyservices.com.au/contact
+Redirect 301 /cleaning-services-burwood/contact.php https://resteasyservices.com.au/contact
+Redirect 301 /cleaning-services-burwood/carpet-cleaning https://resteasyservices.com.au/carpet-cleaning
+Redirect 301 /cleaning-services-burwood/cleaning-services-brighton https://resteasyservices.com.au/cleaning-services-brighton
+Redirect 301 /cleaning-services-chelsea-heights/car-park-cleaning https://resteasyservices.com.au/car-park-cleaning
+Redirect 301 /cleaning-services-keysborough/cleaning-services-frankston https://resteasyservices.com.au/cleaning-services-frankston
+Redirect 301 /cleaning-services-patterson-lakes/reviews https://resteasyservices.com.au/reviews
+Redirect 301 /cleaning-services-camberwell/termsandcondition https://resteasyservices.com.au/termsandcondition
+Redirect 301 /cleaning-services-camberwell/cleaning-services-chelsea-heights https://resteasyservices.com.au/cleaning-services-chelsea-heights
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-dromana https://resteasyservices.com.au/cleaning-services-dromana
+Redirect 301 /cleaning-services-camberwell/cleaning-services-mount-eliza https://resteasyservices.com.au/cleaning-services-mount-eliza
+Redirect 301 /cleaning-services-keysborough/pressure-washing https://resteasyservices.com.au/pressure-washing
+Redirect 301 /cleaning-services-mt-waverley/window-cleaning https://resteasyservices.com.au/window-cleaning
+Redirect 301 /cleaning-services-chelsea-heights/pressure-washing https://resteasyservices.com.au/pressure-washing
+Redirect 301 /cleaning-services-burwood/cleaning-services-frankston https://resteasyservices.com.au/cleaning-services-frankston
+Redirect 301 /cleaning-services-keysborough/cleaning-services-mount-eliza https://resteasyservices.com.au/cleaning-services-mount-eliza
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-rye https://resteasyservices.com.au/cleaning-services-rye
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-langwarrin https://resteasyservices.com.au/cleaning-services-langwarrin
+Redirect 301 /cleaning-services-keysborough/cleaning-services-dromana https://resteasyservices.com.au/cleaning-services-dromana
+Redirect 301 /cleaning-services-keysborough/cleaning-services-camberwell https://resteasyservices.com.au/cleaning-services-camberwell
+Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-vermont https://resteasyservices.com.au/cleaning-services-vermont
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-doncaster https://resteasyservices.com.au/cleaning-services-doncaster
+Redirect 301 /cleaning-services-keysborough/house-cleaning https://resteasyservices.com.au/house-cleaning
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-patterson-lakes https://resteasyservices.com.au/cleaning-services-patterson-lakes
+Redirect 301 /cleaning-services-patterson-lakes/carpet-cleaning https://resteasyservices.com.au/carpet-cleaning
+Redirect 301 /cleaning-services-camberwell/cleaning-services-mt-waverley https://resteasyservices.com.au/cleaning-services-mt-waverley
+Redirect 301 /cleaning-services-toorak/cleaning-services-langwarrin https://resteasyservices.com.au/cleaning-services-langwarrin
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-mount-eliza https://resteasyservices.com.au/cleaning-services-mount-eliza
+Redirect 301 /cleaning-services-toorak/airbnb-cleaning https://resteasyservices.com.au/airbnb-cleaning
+Redirect 301 /cleaning-services-mornington/privacypolicy https://resteasyservices.com.au/privacypolicy
+Redirect 301 /cleaning-services-camberwell/cleaning-services-wheelers-hill https://resteasyservices.com.au/cleaning-services-wheelers-hill
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-mount-eliza https://resteasyservices.com.au/cleaning-services-mount-eliza
+Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-camberwell https://resteasyservices.com.au/cleaning-services-camberwell
+Redirect 301 /cleaning-services-mt-waverley/linen-hire https://resteasyservices.com.au/linen-hire
+Redirect 301 /cleaning-services-mornington/carpet-cleaning https://resteasyservices.com.au/carpet-cleaning
+Redirect 301 /cleaning-services-burwood/cleaning-services-mt-waverley https://resteasyservices.com.au/cleaning-services-mt-waverley
+Redirect 301 /cleaning-services-toorak/cleaning-services-camberwell https://resteasyservices.com.au/cleaning-services-camberwell
+Redirect 301 /cleaning-services-toorak/cleaning-services-mornington https://resteasyservices.com.au/cleaning-services-mornington
+Redirect 301 /cleaning-services-mornington/cleaning-services-toorak https://resteasyservices.com.au/cleaning-services-toorak
+Redirect 301 /cleaning-services-camberwell/cleaning-services-mornington https://resteasyservices.com.au/cleaning-services-mornington
+Redirect 301 /cleaning-services-camberwell/areas-we-serve https://resteasyservices.com.au/cleaning-services-camberwell
+Redirect 301 /cleaning-services-keysborough/areas-we-serve https://resteasyservices.com.au/cleaning-services-keysborough
+Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-carrum-downs https://resteasyservices.com.au/cleaning-services-carrum-downs
+Redirect 301 /cleaning-services-keysborough/privacypolicy https://resteasyservices.com.au/privacypolicy
+Redirect 301 /cleaning-services-keysborough/about-us https://resteasyservices.com.au/about-us
+Redirect 301 /cleaning-services-burwood/cleaning-services-vermont https://resteasyservices.com.au/cleaning-services-vermont
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-boxhill https://resteasyservices.com.au/cleaning-services-boxhill
+Redirect 301 /cleaning-services-keysborough/contact.php https://resteasyservices.com.au/contact
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-skye https://resteasyservices.com.au/cleaning-services-skye
+Redirect 301 /cleaning-services-mornington/cleaning-services-skye https://resteasyservices.com.au/cleaning-services-skye
+Redirect 301 /cleaning-services-camberwell/locksmith-services https://resteasyservices.com.au/locksmith-services
+Redirect 301 /cleaning-services-keysborough/cleaning-services-carrum-downs https://resteasyservices.com.au/cleaning-services-carrum-downs
+Redirect 301 /cleaning-services-camberwell/carpet-cleaning https://resteasyservices.com.au/carpet-cleaning
+Redirect 301 /cleaning-services-camberwell/privacypolicy https://resteasyservices.com.au/privacypolicy
+Redirect 301 /cleaning-services-patterson-lakes/house-cleaning https://resteasyservices.com.au/house-cleaning
+Redirect 301 /cleaning-services-keysborough/cleaning-services-boxhill https://resteasyservices.com.au/cleaning-services-boxhill
+Redirect 301 /cleaning-services-keysborough/cleaning-services-doncaster https://resteasyservices.com.au/cleaning-services-doncaster
+Redirect 301 /cleaning-services-rye/termsandcondition https://resteasyservices.com.au/termsandcondition
+Redirect 301 /cleaning-services-rye/contact https://resteasyservices.com.au/contact
+Redirect 301 /cleaning-services-somerville/cleaning-services-skye https://resteasyservices.com.au/cleaning-services-skye
+Redirect 301 /cleaning-services-skye/cleaning-services-toorak https://resteasyservices.com.au/cleaning-services-toorak
+Redirect 301 /cleaning-services-somerville/cleaning-services-burwood https://resteasyservices.com.au/cleaning-services-burwood
+Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-frankston https://resteasyservices.com.au/cleaning-services-frankston
+Redirect 301 /cleaning-services-rye/areas-we-serve https://resteasyservices.com.au/cleaning-services-rye
+Redirect 301 /cleaning-services-somerville/termsandcondition https://resteasyservices.com.au/termsandcondition
+Redirect 301 /cleaning-services-rye/car-park-cleaning https://resteasyservices.com.au/car-park-cleaning
+Redirect 301 /cleaning-services-langwarrin/terms https://resteasyservices.com.au/termsandcondition
+Redirect 301 /cleaning-services-chelsea-heights/carpet-cleaning https://resteasyservices.com.au/carpet-cleaning
+Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-toorak https://resteasyservices.com.au/cleaning-services-toorak
+Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-patterson-lakes https://resteasyservices.com.au/cleaning-services-patterson-lakes
+Redirect 301 /cleaning-services-chelsea-heights/reviews https://resteasyservices.com.au/reviews
+Redirect 301 /cleaning-services-chelsea-heights/locksmith-services https://resteasyservices.com.au/locksmith-services
+Redirect 301 /cleaning-services-chelsea-heights/window-cleaning https://resteasyservices.com.au/window-cleaning
+Redirect 301 /cleaning-services-somerville/vacate-cleaning https://resteasyservices.com.au/vacate-cleaning
+Redirect 301 /cleaning-services-somerville/areas-we-serve https://resteasyservices.com.au/cleaning-services-somerville
+Redirect 301 /cleaning-services-rye/window-cleaning https://resteasyservices.com.au/window-cleaning
+Redirect 301 /cleaning-services-rye/house-maintenance https://resteasyservices.com.au/house-maintenance
+Redirect 301 /cleaning-services-rye/cleaning-services-toorak https://resteasyservices.com.au/cleaning-services-toorak
+Redirect 301 /cleaning-services-rye/cleaning-services-somerville https://resteasyservices.com.au/cleaning-services-somerville
+Redirect 301 /cleaning-services-rye/linen-hire https://resteasyservices.com.au/linen-hire
+Redirect 301 /cleaning-services-chelsea-heights/termsandcondition https://resteasyservices.com.au/termsandcondition
+Redirect 301 /cleaning-services-vermont/ndis-cleaning-services https://resteasyservices.com.au/ndis-cleaning-services
+Redirect 301 /cleaning-services-skye/carpet-cleaning https://resteasyservices.com.au/carpet-cleaning
+Redirect 301 /cleaning-services-skye/cleaning-services-dromana https://resteasyservices.com.au/cleaning-services-dromana
+Redirect 301 /cleaning-services-vermont/cleaning-services-glen-waverley https://resteasyservices.com.au/cleaning-services-glen-waverley
+Redirect 301 /cleaning-services-somerville/cleaning-services-somerville https://resteasyservices.com.au/cleaning-services-somerville
+Redirect 301 /cleaning-services-somerville/cleaning-services-toorak https://resteasyservices.com.au/cleaning-services-toorak
+Redirect 301 /cleaning-services-somerville/cleaning-services-dromana https://resteasyservices.com.au/cleaning-services-dromana
+Redirect 301 /cleaning-services-rye/cleaning-services-rosebud https://resteasyservices.com.au/cleaning-services-rosebud
+Redirect 301 /cleaning-services-rye/googlemap.php https://resteasyservices.com.au/googlemap
+Redirect 301 /cleaning-services-rye/cleaning-services-patterson-lakes https://resteasyservices.com.au/cleaning-services-patterson-lakes
+Redirect 301 /cleaning-services-rye/cleaning-services-boxhill https://resteasyservices.com.au/cleaning-services-boxhill
+Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-rye https://resteasyservices.com.au/cleaning-services-rye
+Redirect 301 /cleaning-services-vermont/cleaning-services-langwarrin https://resteasyservices.com.au/cleaning-services-langwarrin
+Redirect 301 /cleaning-services-vermont/privacypolicy https://resteasyservices.com.au/privacypolicy
+Redirect 301 /cleaning-services-skye/ndis-cleaning-services https://resteasyservices.com.au/ndis-cleaning-services
+Redirect 301 /cleaning-services-skye/house-cleaning https://resteasyservices.com.au/house-cleaning
+Redirect 301 /cleaning-services-skye/pressure-washing https://resteasyservices.com.au/pressure-washing
+Redirect 301 /cleaning-services-skye/cleaning-services-patterson-lakes https://resteasyservices.com.au/cleaning-services-patterson-lakes
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-chelsea-heights https://resteasyservices.com.au/cleaning-services-chelsea-heights
+Redirect 301 /cleaning-services-camberwell/cleaning-services-keysborough https://resteasyservices.com.au/cleaning-services-keysborough
+Redirect 301 /cleaning-services-camberwell/airbnb-cleaning https://resteasyservices.com.au/airbnb-cleaning
+Redirect 301 /cleaning-services-camberwell/cleaning-services-boxhill https://resteasyservices.com.au/cleaning-services-boxhill
+Redirect 301 /cleaning-services-camberwell/garden-maintenance-services https://resteasyservices.com.au/garden-maintenance-services
+Redirect 301 /cleaning-services-camberwell/cleaning-services-donvale https://resteasyservices.com.au/cleaning-services-donvale
+Redirect 301 /cleaning-services-mornington/pressure-washing https://resteasyservices.com.au/pressure-washing
+Redirect 301 /cleaning-services-mornington/termsandcondition https://resteasyservices.com.au/termsandcondition
+Redirect 301 /cleaning-services-mornington/cleaning-services-mount-eliza https://resteasyservices.com.au/cleaning-services-mount-eliza
+Redirect 301 /cleaning-services-mornington/contact.php https://resteasyservices.com.au/contact
+Redirect 301 /cleaning-services-mt-waverley/locksmith-services https://resteasyservices.com.au/locksmith-services
+Redirect 301 /cleaning-services-glen-waverley/blog https://resteasyservices.com.au/blog
+Redirect 301 /cleaning-services-camberwell/cleaning-services-skye https://resteasyservices.com.au/cleaning-services-skye
+Redirect 301 /cleaning-services-rye/house-cleaning https://resteasyservices.com.au/house-cleaning
+Redirect 301 /cleaning-services-camberwell/cleaning-services-patterson-lakes https://resteasyservices.com.au/cleaning-services-patterson-lakes
+Redirect 301 /cleaning-services-camberwell/cleaning-services-langwarrin https://resteasyservices.com.au/cleaning-services-langwarrin
+Redirect 301 /cleaning-services-camberwell/cleaning-services-doncaster https://resteasyservices.com.au/cleaning-services-doncaster
+Redirect 301 /cleaning-services-camberwell/linen-hire https://resteasyservices.com.au/linen-hire
+Redirect 301 /cleaning-services-mornington/window-cleaning https://resteasyservices.com.au/window-cleaning
+Redirect 301 /cleaning-services-mornington/cleaning-services-somerville https://resteasyservices.com.au/cleaning-services-somerville
+Redirect 301 /cleaning-services-mornington/house-cleaning https://resteasyservices.com.au/house-cleaning
+Redirect 301 /cleaning-services-chelsea-heights/about-us https://resteasyservices.com.au/about-us
+Redirect 301 /cleaning-services-rye/cleaning-services-doncaster https://resteasyservices.com.au/cleaning-services-doncaster
+Redirect 301 /cleaning-services-rye/cleaning-services-burwood https://resteasyservices.com.au/cleaning-services-burwood
+Redirect 301 /cleaning-services-vermont/cleaning-services-wheelers-hill https://resteasyservices.com.au/cleaning-services-wheelers-hill
+Redirect 301 /cleaning-services-vermont/cleaning-services-dromana https://resteasyservices.com.au/cleaning-services-dromana
+Redirect 301 /cleaning-services-mornington/cleaning-services-mornington https://resteasyservices.com.au/cleaning-services-mornington
+Redirect 301 /cleaning-services-mornington/car-park-cleaning https://resteasyservices.com.au/car-park-cleaning
+Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-mount-eliza https://resteasyservices.com.au/cleaning-services-mount-eliza
+Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-somerville https://resteasyservices.com.au/cleaning-services-somerville
+Redirect 301 /cleaning-services-rosebud/blog https://resteasyservices.com.au/blog
+Redirect 301 /cleaning-services-mornington/index.php https://resteasyservices.com.au/cleaning-services-mornington
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-somerville https://resteasyservices.com.au/cleaning-services-somerville
+Redirect 301 /cleaning-services-camberwell/cleaning-services-camberwell https://resteasyservices.com.au/cleaning-services-camberwell
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-carrum-downs https://resteasyservices.com.au/cleaning-services-carrum-downs
+Redirect 301 /cleaning-services-mt-waverley/reviews https://resteasyservices.com.au/reviews
+Redirect 301 /cleaning-services-camberwell/house-maintenance https://resteasyservices.com.au/house-maintenance
+Redirect 301 /cleaning-services-camberwell/cleaning-services-vermont https://resteasyservices.com.au/cleaning-services-vermont
+Redirect 301 /cleaning-services-mornington/cleaning-services-frankston https://resteasyservices.com.au/cleaning-services-frankston
+Redirect 301 /cleaning-services-mornington/blog https://resteasyservices.com.au/blog
+Redirect 301 /cleaning-services-mt-waverley/about-us https://resteasyservices.com.au/about-us
+Redirect 301 /cleaning-services-patterson-lakes/blog https://resteasyservices.com.au/blog
+Redirect 301 /cleaning-services-patterson-lakes/linen-hire https://resteasyservices.com.au/linen-hire
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-brighton https://resteasyservices.com.au/cleaning-services-brighton
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-mornington https://resteasyservices.com.au/cleaning-services-mornington
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-dromana https://resteasyservices.com.au/cleaning-services-dromana
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-burwood https://resteasyservices.com.au/cleaning-services-burwood
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-vermont https://resteasyservices.com.au/cleaning-services-vermont
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-keysborough https://resteasyservices.com.au/cleaning-services-keysborough
+Redirect 301 /cleaning-services-patterson-lakes/pressure-washing https://resteasyservices.com.au/pressure-washing
+Redirect 301 /cleaning-services-patterson-lakes/house-maintenance https://resteasyservices.com.au/house-maintenance
+Redirect 301 /cleaning-services-patterson-lakes/locksmith-services https://resteasyservices.com.au/locksmith-services
+Redirect 301 /cleaning-services-patterson-lakes/car-park-cleaning https://resteasyservices.com.au/car-park-cleaning
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-carrum-downs https://resteasyservices.com.au/cleaning-services-carrum-downs
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-glen-waverley https://resteasyservices.com.au/cleaning-services-glen-waverley
+Redirect 301 /cleaning-services-patterson-lakes/termsandcondition https://resteasyservices.com.au/termsandcondition
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-camberwell https://resteasyservices.com.au/cleaning-services-camberwell
+Redirect 301 /cleaning-services-patterson-lakes/contact https://resteasyservices.com.au/contact
+Redirect 301 /cleaning-services-patterson-lakes/about-us https://resteasyservices.com.au/about-us
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-wheelers-hill https://resteasyservices.com.au/cleaning-services-wheelers-hill
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-rosebud https://resteasyservices.com.au/cleaning-services-rosebud
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-somerville https://resteasyservices.com.au/cleaning-services-somerville
+Redirect 301 /cleaning-services-patterson-lakes/vacate-cleaning https://resteasyservices.com.au/vacate-cleaning
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-mt-waverley https://resteasyservices.com.au/cleaning-services-mt-waverley
+Redirect 301 /cleaning-services-keysborough/cleaning-services-rye https://resteasyservices.com.au/cleaning-services-rye
+Redirect 301 /cleaning-services-keysborough/reviews https://resteasyservices.com.au/reviews
+Redirect 301 /cleaning-services-keysborough/cleaning-services-langwarrin https://resteasyservices.com.au/cleaning-services-langwarrin
+Redirect 301 /cleaning-services-keysborough/index.php https://resteasyservices.com.au/cleaning-services-keysborough
+Redirect 301 /cleaning-services-keysborough/carpet-cleaning https://resteasyservices.com.au/carpet-cleaning
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-mornington https://resteasyservices.com.au/cleaning-services-mornington
+Redirect 301 /cleaning-services-mt-waverley/areas-we-serve https://resteasyservices.com.au/cleaning-services-mt-waverley
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-camberwell https://resteasyservices.com.au/cleaning-services-camberwell
+Redirect 301 /cleaning-services-camberwell/ndis-cleaning-services https://resteasyservices.com.au/ndis-cleaning-services
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-frankston https://resteasyservices.com.au/cleaning-services-frankston
+Redirect 301 /cleaning-services-chelsea-heights/index.php https://resteasyservices.com.au/cleaning-services-chelsea-heights
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-rye https://resteasyservices.com.au/cleaning-services-rye
+Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-toorak https://resteasyservices.com.au/cleaning-services-toorak
+Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-brighton https://resteasyservices.com.au/cleaning-services-brighton
+Redirect 301 /cleaning-services-chelsea-heights/house-maintenance https://resteasyservices.com.au/house-maintenance
+Redirect 301 /cleaning-services-chelsea-heights/airbnb-cleaning https://resteasyservices.com.au/airbnb-cleaning
+Redirect 301 /cleaning-services-keysborough/airbnb-cleaning https://resteasyservices.com.au/airbnb-cleaning
+Redirect 301 /cleaning-services-keysborough/termsandcondition https://resteasyservices.com.au/termsandcondition
+Redirect 301 /cleaning-services-keysborough/cleaning-services-rosebud https://resteasyservices.com.au/cleaning-services-rosebud
+Redirect 301 /cleaning-services-glen-waverley/areas-we-serve https://resteasyservices.com.au/cleaning-services-glen-waverley
+Redirect 301 /cleaning-services-keysborough/cleaning-services-somerville https://resteasyservices.com.au/cleaning-services-somerville
+Redirect 301 /cleaning-services-keysborough/cleaning-services-donvale https://resteasyservices.com.au/cleaning-services-donvale
+Redirect 301 /cleaning-services-keysborough/ndis-cleaning-services https://resteasyservices.com.au/ndis-cleaning-services
+Redirect 301 /cleaning-services-keysborough/cleaning-services-vermont https://resteasyservices.com.au/cleaning-services-vermont
+Redirect 301 /cleaning-services-toorak/cleaning-services-somerville https://resteasyservices.com.au/cleaning-services-somerville
+Redirect 301 /cleaning-services-toorak/cleaning-services-keysborough https://resteasyservices.com.au/cleaning-services-keysborough
+Redirect 301 /cleaning-services-toorak/window-cleaning https://resteasyservices.com.au/window-cleaning
+Redirect 301 /cleaning-services-toorak/house-maintenance https://resteasyservices.com.au/house-maintenance
+Redirect 301 /cleaning-services-toorak/pressure-washing https://resteasyservices.com.au/pressure-washing
+Redirect 301 /cleaning-services-toorak/cleaning-services-skye https://resteasyservices.com.au/cleaning-services-skye
+Redirect 301 /cleaning-services-toorak/car-park-cleaning https://resteasyservices.com.au/car-park-cleaning
+Redirect 301 /cleaning-services-toorak/index.php https://resteasyservices.com.au/cleaning-services-toorak
+Redirect 301 /cleaning-services-toorak/cleaning-services-chelsea-heights https://resteasyservices.com.au/cleaning-services-chelsea-heights
+Redirect 301 /cleaning-services-toorak/house-cleaning https://resteasyservices.com.au/house-cleaning
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-patterson-lakes https://resteasyservices.com.au/cleaning-services-patterson-lakes
+Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-dromana https://resteasyservices.com.au/cleaning-services-dromana
+Redirect 301 /cleaning-services-rye/blog https://resteasyservices.com.au/blog
+Redirect 301 /cleaning-services-toorak/areas-we-serve https://resteasyservices.com.au/cleaning-services-toorak
+Redirect 301 /cleaning-services-toorak/ndis-cleaning-services https://resteasyservices.com.au/ndis-cleaning-services
+Redirect 301 /cleaning-services-toorak/cleaning-services-burwood https://resteasyservices.com.au/cleaning-services-burwood
+Redirect 301 /cleaning-services-toorak/cleaning-services-carrum-downs https://resteasyservices.com.au/cleaning-services-carrum-downs
+Redirect 301 /cleaning-services-burwood/vacate-cleaning https://resteasyservices.com.au/vacate-cleaning
+Redirect 301 /cleaning-services-burwood/cleaning-services-burwood https://resteasyservices.com.au/cleaning-services-burwood
+Redirect 301 /cleaning-services-burwood/locksmith-services https://resteasyservices.com.au/locksmith-services
+Redirect 301 /cleaning-services-burwood/cleaning-services-dromana https://resteasyservices.com.au/cleaning-services-dromana
+Redirect 301 /cleaning-services-burwood/privacypolicy https://resteasyservices.com.au/privacypolicy
+Redirect 301 /cleaning-services-burwood/garden-maintenance-services https://resteasyservices.com.au/garden-maintenance-services
+Redirect 301 /cleaning-services-burwood/cleaning-services-langwarrin https://resteasyservices.com.au/cleaning-services-langwarrin
+Redirect 301 /cleaning-services-chelsea-heights/linen-hire https://resteasyservices.com.au/linen-hire
+Redirect 301 /cleaning-services-burwood/cleaning-services-somerville https://resteasyservices.com.au/cleaning-services-somerville
+Redirect 301 /cleaning-services-camberwell/cleaning-services-somerville https://resteasyservices.com.au/cleaning-services-somerville
+Redirect 301 /cleaning-services-camberwell/cleaning-services-carrum-downs https://resteasyservices.com.au/cleaning-services-carrum-downs
+Redirect 301 /cleaning-services-camberwell/cleaning-services-toorak https://resteasyservices.com.au/cleaning-services-toorak
+Redirect 301 /cleaning-services-camberwell/cleaning-services-brighton https://resteasyservices.com.au/cleaning-services-brighton
+Redirect 301 /cleaning-services-mt-waverley/ndis-cleaning-services https://resteasyservices.com.au/ndis-cleaning-services
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-brighton https://resteasyservices.com.au/cleaning-services-brighton
+Redirect 301 /cleaning-services-mt-waverley/airbnb-cleaning https://resteasyservices.com.au/airbnb-cleaning
+Redirect 301 /cleaning-services-toorak/cleaning-services-frankston https://resteasyservices.com.au/cleaning-services-frankston
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-burwood https://resteasyservices.com.au/cleaning-services-burwood
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-toorak https://resteasyservices.com.au/cleaning-services-toorak
+Redirect 301 /cleaning-services-mt-waverley/privacypolicy https://resteasyservices.com.au/privacypolicy
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-mt-waverley https://resteasyservices.com.au/cleaning-services-mt-waverley
+Redirect 301 /cleaning-services-mt-waverley/garden-maintenance-services https://resteasyservices.com.au/garden-maintenance-services
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-donvale https://resteasyservices.com.au/cleaning-services-donvale
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-glen-waverley https://resteasyservices.com.au/cleaning-services-glen-waverley
+Redirect 301 /cleaning-services-mt-waverley/vacate-cleaning https://resteasyservices.com.au/vacate-cleaning
+Redirect 301 /cleaning-services-mt-waverley/index.php https://resteasyservices.com.au/cleaning-services-mt-waverley
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-boxhill https://resteasyservices.com.au/cleaning-services-boxhill
+Redirect 301 /cleaning-services-mt-waverley/pressure-washing https://resteasyservices.com.au/pressure-washing
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-doncaster https://resteasyservices.com.au/cleaning-services-doncaster
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-vermont https://resteasyservices.com.au/cleaning-services-vermont
+Redirect 301 /cleaning-services-mt-waverley/contact.php https://resteasyservices.com.au/contact
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-wheelers-hill https://resteasyservices.com.au/cleaning-services-wheelers-hill
+Redirect 301 /cleaning-services-mt-waverley/house-cleaning https://resteasyservices.com.au/house-cleaning
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-langwarrin https://resteasyservices.com.au/cleaning-services-langwarrin
+Redirect 301 /cleaning-services-mt-waverley/carpet-cleaning https://resteasyservices.com.au/carpet-cleaning
+Redirect 301 /cleaning-services-mt-waverley/cleaning-services-chelsea-heights https://resteasyservices.com.au/cleaning-services-chelsea-heights
+Redirect 301 /cleaning-services-mt-waverley/blog https://resteasyservices.com.au/blog
+Redirect 301 /cleaning-services-camberwell/about-us https://resteasyservices.com.au/about-us
+Redirect 301 /cleaning-services-camberwell/cleaning-services-burwood https://resteasyservices.com.au/cleaning-services-burwood
+Redirect 301 /cleaning-services-camberwell/cleaning-services-rye https://resteasyservices.com.au/cleaning-services-rye
+Redirect 301 /cleaning-services-camberwell/contact https://resteasyservices.com.au/contact
+Redirect 301 /cleaning-services-camberwell/contact.php https://resteasyservices.com.au/contact
+Redirect 301 /cleaning-services-camberwell/pressure-washing https://resteasyservices.com.au/pressure-washing
+Redirect 301 /cleaning-services-camberwell/cleaning-services-dromana https://resteasyservices.com.au/cleaning-services-dromana
+Redirect 301 /cleaning-services-camberwell/index.php https://resteasyservices.com.au/cleaning-services-camberwell
+Redirect 301 /cleaning-services-camberwell/vacate-cleaning https://resteasyservices.com.au/vacate-cleaning
+Redirect 301 /cleaning-services-mornington/locksmith-services https://resteasyservices.com.au/locksmith-services
+Redirect 301 /cleaning-services-mornington/cleaning-services-patterson-lakes https://resteasyservices.com.au/cleaning-services-patterson-lakes
+Redirect 301 /cleaning-services-mornington/cleaning-services-camberwell https://resteasyservices.com.au/cleaning-services-camberwell
+Redirect 301 /cleaning-services-mornington/cleaning-services-dromana https://resteasyservices.com.au/cleaning-services-dromana
+Redirect 301 /cleaning-services-mornington/cleaning-services-keysborough https://resteasyservices.com.au/cleaning-services-keysborough
+Redirect 301 /cleaning-services-mornington/linen-hire https://resteasyservices.com.au/linen-hire
+Redirect 301 /cleaning-services-toorak/cleaning-services-boxhill https://resteasyservices.com.au/cleaning-services-boxhill
+Redirect 301 /cleaning-services-toorak/cleaning-services-doncaster https://resteasyservices.com.au/cleaning-services-doncaster
+Redirect 301 /cleaning-services-toorak/carpet-cleaning https://resteasyservices.com.au/carpet-cleaning
+Redirect 301 /cleaning-services-toorak/termsandcondition https://resteasyservices.com.au/termsandcondition
+Redirect 301 /cleaning-services-toorak/garden-maintenance-services https://resteasyservices.com.au/garden-maintenance-services
+Redirect 301 /cleaning-services-toorak/cleaning-services-rye https://resteasyservices.com.au/cleaning-services-rye
+Redirect 301 /cleaning-services-toorak/cleaning-services-vermont https://resteasyservices.com.au/cleaning-services-vermont
+Redirect 301 /cleaning-services-toorak/cleaning-services-toorak https://resteasyservices.com.au/cleaning-services-toorak
+Redirect 301 /cleaning-services-toorak/vacate-cleaning https://resteasyservices.com.au/vacate-cleaning
+Redirect 301 /cleaning-services-toorak/cleaning-services-donvale https://resteasyservices.com.au/cleaning-services-donvale
+Redirect 301 /cleaning-services-toorak/cleaning-services-brighton https://resteasyservices.com.au/cleaning-services-brighton
+Redirect 301 /cleaning-services-toorak/about-us https://resteasyservices.com.au/about-us
+Redirect 301 /cleaning-services-toorak/cleaning-services-rosebud https://resteasyservices.com.au/cleaning-services-rosebud
+Redirect 301 /cleaning-services-toorak/locksmith-services https://resteasyservices.com.au/locksmith-services
+Redirect 301 /cleaning-services-toorak/privacypolicy https://resteasyservices.com.au/privacypolicy
+Redirect 301 /cleaning-services-toorak/linen-hire https://resteasyservices.com.au/linen-hire
+Redirect 301 /cleaning-services-toorak/cleaning-services-mount-eliza https://resteasyservices.com.au/cleaning-services-mount-eliza
+Redirect 301 /cleaning-services-mornington/house-maintenance https://resteasyservices.com.au/house-maintenance
+Redirect 301 /cleaning-services-mornington/cleaning-services-boxhill https://resteasyservices.com.au/cleaning-services-boxhill
+Redirect 301 /cleaning-services-toorak/contact https://resteasyservices.com.au/contact
+Redirect 301 /cleaning-services-burwood/cleaning-services-donvale https://resteasyservices.com.au/cleaning-services-donvale
+Redirect 301 /cleaning-services-burwood/cleaning-services-wheelers-hill https://resteasyservices.com.au/cleaning-services-wheelers-hill
+Redirect 301 /cleaning-services-burwood/car-park-cleaning https://resteasyservices.com.au/car-park-cleaning
+Redirect 301 /cleaning-services-burwood/termsandcondition https://resteasyservices.com.au/termsandcondition
+Redirect 301 /cleaning-services-burwood/ndis-cleaning-services https://resteasyservices.com.au/ndis-cleaning-services
+Redirect 301 /cleaning-services-burwood/about-us https://resteasyservices.com.au/about-us
+Redirect 301 /cleaning-services-burwood/cleaning-services-toorak https://resteasyservices.com.au/cleaning-services-toorak
+Redirect 301 /cleaning-services-burwood/cleaning-services-mornington https://resteasyservices.com.au/cleaning-services-mornington
+Redirect 301 /cleaning-services-burwood/pressure-washing https://resteasyservices.com.au/pressure-washing
+Redirect 301 /cleaning-services-burwood/reviews https://resteasyservices.com.au/reviews
+Redirect 301 /cleaning-services-burwood/cleaning-services-chelsea-heights https://resteasyservices.com.au/cleaning-services-chelsea-heights
+Redirect 301 /cleaning-services-burwood/airbnb-cleaning https://resteasyservices.com.au/airbnb-cleaning
+Redirect 301 /cleaning-services-burwood/house-maintenance https://resteasyservices.com.au/house-maintenance
+Redirect 301 /cleaning-services-burwood/areas-we-serve https://resteasyservices.com.au/cleaning-services-burwood
+Redirect 301 /cleaning-services-burwood/cleaning-services-rosebud https://resteasyservices.com.au/cleaning-services-rosebud
+Redirect 301 /cleaning-services-mornington/garden-maintenance-services https://resteasyservices.com.au/garden-maintenance-services
+Redirect 301 /cleaning-services-mornington/ndis-cleaning-services https://resteasyservices.com.au/ndis-cleaning-services
+Redirect 301 /cleaning-services-mornington/cleaning-services-glen-waverley https://resteasyservices.com.au/cleaning-services-glen-waverley
+Redirect 301 /cleaning-services-chelsea-heights/privacypolicy https://resteasyservices.com.au/privacypolicy
+Redirect 301 /cleaning-services-chelsea-heights/garden-maintenance-services https://resteasyservices.com.au/garden-maintenance-services
+Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-keysborough https://resteasyservices.com.au/cleaning-services-keysborough
+Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-langwarrin https://resteasyservices.com.au/cleaning-services-langwarrin
+Redirect 301 /cleaning-services-patterson-lakes/window-cleaning https://resteasyservices.com.au/window-cleaning
+Redirect 301 /cleaning-services-patterson-lakes/privacypolicy https://resteasyservices.com.au/privacypolicy
+Redirect 301 /cleaning-services-patterson-lakes/contact.php https://resteasyservices.com.au/contact
+Redirect 301 /cleaning-services-patterson-lakes/airbnb-cleaning https://resteasyservices.com.au/airbnb-cleaning
+Redirect 301 /cleaning-services-keysborough/cleaning-services-mt-waverley https://resteasyservices.com.au/cleaning-services-mt-waverley
+Redirect 301 /cleaning-services-camberwell/cleaning-services-rosebud https://resteasyservices.com.au/cleaning-services-rosebud
+Redirect 301 /cleaning-services-camberwell/car-park-cleaning https://resteasyservices.com.au/car-park-cleaning
+Redirect 301 /cleaning-services-camberwell/cleaning-services-glen-waverley https://resteasyservices.com.au/cleaning-services-glen-waverley
+Redirect 301 /cleaning-services-camberwell/window-cleaning https://resteasyservices.com.au/window-cleaning
+Redirect 301 /cleaning-services-mornington/areas-we-serve https://resteasyservices.com.au/cleaning-services-mornington
+Redirect 301 /cleaning-services-mornington/cleaning-services-vermont https://resteasyservices.com.au/cleaning-services-vermont
+Redirect 301 /cleaning-services-mornington/cleaning-services-rye https://resteasyservices.com.au/cleaning-services-rye
+Redirect 301 /cleaning-services-mornington/contact https://resteasyservices.com.au/contact
+Redirect 301 /cleaning-services-mornington/cleaning-services-rosebud https://resteasyservices.com.au/cleaning-services-rosebud
+Redirect 301 /cleaning-services-mornington/reviews https://resteasyservices.com.au/reviews
+Redirect 301 /cleaning-services-mornington/about-us https://resteasyservices.com.au/about-us
+Redirect 301 /cleaning-services-mornington/cleaning-services-doncaster https://resteasyservices.com.au/cleaning-services-doncaster
+Redirect 301 /cleaning-services-mornington/cleaning-services-chelsea-heights https://resteasyservices.com.au/cleaning-services-chelsea-heights
+Redirect 301 /cleaning-services-mornington/cleaning-services-mt-waverley https://resteasyservices.com.au/cleaning-services-mt-waverley
+Redirect 301 /cleaning-services-chelsea-heights/contact.php https://resteasyservices.com.au/contact
+Redirect 301 /cleaning-services-keysborough/cleaning-services-glen-waverley https://resteasyservices.com.au/cleaning-services-glen-waverley
+Redirect 301 /cleaning-services-keysborough/house-maintenance https://resteasyservices.com.au/house-maintenance
+Redirect 301 /cleaning-services-keysborough/window-cleaning https://resteasyservices.com.au/window-cleaning
+Redirect 301 /cleaning-services-keysborough/blog https://resteasyservices.com.au/blog
+Redirect 301 /cleaning-services-camberwell/house-cleaning https://resteasyservices.com.au/house-cleaning
+Redirect 301 /cleaning-services-camberwell/reviews https://resteasyservices.com.au/reviews
+Redirect 301 /cleaning-services-keysborough/contact https://resteasyservices.com.au/contact
+Redirect 301 /cleaning-services-keysborough/garden-maintenance-services https://resteasyservices.com.au/garden-maintenance-services
+Redirect 301 /cleaning-services-keysborough/cleaning-services-toorak https://resteasyservices.com.au/cleaning-services-toorak
+Redirect 301 /cleaning-services-keysborough/linen-hire https://resteasyservices.com.au/linen-hire
+Redirect 301 /cleaning-services-keysborough/cleaning-services-mornington https://resteasyservices.com.au/cleaning-services-mornington
+Redirect 301 /cleaning-services-rye/cleaning-services-mornington https://resteasyservices.com.au/cleaning-services-mornington
+Redirect 301 /cleaning-services-keysborough/cleaning-services-burwood https://resteasyservices.com.au/cleaning-services-burwood
+Redirect 301 /cleaning-services-keysborough/cleaning-services-patterson-lakes https://resteasyservices.com.au/cleaning-services-patterson-lakes
+Redirect 301 /cleaning-services-keysborough/cleaning-services-chelsea-heights https://resteasyservices.com.au/cleaning-services-chelsea-heights
+Redirect 301 /cleaning-services-skye/cleaning-services-donvale https://resteasyservices.com.au/cleaning-services-donvale
+Redirect 301 /cleaning-services-skye/cleaning-services-brighton https://resteasyservices.com.au/cleaning-services-brighton
+Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-donvale https://resteasyservices.com.au/cleaning-services-donvale
+Redirect 301 /cleaning-services-vermont/contact https://resteasyservices.com.au/contact
+Redirect 301 /cleaning-services-skye/airbnb-cleaning https://resteasyservices.com.au/airbnb-cleaning
+Redirect 301 /cleaning-services-somerville/ndis-cleaning-services https://resteasyservices.com.au/ndis-cleaning-services
+Redirect 301 /cleaning-services-rye/cleaning-services-langwarrin https://resteasyservices.com.au/cleaning-services-langwarrin
+Redirect 301 /cleaning-services-vermont/cleaning-services-patterson-lakes https://resteasyservices.com.au/cleaning-services-patterson-lakes
+Redirect 301 /cleaning-services-skye/cleaning-services-keysborough https://resteasyservices.com.au/cleaning-services-keysborough
+Redirect 301 /cleaning-services-vermont/cleaning-services-vermont https://resteasyservices.com.au/cleaning-services-vermont
+Redirect 301 /cleaning-services-vermont/house-maintenance https://resteasyservices.com.au/house-maintenance
+Redirect 301 /cleaning-services-rye/cleaning-services-frankston https://resteasyservices.com.au/cleaning-services-frankston
+Redirect 301 /cleaning-services-rye/vacate-cleaning https://resteasyservices.com.au/vacate-cleaning
+Redirect 301 /cleaning-services-rye/cleaning-services-skye https://resteasyservices.com.au/cleaning-services-skye
+Redirect 301 /cleaning-services-somerville/cleaning-services-vermont https://resteasyservices.com.au/cleaning-services-vermont
+Redirect 301 /cleaning-services-somerville/cleaning-services-camberwell https://resteasyservices.com.au/cleaning-services-camberwell
+Redirect 301 /cleaning-services-langwarrin/cleaning-services-mt-waverley https://resteasyservices.com.au/cleaning-services-mt-waverley
+Redirect 301 /cleaning-services-vermont/carpet-cleaning https://resteasyservices.com.au/carpet-cleaning
+Redirect 301 /cleaning-services-somerville/cleaning-services-brighton https://resteasyservices.com.au/cleaning-services-brighton
+Redirect 301 /cleaning-services-somerville/pressure-washing https://resteasyservices.com.au/pressure-washing
+Redirect 301 /cleaning-services-vermont/cleaning-services-boxhill https://resteasyservices.com.au/cleaning-services-boxhill
+Redirect 301 /cleaning-services-vermont/linen-hire https://resteasyservices.com.au/linen-hire
+Redirect 301 /cleaning-services-boxhill/areas-we-serve https://resteasyservices.com.au/cleaning-services-boxhill
+Redirect 301 /cleaning-services-somerville/about-us https://resteasyservices.com.au/about-us
+Redirect 301 /cleaning-services-rye/cleaning-services-camberwell https://resteasyservices.com.au/cleaning-services-camberwell
+Redirect 301 /cleaning-services-skye/cleaning-services-langwarrin https://resteasyservices.com.au/cleaning-services-langwarrin
+Redirect 301 /cleaning-services-boxhill/cleaning-services-skye https://resteasyservices.com.au/cleaning-services-skye
+Redirect 301 /cleaning-services-rye/airbnb-cleaning https://resteasyservices.com.au/airbnb-cleaning
+Redirect 301 /cleaning-services-somerville/linen-hire https://resteasyservices.com.au/linen-hire
+Redirect 301 /cleaning-services-langwarrin/cleaning-services-somerville https://resteasyservices.com.au/cleaning-services-somerville
+Redirect 301 /cleaning-services-vermont/cleaning-services-mount-eliza https://resteasyservices.com.au/cleaning-services-mount-eliza
+Redirect 301 /cleaning-services-rye/cleaning-services-vermont https://resteasyservices.com.au/cleaning-services-vermont
+Redirect 301 /cleaning-services-vermont/cleaning-services-brighton https://resteasyservices.com.au/cleaning-services-brighton
+Redirect 301 /cleaning-services-skye/cleaning-services-rye https://resteasyservices.com.au/cleaning-services-rye
+Redirect 301 /cleaning-services-rye/cleaning-services-carrum-downs https://resteasyservices.com.au/cleaning-services-carrum-downs
+Redirect 301 /cleaning-services-vermont/car-park-cleaning https://resteasyservices.com.au/car-park-cleaning
+Redirect 301 /cleaning-services-somerville/reviews https://resteasyservices.com.au/reviews
+Redirect 301 /cleaning-services-langwarrin/cleaning-services-skye https://resteasyservices.com.au/cleaning-services-skye
+Redirect 301 /cleaning-services-langwarrin/cleaning-services-frankston https://resteasyservices.com.au/cleaning-services-frankston
+Redirect 301 /cleaning-services-mount-eliza/cleaning-services-langwarrin https://resteasyservices.com.au/cleaning-services-langwarrin
+Redirect 301 /cleaning-services-dromana/index.php https://resteasyservices.com.au/cleaning-services-dromana
+Redirect 301 /cleaning-services-langwarrin/cleaning-services-burwood https://resteasyservices.com.au/cleaning-services-burwood
+Redirect 301 /cleaning-services-skye/window-cleaning https://resteasyservices.com.au/window-cleaning
+Redirect 301 /cleaning-services-skye/cleaning-services-glen-waverley https://resteasyservices.com.au/cleaning-services-glen-waverley
+Redirect 301 /cleaning-services-langwarrin/cleaning-services-donvale https://resteasyservices.com.au/cleaning-services-donvale
+Redirect 301 /cleaning-services-langwarrin/cleaning-services-mount-eliza https://resteasyservices.com.au/cleaning-services-mount-eliza
+Redirect 301 /cleaning-services-langwarrin/cleaning-services-camberwell https://resteasyservices.com.au/cleaning-services-camberwell
+Redirect 301 /cleaning-services-somerville/house-maintenance https://resteasyservices.com.au/house-maintenance
+Redirect 301 /cleaning-services-skye/cleaning-services-somerville https://resteasyservices.com.au/cleaning-services-somerville
+Redirect 301 /cleaning-services-skye/googlemap.php https://resteasyservices.com.au/googlemap
+Redirect 301 /cleaning-services-mount-eliza/cleaning-services-carrum-downs https://resteasyservices.com.au/cleaning-services-carrum-downs
+Redirect 301 /cleaning-services-somerville/cleaning-services-rosebud https://resteasyservices.com.au/cleaning-services-rosebud
+Redirect 301 /cleaning-services-mount-eliza/cleaning-services-keysborough https://resteasyservices.com.au/cleaning-services-keysborough
+Redirect 301 /cleaning-services-vermont/cleaning-services-donvale https://resteasyservices.com.au/cleaning-services-donvale
+Redirect 301 /cleaning-services-mount-eliza/cleaning-services-brighton https://resteasyservices.com.au/cleaning-services-brighton
+Redirect 301 /cleaning-services-rosebud/areas-we-serve https://resteasyservices.com.au/cleaning-services-rosebud
+Redirect 301 /cleaning-services-langwarrin/reviews https://resteasyservices.com.au/reviews
+Redirect 301 /cleaning-services-somerville/window-cleaning https://resteasyservices.com.au/window-cleaning
+Redirect 301 /cleaning-services-boxhill/cleaning-services-patterson-lakes https://resteasyservices.com.au/cleaning-services-patterson-lakes
+Redirect 301 /cleaning-services-vermont/termsandcondition https://resteasyservices.com.au/termsandcondition
+Redirect 301 /cleaning-services-glen-waverley/cleaning-services-patterson-lakes https://resteasyservices.com.au/cleaning-services-patterson-lakes
+Redirect 301 /cleaning-services-langwarrin/cleaning-services-rosebud https://resteasyservices.com.au/cleaning-services-rosebud
+Redirect 301 /cleaning-services-langwarrin/cleaning-services-mornington https://resteasyservices.com.au/cleaning-services-mornington
+Redirect 301 /cleaning-services-langwarrin/cleaning-services-chelsea-heights https://resteasyservices.com.au/cleaning-services-chelsea-heights
+Redirect 301 /cleaning-services-skye/car-park-cleaning https://resteasyservices.com.au/car-park-cleaning
+Redirect 301 /cleaning-services-rosebud/privacypolicy https://resteasyservices.com.au/privacypolicy
+Redirect 301 /cleaning-services-langwarrin/cleaning-services-rye https://resteasyservices.com.au/cleaning-services-rye
+Redirect 301 /cleaning-services-rosebud/cleaning-services-skye https://resteasyservices.com.au/cleaning-services-skye
+Redirect 301 /cleaning-services-mount-eliza/cleaning-services-patterson-lakes https://resteasyservices.com.au/cleaning-services-patterson-lakes
+Redirect 301 /cleaning-services-mount-eliza/cleaning-services-frankston https://resteasyservices.com.au/cleaning-services-frankston
+Redirect 301 /cleaning-services-rosebud/cleaning-services-patterson-lakes https://resteasyservices.com.au/cleaning-services-patterson-lakes
+Redirect 301 /cleaning-services-langwarrin/cleaning-services-dromana https://resteasyservices.com.au/cleaning-services-dromana
+Redirect 301 /cleaning-services-langwarrin/cleaning-services-toorak https://resteasyservices.com.au/cleaning-services-toorak
+Redirect 301 /cleaning-services-rosebud/termsandcondition https://resteasyservices.com.au/termsandcondition
+Redirect 301 /cleaning-services-mount-eliza/cleaning-services-skye https://resteasyservices.com.au/cleaning-services-skye
+Redirect 301 /cleaning-services-langwarrin/termsandcondition https://resteasyservices.com.au/termsandcondition
+Redirect 301 /cleaning-services-glen-waverley/privacypolicy https://resteasyservices.com.au/privacypolicy
+Redirect 301 /cleaning-services-glen-waverley/cleaning-services-skye https://resteasyservices.com.au/cleaning-services-skye
+Redirect 301 /cleaning-services-boxhill/termsandcondition https://resteasyservices.com.au/termsandcondition
+Redirect 301 /cleaning-services-boxhill/privacypolicy https://resteasyservices.com.au/privacypolicy
+Redirect 301 /cleaning-services-glen-waverley/termsandcondition https://resteasyservices.com.au/termsandcondition
+Redirect 301 /cleaning-services-mount-eliza/areas-we-serve https://resteasyservices.com.au/cleaning-services-mount-eliza
+Redirect 301 /cleaning-services-langwarrin/areas-we-serve https://resteasyservices.com.au/cleaning-services-langwarrin
+Redirect 301 /cleaning-services-somerville/cleaning-services-frankston https://resteasyservices.com.au/cleaning-services-frankston
+Redirect 301 /cleaning-services-somerville/cleaning-services-chelsea-heights https://resteasyservices.com.au/cleaning-services-chelsea-heights
+# ---------------------------------------------------------------------------
+# Browser caching (fixes Lighthouse "Use efficient cache lifetimes")
+# ---------------------------------------------------------------------------
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresDefault "access plus 1 month"
+
+    ExpiresByType text/css "access plus 1 year"
+    ExpiresByType application/javascript "access plus 1 year"
+    ExpiresByType text/javascript "access plus 1 year"
+
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType image/avif "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+    ExpiresByType image/x-icon "access plus 1 year"
+
+    ExpiresByType font/woff "access plus 1 year"
+    ExpiresByType font/woff2 "access plus 1 year"
+    ExpiresByType application/font-woff "access plus 1 year"
+    ExpiresByType application/font-woff2 "access plus 1 year"
+    ExpiresByType font/ttf "access plus 1 year"
+    ExpiresByType application/vnd.ms-fontobject "access plus 1 year"
+</IfModule>
+
+<IfModule mod_headers.c>
+    # Long cache for static theme assets
+    <FilesMatch "\.(css|js|mjs|png|jpe?g|gif|webp|avif|svg|ico|woff2?|ttf|eot|map)$">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </FilesMatch>
+
+    # HTML / PHP pages must revalidate
+    <FilesMatch "\.(php|html?)$">
+        Header set Cache-Control "no-cache, must-revalidate"
+    </FilesMatch>
+</IfModule>
+
+# ---------------------------------------------------------------------------
+# Redirect .php to clean URL
+# Keep mail/API handlers under assets/inc/ and api/ reachable as .php.
+# (Match /api/ anywhere in REQUEST_URI so subdirectory installs work too.)
+# ---------------------------------------------------------------------------
+RewriteCond %{REQUEST_URI} !/assets/inc/ [NC]
+RewriteCond %{REQUEST_URI} !/api/ [NC]
+RewriteCond %{THE_REQUEST} \s/+([^.]+)\.php(?:[?\s]) [NC]
+RewriteRule ^ /%1 [R=301,L]
+
+# ---------------------------------------------------------------------------
+# Internally map clean URL to .php
+# ---------------------------------------------------------------------------
+RewriteRule ^blog/admin/(login|logout|post-edit|categories)/?$ admin/$1.php [L,NC]
+RewriteRule ^blog/admin/?$ admin/index.php [L,NC]
+RewriteRule ^blog/([a-z0-9-]+)/?$ blog/post.php?slug=$1 [QSA,L,NC]
+RewriteRule ^api/([A-Za-z0-9_-]+)/?$ api/$1.php [L,QSA,NC]
+
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^([^/]+)/?$ $1.php [L]
