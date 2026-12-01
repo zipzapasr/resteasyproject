@@ -208,6 +208,7 @@
     <link rel="stylesheet" href="assets/css/style.css" />
     <link rel="stylesheet" href="assets/css/responsive.css" />
     <link rel="stylesheet" href="assets/css/color-1.css" />
+    <link rel="stylesheet" href="assets/css/blog.css?v=20260301" />
 
 
 </head>
@@ -768,6 +769,14 @@
         </section>
 
         <!--End  Residential & Rental -->
+
+        <?php
+        $serviceBlogCategory = 'window-cleaning';
+        $serviceBlogLimit = 3;
+        $serviceBlogTitle = 'Window Cleaning tips and guides';
+        $serviceBlogIntro = 'Practical advice from the Rest Easy team on window cleaning for homes and end-of-lease handovers.';
+        include "includes/service-blog.php";
+        ?>
 
         <!--Start Footer One -->
         <?php include "includes/footer.php"; ?>

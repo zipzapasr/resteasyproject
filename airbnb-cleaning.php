@@ -192,6 +192,7 @@
     <link rel="stylesheet" href="assets/css/style.css" />
     <link rel="stylesheet" href="assets/css/responsive.css" />
     <link rel="stylesheet" href="assets/css/color-1.css" />
+    <link rel="stylesheet" href="assets/css/blog.css?v=20260301" />
 
 
 </head>
@@ -672,6 +673,14 @@
             </div>
         </section>
         <!--End FAQs -->
+
+        <?php
+        $serviceBlogCategory = 'airbnb-cleaning';
+        $serviceBlogLimit = 3;
+        $serviceBlogTitle = 'Airbnb Cleaning tips and guides';
+        $serviceBlogIntro = 'Practical advice from the Rest Easy team for holiday rental and Airbnb changeovers.';
+        include "includes/service-blog.php";
+        ?>
 
         <!--Start Footer One -->
         <?php include "includes/footer.php"; ?>

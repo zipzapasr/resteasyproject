@@ -5338,6 +5338,10 @@ body {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .hc-why-grid--3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
     .hc-included__grid {
         grid-template-columns: 1fr;
     }
@@ -5386,6 +5390,7 @@ body {
     }
 
     .hc-why-grid,
+    .hc-why-grid--3,
     .hc-steps,
     .hc-prep__grid,
     .hc-included__grid--3,

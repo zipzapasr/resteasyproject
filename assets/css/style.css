@@ -17250,6 +17250,15 @@ House Cleaning Page
   gap: 14px;
 }
 
+.hc-why-grid--3 {
+  grid-template-columns: repeat(3, 1fr);
+  align-items: stretch;
+}
+
+.hc-why-grid--3 .hc-why-item--detail {
+  align-items: flex-start;
+}
+
 .hc-why-item {
   display: flex;
   align-items: center;

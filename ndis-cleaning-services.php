@@ -4,17 +4,18 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>NDIS Cleaning Service Mornington Peninsula</title>
+    <title>NDIS Cleaning Mornington Peninsula | Rest Easy Services</title>
     <meta name="description"
-        content="Expert NDIS cleaning services in Mornington Peninsula providing reliable home cleaning, hygiene support, and comfortable living spaces for participants." />
-    <meta name="keywords" content="NDIS approved cleaning services, NDIS registered cleaning providers, NDIS home cleaning services, disability cleaning services NDIS, NDIS house cleaning services, NDIS support cleaning services in Mornington Peninsula" />
+        content="Friendly NDIS cleaning on the Mornington Peninsula. Police-checked cleaners for kitchen, bathroom, laundry and regular home cleaning with clear pricing." />
+    <meta name="keywords"
+        content="NDIS cleaning, NDIS approved cleaning services, NDIS home cleaning, disability cleaning services, NDIS house cleaning Mornington Peninsula" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://resteasyservices.com.au/ndis-cleaning-services" />
 
     <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="NDIS Cleaning Service Mornington Peninsula" />
+    <meta property="og:title" content="NDIS Cleaning Mornington Peninsula | Rest Easy Services" />
     <meta property="og:description"
-        content="Expert NDIS cleaning services in Mornington Peninsula providing reliable home cleaning, hygiene support, and comfortable living spaces for participants." />
+        content="Friendly NDIS cleaning on the Mornington Peninsula. Police-checked cleaners for kitchen, bathroom, laundry and regular home cleaning with clear pricing." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://resteasyservices.com.au/ndis-cleaning-services" />
     <meta property="og:image" content="https://resteasyservices.com.au/assets/images/resources/main-logo2.png" />
@@ -23,9 +24,9 @@
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="NDIS Cleaning Service Mornington Peninsula" />
+    <meta name="twitter:title" content="NDIS Cleaning Mornington Peninsula | Rest Easy Services" />
     <meta name="twitter:description"
-        content="Expert NDIS cleaning services in Mornington Peninsula providing reliable home cleaning, hygiene support, and comfortable living spaces for participants." />
+        content="Friendly NDIS cleaning on the Mornington Peninsula. Police-checked cleaners for kitchen, bathroom, laundry and regular home cleaning with clear pricing." />
     <meta name="twitter:image" content="https://resteasyservices.com.au/assets/images/resources/main-logo2.png" />
 
     <!-- Schema.org JSON-LD -->
@@ -35,10 +36,10 @@
   "@graph": [
     {
       "@type": "Service",
-      "name": "NDIS Cleaning Service Mornington Peninsula",
+      "name": "NDIS Cleaning Mornington Peninsula",
       "serviceType": "NDIS Cleaning Service",
       "url": "https://resteasyservices.com.au/ndis-cleaning-services",
-      "description": "Professional NDIS cleaning services providing safe, reliable and personalised home cleaning support for NDIS participants. Services include regular home cleaning, bathroom cleaning, kitchen cleaning, vacuuming, mopping, dusting, deep cleaning and laundry assistance across the Mornington Peninsula and surrounding suburbs.",
+      "description": "Friendly and reliable NDIS cleaning on the Mornington Peninsula. Trained, police-checked cleaners providing kitchen and bathroom cleaning, vacuuming, mopping, dusting, laundry, bed linen changes and rubbish removal with weekly, fortnightly or one-off deep cleans.",
       "provider": {
         "@type": "LocalBusiness",
         "name": "Rest Easy Services",
@@ -55,42 +56,13 @@
         }
       },
       "areaServed": [
-        {
-          "@type": "City",
-          "name": "Mornington"
-        },
-        {
-          "@type": "City",
-          "name": "Frankston"
-        },
-        {
-          "@type": "City",
-          "name": "Mount Eliza"
-        },
-        {
-          "@type": "City",
-          "name": "Rosebud"
-        },
-        {
-          "@type": "City",
-          "name": "Dromana"
-        },
-        {
-          "@type": "City",
-          "name": "Rye"
-        },
-        {
-          "@type": "City",
-          "name": "Langwarrin"
-        },
-        {
-          "@type": "City",
-          "name": "Keysborough"
-        },
-        {
-          "@type": "City",
-          "name": "Sandringham"
-        }
+        { "@type": "City", "name": "Mornington" },
+        { "@type": "City", "name": "Mount Eliza" },
+        { "@type": "City", "name": "Rosebud" },
+        { "@type": "City", "name": "Dromana" },
+        { "@type": "City", "name": "Hastings" },
+        { "@type": "City", "name": "Safety Beach" },
+        { "@type": "City", "name": "Frankston" }
       ]
     },
     {
@@ -98,82 +70,82 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What will NDIS cleaning services cover?",
+          "name": "What is included in NDIS cleaning?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "This may include services like vacuuming, mopping, dusting, bathroom cleaning, kitchen cleaning, laundry assistance, and other cleaning services at home."
+            "text": "Our NDIS cleaning covers kitchen, bathroom and toilet, bedrooms and living areas, laundry and linen, plus extra help such as wiping doors and handles, cleaning windows inside and taking out recycling. We tailor each visit to your needs."
           }
         },
         {
           "@type": "Question",
-          "name": "Is there an option of regular cleaning visits under NDIS?",
+          "name": "Who can use your NDIS cleaning services?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, services of cleaning may be provided based on how frequently the client needs cleaning services at their house."
+            "text": "Our service is for NDIS participants living in their own home or rental, families and carers who need extra support, people who manage their own plan, and people who use a plan manager."
           }
         },
         {
           "@type": "Question",
-          "name": "Will there be services of bathroom cleaning under NDIS?",
+          "name": "How do you pay for NDIS cleaning?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, services of cleaning bathrooms will include the cleaning of bathrooms including toilet seats, baths, mirrors, and other areas in the bathroom."
+            "text": "Self-managed participants choose providers and pay us directly from their funds. Plan-managed participants have their plan manager pay our invoices. Funding depends on what is in your plan, so check with your support coordinator or plan manager first."
           }
         },
         {
           "@type": "Question",
-          "name": "Will there be services for cleaning the kitchen under NDIS?",
+          "name": "How often can you visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, services of cleaning the kitchen will include all sorts of kitchen cleaning which includes cleaning of kitchen surfaces such as floor and bench etc."
+            "text": "We visit weekly, fortnightly or as a one-off deep clean. We work around your routine and agree on days and times that suit you."
           }
         },
         {
           "@type": "Question",
-          "name": "Are there customizing options in cleaning services under NDIS?",
+          "name": "Are your cleaners police-checked?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, cleaning services may be customized as per the needs of participants."
+            "text": "Yes. Every cleaner is police-checked, so you and your family can feel safe having us at home."
           }
         },
         {
           "@type": "Question",
-          "name": "Are the cleaning staff trained and professional?",
+          "name": "Will I get the same cleaner each visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, the cleaning professionals are professionally trained to provide quality and respectable cleaning support services."
+            "text": "Where we can, we send the same person each time, so you know who is coming and feel comfortable with them."
           }
         },
         {
           "@type": "Question",
-          "name": "Which are the suburbs covered under NDIS Cleaning services?",
+          "name": "Which suburbs do you cover?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "There are several suburbs covered in the NDIS Cleaning Services which we offer including Mornington, Frankston, Mount Eliza, Rosebud, Hastings, Rye, Dromana and other Mornington peninsula suburbs."
+            "text": "We clean homes across the Mornington Peninsula, including Mornington, Mount Eliza, Rosebud, Dromana, Hastings, Safety Beach and Frankston."
           }
         },
         {
           "@type": "Question",
-          "name": "How do NDIS cleaning services help participants?",
+          "name": "Do you offer one-off deep cleans?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The NDIS cleaning services offered will ensure that your house remains safe and clean for you."
+            "text": "Yes. As well as regular weekly or fortnightly visits, we offer one-off deep cleans when you need extra help."
           }
         },
         {
           "@type": "Question",
-          "name": "Can one-time deep cleaning services be arranged?",
+          "name": "Is laundry included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, the one-off cleaning services will provide additional help to manage your household responsibilities."
+            "text": "Yes. Laundry and linen support can include washing, drying and folding clothes, changing bed linen and putting clean items away."
           }
         },
         {
           "@type": "Question",
-          "name": "Does the laundry service come along under the NDIS Cleaning services?",
+          "name": "How do I get a free quote?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Certainly, under laundry service, there would be the following services – cleaning, drying, folding and even organizing of the households’ area."
+            "text": "Call us or fill in our online form. We will get back to you quickly with a free quote and a friendly chat about your home and how your NDIS plan is managed."
           }
         }
       ]
@@ -221,6 +193,7 @@
     <link rel="stylesheet" href="assets/css/style.css" />
     <link rel="stylesheet" href="assets/css/responsive.css" />
     <link rel="stylesheet" href="assets/css/color-1.css" />
+    <link rel="stylesheet" href="assets/css/blog.css?v=20260301" />
 
 
 </head>
@@ -262,26 +235,22 @@
         <!--End Page Header-->
 
         <!--Start Services Details -->
-        <section style="background-color: #f1f3f2;" class="team-details__middle">
+        <section class="hc-intro">
             <div class="container">
-                <div class="row">
-                    <!--Start Team Details Middle Content-->
-                    <div class="col-xl-6">
-                        <div class="team-details__middle-content">
-                            <div class="title">
-                                <h1>NDIS Cleaning Service Mornington Peninsula</h1>
-                            </div>
-                            <div class="text-box">
-                                <p>NDIS professional cleaning services ensure that individuals have access to a clean,
-                                    healthy, and comfortable environment by providing consistent housekeeping services
-                                    as per individual requirements. These services can comprise home cleaning, bathroom
-                                    cleaning, kitchen cleaning, vacuuming, sweeping and other household cleaning
-                                    services. NDIS cleaning services are offered in all major locations of Mornington
-                                    Peninsula, including Mornington, Frankston, Mount Eliza, Rosebud, Hastings, Dromana
-                                    and Rye.
-                                </p>
-                            </div>
-                            <br>
+                <div class="row align-items-center">
+                    <div class="col-xl-6 col-lg-6">
+                        <div class="hc-intro__content">
+                            <span class="hc-badge">NDIS Cleaning</span>
+                            <h1>NDIS Cleaning Mornington Peninsula</h1>
+                            <p>We provide friendly and reliable NDIS cleaning on the Mornington Peninsula. Our trained, police-checked cleaners help you keep your home clean, safe and comfortable, so you can focus on what matters. Our services include kitchen and bathroom cleaning, vacuuming, mopping, dusting, laundry, bed linen changes and rubbish removal. We offer regular weekly or fortnightly visits and one-off deep cleans. Our times are flexible, our pricing is clear, and we always respect your privacy and your belongings. We clean homes in <a href="cleaning-services-mornington">Mornington</a>, <a href="cleaning-services-mount-eliza">Mount Eliza</a>, <a href="cleaning-services-rosebud">Rosebud</a>, <a href="cleaning-services-dromana">Dromana</a>, Hastings and Safety Beach.</p>
+                            <ul class="hc-chips">
+                                <li><a href="cleaning-services-mornington">Mornington</a></li>
+                                <li><a href="cleaning-services-mount-eliza">Mount Eliza</a></li>
+                                <li><a href="cleaning-services-rosebud">Rosebud</a></li>
+                                <li><a href="cleaning-services-dromana">Dromana</a></li>
+                                <li><a href="cleaning-services-frankston">Frankston</a></li>
+                                <li><a href="cleaning-services-rye">Rye</a></li>
+                            </ul>
                             <div class="btn-box">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="">
                                     <span class="txt">Book now</span>
@@ -292,248 +261,268 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-xl-6">
-                        <div class="service-detail-img">
-                            <img src="assets/images/resources/ndis-cleaning-service.jpg" alt="NDIS Cleaning Services"
-                                class="img-fluid rounded" />
+                    <div class="col-xl-6 col-lg-6">
+                        <div class="hc-intro__media">
+                            <img src="assets/images/resources/ndis-cleaning-service.jpg" alt="NDIS cleaning services across the Mornington Peninsula">
                         </div>
                     </div>
-                    <!--End Team Details Middle Content-->
                 </div>
             </div>
         </section>
         <!--End Services Details -->
 
+        <section class="vc-trust">
+            <div class="container">
+                <div class="vc-trust__grid">
+                    <div class="vc-trust__item">
+                        <span class="vc-trust__icon"><span class="icon-clean"></span></span>
+                        <p>Police-Checked Cleaners</p>
+                    </div>
+                    <div class="vc-trust__item">
+                        <span class="vc-trust__icon"><span class="icon-household"></span></span>
+                        <p>Flexible Visit Times</p>
+                    </div>
+                    <div class="vc-trust__item">
+                        <span class="vc-trust__icon"><span class="icon-house"></span></span>
+                        <p>Same Cleaner Where Possible</p>
+                    </div>
+                    <div class="vc-trust__item">
+                        <span class="vc-trust__icon"><span class="icon-working-time"></span></span>
+                        <p>Clear Pricing</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-        <section class="blog-one">
+        <!-- What Is Included -->
+        <section class="hc-offers">
             <div class="container">
                 <div class="sec-title text-center">
                     <div class="sub-title">
                         <div class="text">
-                            <span>
-                                <h2>Specialised NDIS Cleaning Support for Safe Homes</h2>
-                            </span>
+                            <span>What’s Included</span>
                         </div>
                     </div>
-                    <p><br></p>
+                    <h2>What Is Included in NDIS Cleaning?</h2>
+                    <p class="hc-lead">Our NDIS cleaning covers the everyday jobs that keep your home clean, safe and comfortable. We tailor each visit to your needs, so you only get the help you want.</p>
                 </div>
-                <div class="row">
 
-
-
-                    <!--Start Blog One Single-->
-
-                    <div class="col-xl-4 col-lg-4 wow fadeInUp animated animated" data-wow-delay=".3s"
-                        style="visibility: visible; animation-delay: 0.3s; animation-name: fadeInUp;">
-                        <div class="blog-one__single">
-                            <div class="blog-one__single-img">
-                                <div class="inner">
-                                    <img src="assets\images\cleaning\ndis-cleaning-1.png" alt="#">
-                                </div>
-
-                            </div>
-
-                            <div class="blog-one__single__content">
-
-                                <h3>Specialised NDIS Cleaning Support</h3>
-                                <br>
-                                <p>Individualized NDIS cleaning support services are offered according to the
-                                    requirements of participants. These services enable the provision of safety and
-                                    comfort while ensuring the cleanliness of the living space.</p>
-
-
-
+                <div class="hc-offers__list">
+                    <article class="hc-offer">
+                        <div class="hc-offer__img">
+                            <img src="assets/images/cleaning/ndis-cleaning-2.png" alt="NDIS kitchen cleaning">
+                        </div>
+                        <div class="hc-offer__body">
+                            <span class="hc-offer__num">01</span>
+                            <h3>Kitchen</h3>
+                            <p>Wipe benchtops, the stovetop and the outside of appliances. Clean the sink and tap, clean the microwave inside and out, mop the floor, and empty the bin and take out the rubbish.</p>
+                            <div class="hc-offer__cta">
+                                <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
+                                    <span class="txt">Book Now</span>
+                                </a>
                             </div>
                         </div>
-                    </div>
-                    <!--End Blog One Single-->
+                    </article>
 
-                    <!--Start Blog One Single-->
-                    <div class="col-xl-4 col-lg-4 wow fadeInUp animated animated" data-wow-delay=".3s"
-                        style="visibility: visible; animation-delay: 0.3s; animation-name: fadeInUp;">
-                        <div class="blog-one__single">
-                            <div class="blog-one__single-img">
-                                <div class="inner">
-                                    <img src="assets\images\cleaning\ndis-cleaning-2.png" alt="#">
-                                </div>
-
-                            </div>
-
-                            <div class="blog-one__single__content">
-
-                                <h3>Bathroom and Kitchen Cleaning</h3>
-                                <br>
-                                <p>Bathroom and kitchen cleaning services involve keeping the hygiene level of the
-                                    bathrooms and kitchens clean and sanitized. These cleaning services include sink,
-                                    toilet, shower, benchtop, and floor services. </p>
-
-
-
+                    <article class="hc-offer hc-offer--reverse">
+                        <div class="hc-offer__img">
+                            <img src="assets/images/cleaning/ndis-cleaning-1.png" alt="NDIS bathroom and toilet cleaning">
+                        </div>
+                        <div class="hc-offer__body">
+                            <span class="hc-offer__num">02</span>
+                            <h3>Bathroom and Toilet</h3>
+                            <p>Clean and sanitise the toilet, shower, bath and basin. Wipe mirrors and surfaces, then mop the floor so the bathroom stays hygienic and comfortable.</p>
+                            <div class="hc-offer__cta">
+                                <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
+                                    <span class="txt">Book Now</span>
+                                </a>
                             </div>
                         </div>
-                    </div>
-                    <!--End Blog One Single-->
+                    </article>
 
-                    <!--Start Blog One Single-->
-                    <div class="col-xl-4 col-lg-4 wow fadeInDown animated animated" data-wow-delay=".3s"
-                        style="visibility: visible; animation-delay: 0.3s; animation-name: fadeInDown;">
-                        <div class="blog-one__single">
-                            <div class="blog-one__single-img">
-                                <div class="inner">
-                                    <img src="assets\images\cleaning\ndis-cleaning-3.png" alt="#">
-                                </div>
-
-                            </div>
-
-                            <div class="blog-one__single__content">
-
-                                <h3>Deep Cleaning Services</h3>
-                                <br>
-                                <p>These services offer cleaning services for the difficult-to-clean places in the house
-                                    that may be covered in dirt & dust. Such services will assist in improving
-                                    the cleanliness of the home while at the same time creating a safe
-                                    environment for the NDIS participant.</p>
-
-
-
+                    <article class="hc-offer">
+                        <div class="hc-offer__img">
+                            <img src="assets/images/cleaning/ndis-cleaning-5.png" alt="NDIS bedrooms and living areas cleaning">
+                        </div>
+                        <div class="hc-offer__body">
+                            <span class="hc-offer__num">03</span>
+                            <h3>Bedrooms and Living Areas</h3>
+                            <p>Dust furniture and surfaces, vacuum carpets and rugs, mop hard floors, and tidy and make the bed so your living spaces feel fresh and organised.</p>
+                            <div class="hc-offer__cta">
+                                <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
+                                    <span class="txt">Book Now</span>
+                                </a>
                             </div>
                         </div>
-                    </div>
-                    <!--End Blog One Single-->
+                    </article>
 
+                    <article class="hc-offer hc-offer--reverse">
+                        <div class="hc-offer__img">
+                            <img src="assets/images/cleaning/ndis-cleaning-4.png" alt="NDIS laundry and linen assistance">
+                        </div>
+                        <div class="hc-offer__body">
+                            <span class="hc-offer__num">04</span>
+                            <h3>Laundry and Linen</h3>
+                            <p>Wash, dry and fold clothes, change bed linen and put clean items away. Extra help can include wiping doors, handles and light switches, cleaning windows inside and sills, taking out the recycling, and one-off deep cleans.</p>
+                            <div class="hc-offer__cta">
+                                <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
+                                    <span class="txt">Book Now</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
                 </div>
-                <div class="row">
 
+                <p class="hc-lead" style="margin-top: 40px; text-align: center;">We visit weekly, fortnightly or as a one-off, and we clean homes across the Mornington Peninsula, including Mornington, Rosebud and Frankston. We work around your routine and always respect your privacy and your belongings. Not sure what you need? Just tell us, and we will build a cleaning plan that suits your home. Funding for NDIS cleaning depends on what is in your plan, so it is a good idea to check with your support coordinator or plan manager.</p>
+            </div>
+        </section>
 
-
-                    <!--Start Blog One Single-->
-
-                    <div class="col-xl-6 col-lg-6 wow fadeInDown animated animated" data-wow-delay=".3s"
-                        style="visibility: visible; animation-delay: 0.3s; animation-name: fadeInDown;">
-                        <div class="blog-one__single">
-                            <div class="blog-one__single-img">
-                                <div class="inner">
-                                    <img src="assets\images\cleaning\ndis-cleaning-4.png" alt="#">
-                                </div>
-
+        <!-- Who Can Use / How to Pay -->
+        <section class="hc-why">
+            <div class="container">
+                <div class="hc-why__inner">
+                    <div class="sec-title text-center">
+                        <div class="sub-title">
+                            <div class="text">
+                                <span>Support &amp; Funding</span>
                             </div>
-
-                            <div class="blog-one__single__content">
-
-                                <h3>Laundry Assistance Services</h3>
-                                <br>
-                                <p>The services of laundry assistance enable provision of support for everyday
-                                    activities through the processes of cleaning of laundry, organizing, and completion
-                                    of other household duties. The aim of such services is the provision of a clean,
-                                    organized and comfortable home environment for participants.</p>
-
-
-
+                        </div>
+                        <h2>Who Can Use Our NDIS Cleaning Services?</h2>
+                    </div>
+                    <p class="hc-why__lead">Our service is for anyone who could use a hand with cleaning at home. We always treat you and your home with respect. Our goal is to support your independence and make your day a little easier.</p>
+                    <div class="hc-why-grid">
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-house"></span></span>
+                            <div>
+                                <h3>NDIS Participants</h3>
+                                <p>NDIS participants living in their own home or rental who need reliable domestic cleaning support.</p>
+                            </div>
+                        </div>
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-household"></span></span>
+                            <div>
+                                <h3>Families and Carers</h3>
+                                <p>Families and carers who need some extra support to keep the home clean, safe and comfortable.</p>
+                            </div>
+                        </div>
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-packaging"></span></span>
+                            <div>
+                                <h3>Self-Managed Plans</h3>
+                                <p>People who manage their own plan choose their providers and pay us directly from their funds.</p>
+                            </div>
+                        </div>
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-working-time"></span></span>
+                            <div>
+                                <h3>Plan-Managed</h3>
+                                <p>People who use a plan manager can have our invoices paid for them. Every plan is different, so please check funding with your support coordinator or plan manager first.</p>
                             </div>
                         </div>
                     </div>
-
-                    <!--End Blog One Single-->
-
-                    <!--Start Blog One Single-->
-
-                    <div class="col-xl-6 col-lg-6 wow fadeInUp animated animated" data-wow-delay=".3s"
-                        style="visibility: visible; animation-delay: 0.3s; animation-name: fadeInUp;">
-                        <div class="blog-one__single">
-                            <div class="blog-one__single-img">
-                                <div class="inner">
-                                    <img src="assets\images\cleaning\ndis-cleaning-5.png" alt="#">
-                                </div>
-
-                            </div>
-
-                            <div class="blog-one__single__content">
-
-                                <h3>Regular Home Cleaning</h3>
-                                <br>
-                                <p>The provision of home cleaning services can ensure the cleanliness, orderliness, and
-                                    comfort of living conditions for NDIS participants. This service involves activities
-                                    such as vacuuming, surface cleaning, and other home
-                                    maintenance tasks that contribute to making daily living possible and guarantee a
-                                    healthy indoor living environment year-round.</p>
-
-                            </div>
-                        </div>
-                    </div>
-
-
-
-                    <!--End Blog One Single-->
-
-
                 </div>
             </div>
         </section>
 
-        <!--Start Our Cleaning Process -->
-        <section class="features-two">
+        <!-- Process -->
+        <section class="hc-process">
             <div class="container">
                 <div class="sec-title text-center">
-
-                    <h2>Process of Our NDIS Cleaning Services.</h2>
-                    <br>
+                    <div class="sub-title">
+                        <div class="text">
+                            <span>How It Works</span>
+                        </div>
+                    </div>
+                    <h2>Our NDIS Cleaning Process in Four Easy Steps</h2>
+                    <p class="hc-lead">Getting started with our NDIS cleaning is simple. Here are the steps.</p>
                 </div>
-                <div class="row">
-                    <div class="col-xl-12">
-                        <div class="features-two__inner">
-                            <div class="features-two__img">
-                                <img src="assets/images/ndis.jpeg" alt="#">
+                <div class="hc-steps hc-steps--4">
+                    <div class="hc-step">
+                        <div class="hc-step__num">1</div>
+                        <h3>Contact Us</h3>
+                        <p>Call us or fill in our online form. We will get back to you quickly with a free quote.</p>
+                    </div>
+                    <div class="hc-step">
+                        <div class="hc-step__num">2</div>
+                        <h3>Tell Us What You Need</h3>
+                        <p>We have a friendly chat about your home, the jobs you need done and how your NDIS plan is managed.</p>
+                    </div>
+                    <div class="hc-step">
+                        <div class="hc-step__num">3</div>
+                        <h3>We Agree on a Schedule</h3>
+                        <p>Together we choose the days and times that suit you, whether that is weekly, fortnightly or a one-off clean.</p>
+                    </div>
+                    <div class="hc-step">
+                        <div class="hc-step__num">4</div>
+                        <h3>We Clean Your Home</h3>
+                        <p>Our cleaner arrives on time, does the jobs you asked for and leaves you with a fresh, tidy home.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="hc-why">
+            <div class="container">
+                <div class="hc-why__inner">
+                    <div class="sec-title text-center">
+                        <div class="sub-title">
+                            <div class="text">
+                                <span>Why Choose Us</span>
                             </div>
-                            <ul class="features-two__list">
-                                <li class="wow fadeInLeft animated" data-wow-delay="100ms" data-wow-duration="1000ms"
-                                    style="visibility: visible; animation-duration: 1000ms; animation-delay: 100ms; animation-name: fadeInLeft;">
-                                    <div class="count-box counted"><span>1</span></div>
-                                    <div class="inner">
-                                        <h2>Initial Cleaning Assessment</h2>
-                                        <p>Cleaning needs are determined.</p>
-                                    </div>
-                                </li>
+                        </div>
+                        <h2>Why Choose Our NDIS Cleaning Services?</h2>
+                    </div>
 
-                                <li class="style2 style3 wow fadeInRight animated" data-wow-delay="0ms"
-                                    data-wow-duration="1000ms"
-                                    style="visibility: visible; animation-duration: 1000ms; animation-delay: 0ms; animation-name: fadeInRight;">
-                                    <div class="count-box counted"><span>2</span></div>
-                                    <div class="inner">
-                                        <h2 style="color:white">Cleaning Service Planning</h2>
-                                        <p> An appropriate cleaning plan is developed according to the needs of the
-                                            participants.</p>
-                                    </div>
-                                </li>
-                            </ul>
+                    <p class="hc-why__lead">We know that letting someone into your home is a big thing. That is why we focus on trust, respect and doing the job well every time.</p>
 
-                            <ul class="features-two__list">
-                                <li class="style3 wow fadeInLeft animated" data-wow-delay="100ms"
-                                    data-wow-duration="1000ms"
-                                    style="visibility: visible; animation-duration: 1000ms; animation-delay: 100ms; animation-name: fadeInLeft;">
-                                    <div class="count-box counted"><span>3</span></div>
-                                    <div class="inner">
-                                        <h2 style="color:white">Professional Home Cleaning</h2>
-                                        <p>Cleaning is performed efficiently and professionally.</p>
-                                    </div>
-                                </li>
-
-                                <li class="style2  wow fadeInRight animated" data-wow-delay="0ms"
-                                    data-wow-duration="1000ms"
-                                    style="visibility: visible; animation-duration: 1000ms; animation-delay: 0ms; animation-name: fadeInRight;">
-                                    <div class="count-box counted"><span>4</span></div>
-                                    <div class="inner">
-                                        <h2 >Final Inspection Support</h2>
-                                        <p>Checks are made to ensure that cleaning was done perfectly.
-                                        </p>
-                                    </div>
-                                </li>
-                            </ul>
+                    <div class="hc-why-grid">
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-house"></span></span>
+                            <div>
+                                <h3>Friendly, Trained Cleaners</h3>
+                                <p>Our team is trained in NDIS cleaning and takes real care with every home. We are patient, polite and happy to work at your pace.</p>
+                            </div>
+                        </div>
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-packaging"></span></span>
+                            <div>
+                                <h3>Police-Checked Staff</h3>
+                                <p>Every cleaner is police-checked, so you and your family can feel safe having us at home.</p>
+                            </div>
+                        </div>
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-working-time"></span></span>
+                            <div>
+                                <h3>Flexible Times</h3>
+                                <p>We work around your routine, whether you need weekly, fortnightly or one-off visits.</p>
+                            </div>
+                        </div>
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-household"></span></span>
+                            <div>
+                                <h3>The Same Cleaner Each Visit</h3>
+                                <p>Where we can, we send the same person each time, so you know who is coming and feel comfortable with them.</p>
+                            </div>
+                        </div>
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-clean"></span></span>
+                            <div>
+                                <h3>Respect for Your Privacy</h3>
+                                <p>We treat your home and your belongings with care, and we only do the jobs you ask us to do.</p>
+                            </div>
+                        </div>
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-window-cleaning"></span></span>
+                            <div>
+                                <h3>Clear Pricing</h3>
+                                <p>You get a free quote before we start. There are no hidden costs and no surprises.</p>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-        <!--End Our Cleaning Process -->
 
         <!--Start CTA  -->
         <section class="cta-one">
@@ -542,9 +531,7 @@
                 <div class="cta-one__inner">
                     <div class="text-box">
                         <h2>Need Reliable NDIS Cleaning Support?</h2><br>
-                        <p style="color:white"> Contact our team today to discuss your NDIS domestic assistance
-                            requirements and receive<br> a customised service plan tailored to your needs.
-                        </p>
+                        <p style="color:white">Contact our team today to discuss your NDIS domestic assistance requirements<br> and receive a free quote tailored to your needs.</p>
                     </div>
 
                     <div class="btn-box">
@@ -562,73 +549,6 @@
         <?php include "includes/reviews.php"; ?>
         <!-- review section -->
 
-
-        <!--Start Residential & Rental -->
-
-        <section class="job-one">
-            <div class="job-one__bg" style="background-image: url(assets/images/nds.png);"></div>
-            <div class="container">
-                <div class="row">
-                    <!--Start Job One Content-->
-                    <div class="col-xl-6">
-                        <div class="job-one__content">
-                            <div class="title">
-                                <h2>Why Choose Our NDIS Cleaning Services?</h2>
-                            </div>
-
-                            <div class="text-box">
-
-                                <div class="services-details-text2">
-                                    <p class="only-p">NDIS cleaning services aim to offer professional, dignified, and
-                                        regular assistance at home to participants. Each NDIS cleaning service is
-                                        offered with the emphasis placed on providing comfort, cleanliness, safety, and
-                                        specific cleaning assistance requirements.
-                                    </p>
-                                    <ul>
-                                        <li>
-                                            <p>Qualified and skilled cleaners</p>
-                                        </li>
-
-                                        <li>
-                                            <p>Customizable cleaning time frames based on participant needs
-                                            </p>
-                                        </li>
-
-                                        <li>
-                                            <p>Cleaning services personalized to fit your house perfectly
-                                            </p>
-                                        </li>
-                                        <li>
-                                            <p>Professional levels of cleanliness, hygiene, and safety
-
-                                            </p>
-                                        </li>
-                                        <li>
-                                            <p>Professional yet personal approach to our cleaning services
-
-                                            </p>
-                                        </li>
-                                        <li>
-                                            <p>Continuous assistance for all your home cleaning needs
-                                            </p>
-                                        </li>
-                                        <li>
-                                            <p>Striving to ensure your home is always safe, clean and comfortable to
-                                                live in
-                                            </p>
-                                        </li>
-                                    </ul>
-
-
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
-                    <!--End Job One Content-->
-                </div>
-            </div>
-        </section>
 
         <section class="about-two">
             <div class="sec-title text-center" style="margin-bottom:80px; z-index: 999;">
@@ -651,56 +571,46 @@
                             <li class="accordion block">
                                 <div class="acc-btn">
                                     <div class="icon-outer"><i class="icon-up-arrow"></i></div>
-                                    <h3>What will NDIS cleaning services cover?</h3>
+                                    <h3>What is included in NDIS cleaning?</h3>
                                 </div>
                                 <div class="acc-content">
-
-                                    <p>This may include services like vacuuming, mopping, dusting, bathroom cleaning,
-                                        kitchen cleaning, laundry assistance, and other cleaning services at home.</p>
+                                    <p>Our NDIS cleaning covers kitchen, bathroom and toilet, bedrooms and living areas, laundry and linen, plus extra help such as wiping doors and handles, cleaning windows inside and taking out recycling. We tailor each visit to your needs.</p>
                                 </div>
                             </li>
                             <li class="accordion block">
                                 <div class="acc-btn">
                                     <div class="icon-outer"><i class="icon-up-arrow"></i></div>
-                                    <h3> Is there an option of regular cleaning visits under NDIS?</h3>
+                                    <h3>Who can use your NDIS cleaning services?</h3>
                                 </div>
                                 <div class="acc-content">
-
-                                    <p>Yes, services of cleaning may be provided based on how frequently the client
-                                        needs cleaning services at their house.</p>
+                                    <p>Our service is for NDIS participants living in their own home or rental, families and carers who need extra support, people who manage their own plan, and people who use a plan manager.</p>
                                 </div>
                             </li>
                             <li class="accordion block">
                                 <div class="acc-btn">
                                     <div class="icon-outer"><i class="icon-up-arrow"></i></div>
-                                    <h3>Will there be services of bathroom cleaning under NDIS?</h3>
+                                    <h3>How do you pay for NDIS cleaning?</h3>
                                 </div>
                                 <div class="acc-content">
-
-                                    <p>Yes, services of cleaning bathrooms will include the cleaning of bathrooms
-                                        including toilet seats, baths, mirrors, and other areas in the bathroom.</p>
+                                    <p>Self-managed participants choose providers and pay us directly from their funds. Plan-managed participants have their plan manager pay our invoices. Funding depends on what is in your plan, so check with your support coordinator or plan manager first.</p>
                                 </div>
                             </li>
                             <li class="accordion block">
                                 <div class="acc-btn">
                                     <div class="icon-outer"><i class="icon-up-arrow"></i></div>
-                                    <h3>Will there be services for cleaning the kitchen under NDIS?</h3>
+                                    <h3>How often can you visit?</h3>
                                 </div>
                                 <div class="acc-content">
-
-                                    <p>Yes, services of cleaning the kitchen will include all sorts of kitchen cleaning
-                                        which includes cleaning of kitchen surfaces such as floor and bench etc.</p>
+                                    <p>We visit weekly, fortnightly or as a one-off deep clean. We work around your routine and agree on days and times that suit you.</p>
                                 </div>
                             </li>
                             <li class="accordion block">
                                 <div class="acc-btn">
                                     <div class="icon-outer"><i class="icon-up-arrow"></i></div>
-                                    <h3> Are there customizing options in cleaning services under NDIS?</h3>
+                                    <h3>Are your cleaners police-checked?</h3>
                                 </div>
                                 <div class="acc-content">
-
-                                    <p>Yes, cleaning services may be customized as per the needs of participants.
-                                    </p>
+                                    <p>Yes. Every cleaner is police-checked, so you and your family can feel safe having us at home.</p>
                                 </div>
                             </li>
                         </ul>
@@ -713,57 +623,49 @@
 
                     <div class="col-xl-6 col-lg-6 col-md-12">
                         <ul class="accordion-box">
-
-
                             <li class="accordion block">
                                 <div class="acc-btn">
                                     <div class="icon-outer"><i class="icon-up-arrow"></i></div>
-                                    <h3>Are the cleaning staff trained and professional?</h3>
+                                    <h3>Will I get the same cleaner each visit?</h3>
                                 </div>
                                 <div class="acc-content">
-                                    <p>Yes, the cleaning professionals are professionally trained to provide quality and
-                                        respectable cleaning support services.</p>
+                                    <p>Where we can, we send the same person each time, so you know who is coming and feel comfortable with them.</p>
                                 </div>
                             </li>
                             <li class="accordion block">
                                 <div class="acc-btn">
                                     <div class="icon-outer"><i class="icon-up-arrow"></i></div>
-                                    <h3>Which are the suburbs covered under NDIS Cleaning services?</h3>
+                                    <h3>Which suburbs do you cover?</h3>
                                 </div>
                                 <div class="acc-content">
-                                    <p>There are several suburbs covered in the NDIS Cleaning Services which we offer
-                                        including Mornington, Frankston, Mount Eliza, Rosebud, Hastings, Rye, Dromana
-                                        and other Mornington peninsula suburbs.</p>
+                                    <p>We clean homes across the Mornington Peninsula, including Mornington, Mount Eliza, Rosebud, Dromana, Hastings, Safety Beach and Frankston.</p>
                                 </div>
                             </li>
                             <li class="accordion block">
                                 <div class="acc-btn">
                                     <div class="icon-outer"><i class="icon-up-arrow"></i></div>
-                                    <h3>How do NDIS cleaning services help participants?</h3>
+                                    <h3>Do you offer one-off deep cleans?</h3>
                                 </div>
                                 <div class="acc-content">
-                                    <p>The NDIS cleaning services offered will ensure that your house remains safe and
-                                        clean for you.</p>
+                                    <p>Yes. As well as regular weekly or fortnightly visits, we offer one-off deep cleans when you need extra help.</p>
                                 </div>
                             </li>
                             <li class="accordion block">
                                 <div class="acc-btn">
                                     <div class="icon-outer"><i class="icon-up-arrow"></i></div>
-                                    <h3>Can one-time deep cleaning services be arranged?</h3>
+                                    <h3>Is laundry included?</h3>
                                 </div>
                                 <div class="acc-content">
-                                    <p>Yes, the one-off cleaning services will provide additional help to manage your
-                                        household responsibilities.</p>
+                                    <p>Yes. Laundry and linen support can include washing, drying and folding clothes, changing bed linen and putting clean items away.</p>
                                 </div>
                             </li>
                             <li class="accordion block">
                                 <div class="acc-btn">
                                     <div class="icon-outer"><i class="icon-up-arrow"></i></div>
-                                    <h3>Does the laundry service come along under the NDIS Cleaning services?</h3>
+                                    <h3>How do I get a free quote?</h3>
                                 </div>
                                 <div class="acc-content">
-                                    <p>Certainly, under laundry service, there would be the following services –
-                                        cleaning, drying, folding and even organizing of the households’ area.</p>
+                                    <p>Call us or fill in our online form. We will get back to you quickly with a free quote and a friendly chat about your home and how your NDIS plan is managed.</p>
                                 </div>
                             </li>
                         </ul>
@@ -773,6 +675,13 @@
             </div>
         </section>
         <!--End  Residential & Rental -->
+
+        <?php
+        $serviceBlogCategory = 'ndis-cleaning';
+        $serviceBlogTitle = 'NDIS Cleaning tips and guides';
+        $serviceBlogIntro = 'Practical advice from the Rest Easy team to help keep your home clean, safe and comfortable.';
+        include "includes/service-blog.php";
+        ?>
 
         <!--Start Footer One -->
         <?php include "includes/footer.php"; ?>

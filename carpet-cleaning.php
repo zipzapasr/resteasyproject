@@ -39,7 +39,7 @@
       "name": "Carpet Cleaning Services Mornington Peninsula",
       "serviceType": "Carpet Cleaning Service",
       "url": "https://resteasyservices.com.au/carpet-cleaning",
-      "description": "Professional carpet cleaning services across the Mornington Peninsula for residential and commercial properties. Services include steam carpet cleaning, stain removal, odour removal, end of lease carpet cleaning, office carpet cleaning, and routine carpet maintenance to keep carpets fresh, hygienic, and long-lasting.",
+      "description": "Professional carpet cleaning across the Mornington Peninsula using steam cleaning and hot water extraction for homes, offices and rentals. Services include residential and commercial carpet cleaning, end of lease carpet cleaning, and stain and odour removal for food spills, pet accidents and muddy traffic areas.",
       "provider": {
         "@type": "LocalBusiness",
         "name": "Rest Easy Services",
@@ -206,6 +206,7 @@
     <link rel="stylesheet" href="assets/css/style.css" />
     <link rel="stylesheet" href="assets/css/responsive.css" />
     <link rel="stylesheet" href="assets/css/color-1.css" />
+    <link rel="stylesheet" href="assets/css/blog.css?v=20260301" />
 
 
 </head>
@@ -254,24 +255,15 @@
                         <div class="hc-intro__content">
                             <span class="hc-badge">Carpet Cleaning</span>
                             <h1>Carpet Cleaning Mornington Peninsula | Expert Carpet Care</h1>
-                            <p>Mornington Peninsula carpet cleaning services keep your carpets clean, fresh, and hygienic through effective services like steam cleaning, stain removal, odour elimination and deep cleaning. Expert cleaners provide carpet cleaning across <a href="cleaning-services-mornington">Mornington</a>, <a href="cleaning-services-frankston">Frankston</a>, Mount Eliza, <a href="cleaning-services-rosebud">Rosebud</a>, <a href="cleaning-services-rye">Rye</a>, Hastings, <a href="cleaning-services-dromana">Dromana</a>, and neighbouring regions of the Mornington Peninsula.</p>
+                            <p>Carpets pick up a lot over time. Stubborn stains, dirt in the fibres, pet hair and bad smells all build up, and before long the carpet looks worn and the whole room feels less fresh. Vacuuming helps, but it can’t reach all the dirt that settles deep down. That’s why many people in <a href="cleaning-services-mornington">Mornington</a>, <a href="cleaning-services-frankston">Frankston</a> and <a href="cleaning-services-mount-eliza">Mount Eliza</a> call us when their carpets start to look tired. We use steam cleaning, also called hot water extraction. It lifts out the dust and dirt that’s stuck in the carpet, even the old, stubborn kind. Whether it’s a family home in <a href="cleaning-services-rosebud">Rosebud</a>, a rental in <a href="cleaning-services-dromana">Dromana</a>, a holiday house in <a href="cleaning-services-rye">Rye</a> or an office in Hastings, we can get the carpet looking and smelling fresh again.</p>
                             <ul class="hc-chips">
                                 <li><a href="cleaning-services-mornington">Mornington</a></li>
                                 <li><a href="cleaning-services-frankston">Frankston</a></li>
-                                <li><span>Mount Eliza</span></li>
+                                <li><a href="cleaning-services-mount-eliza">Mount Eliza</a></li>
                                 <li><a href="cleaning-services-rosebud">Rosebud</a></li>
                                 <li><a href="cleaning-services-rye">Rye</a></li>
                                 <li><a href="cleaning-services-dromana">Dromana</a></li>
                             </ul>
-                            <div class="btn-box">
-                                <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="">
-                                    <span class="txt">Book now</span>
-                                </a>
-                                <a style="margin-left:5px" class="thm-btn" href="tel:0429 780 896">
-                                    <span class="txt">Call Us</span>
-                                </a>
-                            </div>
-                            <br>
                             <div class="btn-box">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="">
                                     <span class="txt">Book now</span>
@@ -324,8 +316,8 @@
                             <span>Our Services</span>
                         </div>
                     </div>
-                    <h2>Advanced Carpet Cleaning Services for Households and Businesses</h2>
-                    <p class="hc-lead">From everyday dirt and allergens to tough stains and end-of-lease presentations, our carpet cleaning options are designed for homes, offices and rental properties across the Mornington Peninsula.</p>
+                    <h2>Expert Carpet Cleaning for Homes, Offices and Rentals</h2>
+                    <p class="hc-lead">Steam cleaning and hot water extraction for family homes, rental properties and workplaces across the Mornington Peninsula.</p>
                 </div>
 
                 <div class="hc-offers__list">
@@ -335,8 +327,8 @@
                         </div>
                         <div class="hc-offer__body">
                             <span class="hc-offer__num">01</span>
-                            <h3>Residential Carpet Cleaning Services</h3>
-                            <p>Residential carpet cleaning is intended to ensure that your carpets are always kept clean and hygienic through removal of dirt, dust, stains, allergens, and bacteria that are stuck in the carpets' fibres.</p>
+                            <h3>Residential Carpet Cleaning</h3>
+                            <p>The carpets in your home take a lot of daily wear. Dust, spills, pet hair and dirt from shoes all end up deep in the fibres, and a vacuum can’t get it all out. Our steam cleaning pulls out that built-up dirt and grime and lifts the stains too. When we’re done, your carpets look cleaner and feel fresh again.</p>
                             <div class="hc-offer__cta">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
                                     <span class="txt">Book Now</span>
@@ -351,8 +343,8 @@
                         </div>
                         <div class="hc-offer__body">
                             <span class="hc-offer__num">02</span>
-                            <h3>Commercial Carpet Cleaning Services</h3>
-                            <p>Commercial carpet cleaning caters for carpets used in offices, retail shops and other business spaces. The cleaning process removes dirt, stains and other impurities so premises stay presentable and hygienic.</p>
+                            <h3>Commercial Carpet Cleaning</h3>
+                            <p>Office carpets get walked on all day, so dirt, spills and bad smells build up fast. We use hot water to wash out the grime that’s stuck deep in the carpet. It works well for offices, retail stores, clinics and studios, and it keeps your space looking tidy for staff and customers.</p>
                             <div class="hc-offer__cta">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
                                     <span class="txt">Book Now</span>
@@ -362,29 +354,13 @@
                     </article>
 
                     <article class="hc-offer">
-                        <div class="hc-offer__img">
-                            <img src="assets/images/cleaning/carpet-cleaning-3.png" alt="Deep steam carpet cleaning">
-                        </div>
-                        <div class="hc-offer__body">
-                            <span class="hc-offer__num">03</span>
-                            <h3>Deep Steam Carpet Cleaning Services</h3>
-                            <p>Hot water extraction provides deep steam carpet cleaning that helps eliminate embedded dirt, germs, bacteria, stains and other allergens from the carpet — an important step toward cleaner, fresher flooring.</p>
-                            <div class="hc-offer__cta">
-                                <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
-                                    <span class="txt">Book Now</span>
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="hc-offer hc-offer--reverse">
                         <div class="hc-offer__img">
                             <img src="assets/images/cleaning/carpet-cleaning-4.png" alt="End of lease carpet cleaning">
                         </div>
                         <div class="hc-offer__body">
-                            <span class="hc-offer__num">04</span>
-                            <h3>End of Lease Carpet Cleaning Services</h3>
-                            <p>End of lease carpet cleaning helps leave rented premises in good condition for inspection. Deep cleaning, stain treatment and odour elimination support a cleaner presentation at handover. Pair it with our <a href="vacate-cleaning">vacate cleaning</a> service when you need a full property clean.</p>
+                            <span class="hc-offer__num">03</span>
+                            <h3>End of Lease Carpet Cleaning</h3>
+                            <p>Before your final inspection, the carpet needs to look its best. Over a tenancy, normal living leaves dust, spills and marks behind. We use hot water extraction to clear that build-up from the fibres, so the carpet is ready for handover. It’s a great choice for rentals where the carpet needs a clean before you move out of the unit. Pair it with our <a href="vacate-cleaning">vacate cleaning</a> service when you need a full property clean.</p>
                             <div class="hc-offer__cta">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
                                     <span class="txt">Book Now</span>
@@ -392,22 +368,46 @@
                             </div>
                         </div>
                     </article>
+                </div>
+            </div>
+        </section>
 
-                    <article class="hc-offer">
-                        <div class="hc-offer__img">
-                            <img src="assets/images/cleaning/carpet-cleaning-5.png" alt="Stain and odour carpet cleaning">
-                        </div>
-                        <div class="hc-offer__body">
-                            <span class="hc-offer__num">05</span>
-                            <h3>Stain and Odour Carpet Cleaning Services</h3>
-                            <p>Stain and odour carpet cleaning uses targeted techniques to treat tough stains, beverage spills, pet odours and other marks that everyday vacuuming leaves behind.</p>
-                            <div class="hc-offer__cta">
-                                <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
-                                    <span class="txt">Book Now</span>
-                                </a>
+        <!-- Stain & Odour Removal -->
+        <section class="hc-why">
+            <div class="container">
+                <div class="hc-why__inner">
+                    <div class="sec-title text-center">
+                        <div class="sub-title">
+                            <div class="text">
+                                <span>Stain &amp; Odour Care</span>
                             </div>
                         </div>
-                    </article>
+                        <h2>Carpet Stain &amp; Odour Removal Mornington Peninsula</h2>
+                    </div>
+                    <p class="hc-why__lead">There are certain stains and smells that simply refuse to be removed. A spill or a pet incident can leave a stain and a lingering smell that persists for several weeks. We clean them all.</p>
+                    <div class="hc-why-grid hc-why-grid--3">
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-clean"></span></span>
+                            <div>
+                                <h3>Food and Drink Stains</h3>
+                                <p>Coffee, red wine, fruit juice, oily sauces. All of these stains will sink into your carpet quickly and become more stubborn as time passes by. If there is a lingering stain that refuses to go away, we will help you remove it.</p>
+                            </div>
+                        </div>
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-household"></span></span>
+                            <div>
+                                <h3>Pet Stains and Smells</h3>
+                                <p>Pets have accidents, and we know it’s no fun to deal with. We clean the mark and the smell that comes with it. We also take out the pet hair and loose skin flakes stuck down in the carpet, so the room feels fresher for you and your pet.</p>
+                            </div>
+                        </div>
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-house"></span></span>
+                            <div>
+                                <h3>Mud and Dirt Marks</h3>
+                                <p>Think of the muddy shoes by the front door. Dirt gets walked in every day and ends up pressed deep into the carpet. You’ll see it most near entrances and hallways, where the carpet starts to look flat and grubby. We wash that dirt out, and the carpet looks much brighter afterwards.</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -421,28 +421,39 @@
                             <span>How It Works</span>
                         </div>
                     </div>
-                    <h2>Our Carpet Cleaning Services Process</h2>
+                    <h2>Our Carpet Cleaning Process</h2>
+                    <p class="hc-lead">Professional carpet cleaning entails a whole lot more than just cleaning the carpet surface. The process is targeted at removal of loose dirt, cleaning and treatment of stains, and cleaning of the carpet fibres.</p>
                 </div>
-                <div class="hc-steps">
+                <div class="hc-steps hc-steps--3">
                     <div class="hc-step">
                         <div class="hc-step__num">1</div>
-                        <h3>Carpet Assessment</h3>
-                        <p>Carpet inspection and assessment to review cleaning needs before work begins.</p>
+                        <h3>Carpet Inspection &amp; Analysis</h3>
+                        <p>The carpet is analyzed to find out its condition, material used, visible stains, heavy traffic zones, and other special cleaning needs. It helps to come up with the most appropriate method of cleaning.</p>
                     </div>
                     <div class="hc-step">
                         <div class="hc-step__num">2</div>
-                        <h3>Stain &amp; Pre-Treatment</h3>
-                        <p>Pre-treatment and stain removal to improve cleaning effectiveness across the carpet.</p>
+                        <h3>Pre-Vacuuming</h3>
+                        <p>All loose dirt, dust, hair, and other surface particles are removed prior to cleaning. It makes sure that the carpet fibres are ready for cleaning and allow deep cleaning to concentrate on dirt.</p>
                     </div>
                     <div class="hc-step">
                         <div class="hc-step__num">3</div>
-                        <h3>Deep Carpet Cleaning</h3>
-                        <p>Deep cleaning process for fresher, more hygienic carpets throughout the property.</p>
+                        <h3>Stain Cleaning &amp; Pre-Cleaning</h3>
+                        <p>Stains, spills, and heavily soiled areas are cleaned before the actual cleaning process begins. The right pre-cleaning loosens dirt and stains from the carpet fibres before extraction.</p>
                     </div>
                     <div class="hc-step">
                         <div class="hc-step__num">4</div>
-                        <h3>Drying &amp; Final Inspection</h3>
-                        <p>Final drying and quality check for a clean carpet finish before we leave.</p>
+                        <h3>Deep Steam Carpet Cleaning</h3>
+                        <p>Steam cleaning or hot water extraction is applied when the deeper fibres need to be cleaned. This will help in removing dirt, dust, allergens and residue that might be trapped in the carpet.</p>
+                    </div>
+                    <div class="hc-step">
+                        <div class="hc-step__num">5</div>
+                        <h3>Deodorising &amp; Carpet Grooming</h3>
+                        <p>If your carpet has a smell from spills, pets or everyday use, we treat that as well. Then we brush the fibres so they all lie flat and the carpet looks neat again.</p>
+                    </div>
+                    <div class="hc-step">
+                        <div class="hc-step__num">6</div>
+                        <h3>Drying &amp; Finishing Inspection</h3>
+                        <p>Once the carpet has been cleaned, excess water is removed to speed up the drying process. It will then be inspected to make sure all the areas that needed treatment are clean.</p>
                     </div>
                 </div>
             </div>
@@ -458,57 +469,55 @@
                                 <span>Why Choose Us</span>
                             </div>
                         </div>
-                        <h2>Why Choose Our Carpet Cleaning Services in Mornington Peninsula?</h2>
+                        <h2>Why Choose Our Professional Carpet Cleaning Services?</h2>
                     </div>
 
-                    <p class="hc-why__lead">Selecting professional carpet cleaning goes a long way in keeping homes and workplaces clean and healthy. Professional cleaners improve the appearance of carpets while removing stains, dirt and odours so your property stays fresher for longer.</p>
+                    <p class="hc-why__lead">Keeping carpets clean can be difficult with everyday foot traffic, spills, dust and general use. Professional carpet cleaning provides a practical way to refresh carpets and maintain a cleaner indoor environment.</p>
 
                     <div class="hc-why-grid">
                         <div class="hc-why-item hc-why-item--detail">
                             <span class="hc-why-item__icon"><span class="icon-house"></span></span>
                             <div>
-                                <h3>Experienced Specialists</h3>
-                                <p>Experienced and professional carpet cleaning specialists who understand different carpet types and property needs.</p>
-                            </div>
-                        </div>
-                        <div class="hc-why-item hc-why-item--detail">
-                            <span class="hc-why-item__icon"><span class="icon-working-time"></span></span>
-                            <div>
-                                <h3>Flexible Booking</h3>
-                                <p>Flexible booking and cleaning schedule options to suit busy households and commercial premises.</p>
+                                <h3>Experienced Cleaning Team</h3>
+                                <p>Skilled cleaners with experience handling carpets in homes, rental properties and commercial spaces.</p>
                             </div>
                         </div>
                         <div class="hc-why-item hc-why-item--detail">
                             <span class="hc-why-item__icon"><span class="icon-packaging"></span></span>
                             <div>
-                                <h3>Advanced Methods</h3>
-                                <p>Advanced carpet cleaning equipment and methods for thorough, consistent results.</p>
-                            </div>
-                        </div>
-                        <div class="hc-why-item hc-why-item--detail">
-                            <span class="hc-why-item__icon"><span class="icon-clean"></span></span>
-                            <div>
-                                <h3>High Standards</h3>
-                                <p>High standards of cleanliness and carpet care on every job we complete.</p>
+                                <h3>Suitable for Different Carpet Needs</h3>
+                                <p>Cleaning services are available for routine carpet maintenance, heavily used areas, rental properties and carpets requiring extra care.</p>
                             </div>
                         </div>
                         <div class="hc-why-item hc-why-item--detail">
                             <span class="hc-why-item__icon"><span class="icon-household"></span></span>
                             <div>
                                 <h3>Stain &amp; Odour Solutions</h3>
-                                <p>Deep stain, dirt and odour removal solutions for everyday messes and tougher build-up.</p>
+                                <p>Help with common carpet problems such as food and drink spills, pet accidents, visible stains and unwanted odours.</p>
+                            </div>
+                        </div>
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-clean"></span></span>
+                            <div>
+                                <h3>Residential &amp; Commercial Services</h3>
+                                <p>Carpet cleaning is available for houses, apartments, offices, rental properties and commercial premises.</p>
+                            </div>
+                        </div>
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-working-time"></span></span>
+                            <div>
+                                <h3>Flexible Service Options</h3>
+                                <p>One-off carpet cleaning and ongoing cleaning can be arranged depending on the property’s requirements.</p>
                             </div>
                         </div>
                         <div class="hc-why-item hc-why-item--detail">
                             <span class="hc-why-item__icon"><span class="icon-window-cleaning"></span></span>
                             <div>
-                                <h3>Reliable Service</h3>
-                                <p>Reliable and consistent carpet cleaning services for homes and businesses across the Peninsula.</p>
+                                <h3>Professional &amp; Reliable Service</h3>
+                                <p>A straightforward cleaning service focused on delivering clean, fresh and presentable carpets without unnecessary hassle.</p>
                             </div>
                         </div>
                     </div>
-
-                    <p class="hc-why__note">Dependable carpet cleaning to help improve the look and hygiene of your house or business premises on the Mornington Peninsula.</p>
                 </div>
             </div>
         </section>
@@ -683,6 +692,14 @@
             </div>
         </section>
         <!--End  Residential & Rental -->
+
+        <?php
+        $serviceBlogCategory = 'carpet-cleaning';
+        $serviceBlogLimit = 3;
+        $serviceBlogTitle = 'Carpet Cleaning tips and guides';
+        $serviceBlogIntro = 'Practical advice from the Rest Easy team on carpet care, stains and professional cleaning.';
+        include "includes/service-blog.php";
+        ?>
 
         <!--Start Footer One -->
         <?php include "includes/footer.php"; ?>

@@ -205,6 +205,7 @@
     <link rel="stylesheet" href="assets/css/style.css" />
     <link rel="stylesheet" href="assets/css/responsive.css" />
     <link rel="stylesheet" href="assets/css/color-1.css" />
+    <link rel="stylesheet" href="assets/css/blog.css?v=20260301" />
 
 
 </head>
@@ -716,6 +717,14 @@
 
 
         <!--End FAQs -->
+
+        <?php
+        $serviceBlogCategory = 'linen-hire';
+        $serviceBlogLimit = 3;
+        $serviceBlogTitle = 'Linen Hire tips and guides';
+        $serviceBlogIntro = 'Practical advice from the Rest Easy team on linen hire, hospitality linen and short-stay turnover.';
+        include "includes/service-blog.php";
+        ?>
 
         <!--Start Footer One -->
         <?php include "includes/footer.php"; ?>

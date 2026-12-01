@@ -4,18 +4,18 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>High Pressure Cleaning Mornington Peninsula Experts</title>
+    <title>Pressure Cleaning Mornington Peninsula | Rest Easy Services</title>
     <meta name="description"
-        content="High pressure cleaning services in Mornington Peninsula for driveways, patios, walls, and outdoor areas, delivering clean, fresh, and spotless surfaces." />
+        content="Mornington Peninsula pressure cleaning for driveways, roofs, decks and exteriors. Clear pricing, eco-friendly methods and the right pressure for every surface." />
     <meta name="keywords"
-        content="pressure washing, pressure cleaning, driveway cleaning, power washing mornington peninsula" />
+        content="pressure washing, pressure cleaning, driveway cleaning, power washing mornington peninsula, roof cleaning, soft washing" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://resteasyservices.com.au/pressure-washing" />
 
     <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="High Pressure Cleaning Mornington Peninsula Experts" />
+    <meta property="og:title" content="Pressure Cleaning Mornington Peninsula | Rest Easy Services" />
     <meta property="og:description"
-        content="High pressure cleaning services in Mornington Peninsula for driveways, patios, walls, and outdoor areas, delivering clean, fresh, and spotless surfaces." />
+        content="Mornington Peninsula pressure cleaning for driveways, roofs, decks and exteriors. Clear pricing, eco-friendly methods and the right pressure for every surface." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://resteasyservices.com.au/pressure-washing" />
     <meta property="og:image" content="https://resteasyservices.com.au/assets/images/resources/main-logo2.png" />
@@ -24,9 +24,9 @@
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="High Pressure Cleaning Mornington Peninsula Experts" />
+    <meta name="twitter:title" content="Pressure Cleaning Mornington Peninsula | Rest Easy Services" />
     <meta name="twitter:description"
-        content="High pressure cleaning services in Mornington Peninsula for driveways, patios, walls, and outdoor areas, delivering clean, fresh, and spotless surfaces." />
+        content="Mornington Peninsula pressure cleaning for driveways, roofs, decks and exteriors. Clear pricing, eco-friendly methods and the right pressure for every surface." />
     <meta name="twitter:image" content="https://resteasyservices.com.au/assets/images/resources/main-logo2.png" />
 
     <!-- Schema.org JSON-LD -->
@@ -36,10 +36,10 @@
   "@graph": [
     {
       "@type": "Service",
-      "name": "Pressure Washing Mornington Peninsula",
+      "name": "Pressure Cleaning Mornington Peninsula",
       "serviceType": "Pressure Washing Service",
       "url": "https://resteasyservices.com.au/pressure-washing",
-      "description": "Professional pressure washing services across the Mornington Peninsula for residential and commercial properties. Services include cleaning driveways, pathways, walls, roofs, gutters, decks, fences, patios, car parks, and building exteriors to remove dirt, mould, algae, grease, stains, and grime.",
+      "description": "Professional pressure cleaning across the Mornington Peninsula for driveways, paths, roofs, decks, fences, house exteriors, shopfronts and commercial sites. Right pressure for every surface, including soft washing for roofs and delicate areas.",
       "provider": {
         "@type": "LocalBusiness",
         "name": "Rest Easy Services",
@@ -56,26 +56,12 @@
         }
       },
       "areaServed": [
-        {
-          "@type": "City",
-          "name": "Mornington"
-        },
-        {
-          "@type": "City",
-          "name": "Mount Eliza"
-        },
-        {
-          "@type": "City",
-          "name": "Rosebud"
-        },
-        {
-          "@type": "City",
-          "name": "Dromana"
-        },
-        {
-          "@type": "City",
-          "name": "Frankston"
-        }
+        { "@type": "City", "name": "Mornington" },
+        { "@type": "City", "name": "Mount Eliza" },
+        { "@type": "City", "name": "Somerville" },
+        { "@type": "City", "name": "Rosebud" },
+        { "@type": "City", "name": "Dromana" },
+        { "@type": "City", "name": "Frankston" }
       ]
     },
     {
@@ -83,82 +69,82 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What is pressure washing used for?",
+          "name": "Will pressure washing damage my surfaces?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Pressure washing uses high-pressure water to remove dirt, mould, algae, grease, stains, and grime from exterior surfaces such as driveways, walls, roofs, patios, and other outdoor areas."
+            "text": "Not when it is done properly. We choose the right pressure and method for each surface from concrete and pavers to timber and render. Softer surfaces get a gentler wash so they stay safe."
           }
         },
         {
           "@type": "Question",
-          "name": "Which surfaces can be pressure cleaned?",
+          "name": "What chemicals do you use when pressure washing?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Pressure washing can be used on driveways, pathways, house exteriors, roofs, gutters, decks, fences, patios, car parks, building exteriors, and many other outdoor hard surfaces."
+            "text": "We use cleaning solutions suited to each surface. These can include mild detergents and mould and algae treatments. High pressure alone often cannot remove growth at the root so we treat it first."
           }
         },
         {
           "@type": "Question",
-          "name": "Is pressure washing safe for all surfaces?",
+          "name": "Are your chemicals safe for plants and pets?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, when performed using the correct pressure settings and professional techniques, pressure washing safely cleans a variety of surfaces without causing damage."
+            "text": "We wet nearby plants first and keep treatments away from garden beds. We rinse every surface well and tell you how long to keep kids and pets off the area until it has fully dried."
           }
         },
         {
           "@type": "Question",
-          "name": "How often should pressure washing be done?",
+          "name": "How long does a pressure wash take?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Most properties benefit from professional pressure washing once or twice a year, depending on weather conditions, dirt build-up, and the surrounding environment."
+            "text": "Most homes take a few hours. Larger properties and roofs and commercial sites can take longer. We give you a time estimate with your written quote so you know what to expect before we start."
           }
         },
         {
           "@type": "Question",
-          "name": "Can pressure washing remove tough stains?",
+          "name": "Do I need to be home during the job?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, pressure washing effectively removes oil stains, tyre marks, moss, algae, grease, and deeply embedded dirt from concrete, paving, and other exterior surfaces."
+            "text": "Usually not. We just need access to the areas we are washing and a working outdoor tap. We let you know when we arrive and show you the finished result when you are ready."
           }
         },
         {
           "@type": "Question",
-          "name": "Do you use chemicals in pressure washing?",
+          "name": "What if it rains on the day?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "High-pressure water is used for most cleaning tasks. Eco-friendly cleaning solutions may also be applied when needed to remove stubborn stains or heavy biological growth."
+            "text": "Light rain does not stop most jobs. If the weather is too wet or windy for a safe and quality result we will reschedule to the next suitable day at no extra charge."
           }
         },
         {
           "@type": "Question",
-          "name": "How long does pressure washing take?",
+          "name": "How often should I pressure wash my property?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The duration depends on the size and condition of the area being cleaned. Small residential jobs may take a few hours, while larger commercial projects require additional time."
+            "text": "Most properties need it every 12 to 24 months. Homes near the coast or in damp and shaded spots may need it more often because salt and moss and algae build up faster."
           }
         },
         {
           "@type": "Question",
-          "name": "Which areas are covered by pressure washing services?",
+          "name": "Can you remove oil stains and rust marks?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Pressure washing services are available throughout the Mornington Peninsula, Frankston, Brighton, south-eastern Melbourne, Rye, Sorrento, Rosebud, Dromana, Mornington, Mount Eliza, St Kilda, Cheltenham, Donvale, Box Hill, Burwood, and surrounding suburbs."
+            "text": "We can lift most oil stains and tyre marks and many rust marks from concrete and pavers. Older or deeper stains may fade rather than disappear. We tell you what to expect before we start."
           }
         },
         {
           "@type": "Question",
-          "name": "Why is professional pressure washing better than DIY cleaning?",
+          "name": "Do you pressure wash roofs?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Professional pressure washing uses commercial-grade equipment, controlled pressure settings, and proper cleaning techniques to achieve deeper cleaning results while helping prevent surface damage and reducing water waste."
+            "text": "Yes. We remove moss and lichen and dirt from tile and Colorbond roofs using methods that suit the material. We do not use high pressure on fragile tiles."
           }
         },
         {
           "@type": "Question",
-          "name": "Do you offer both residential and commercial pressure washing?",
+          "name": "How do I get a quote?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, pressure washing services are available for homes, apartments, offices, warehouses, retail stores, industrial facilities, and large commercial properties."
+            "text": "Fill in our short form or call 0429 780 896. Send a few photos of the areas you want washed and we will reply with a clear written quote within one business day."
           }
         }
       ]
@@ -212,9 +198,6 @@
 
 <body>
 
-
-
-
     <div class="page-wrapper">
 
         <!--Start Main Header One-->
@@ -241,7 +224,7 @@
                     <ul class="thm-breadcrumb">
                         <li><a href="index.php">Home</a></li>
                         <li><span class="icon-right"></span></li>
-                        <li> Pressure Washing </li>
+                        <li>Pressure Washing</li>
                     </ul>
                 </div>
             </div>
@@ -249,32 +232,22 @@
         <!--End Page Header-->
 
         <!--Start Services Details -->
-        <section style="background-color: #f1f3f2;" class="team-details__middle">
-
+        <section class="hc-intro">
             <div class="container">
-                <div class="row">
-                    <!--Start Team Details Middle Content-->
-                    <div class="col-xl-6">
-                        <div class="team-details__middle-content">
-                            <div class="title">
-                                <h1>High Pressure Cleaning Mornington Peninsula Experts</h1>
-                            </div>
-                            <div class="text-box">
-                                <p>We offer high-pressure cleaning for residential and commercial locations on the
-                                    entire Mornington Peninsula. High-pressure Clean is the perfect way to rejuvenate
-                                    Driveways, Patios, Walls, Roofs, Footpaths, Decking, Fencing and other external
-                                    surfaces by removing dirt and built up grime, mould, algae grease and stains.
-                                    <br><br>
-                                    We are proud to offer our services to clients located in and around the following
-                                    suburbs and neighbourhoods: Somerville, Blairgowrie, Tootgarook, Rye, Rosebud,
-                                    Dromana, Mount Eliza, Glen Waverley, Wheelers Hill, Mt Waverley, Toorak, Doncaster,
-                                    Donvale ,and Box Hill all with dependability ,and service to keep your property
-                                    looking clean, fresh and well-maintained.
-
-
-                                </p>
-                            </div>
-                            <br>
+                <div class="row align-items-center">
+                    <div class="col-xl-6 col-lg-6">
+                        <div class="hc-intro__content">
+                            <span class="hc-badge">Pressure Cleaning</span>
+                            <h1>Pressure Cleaning Mornington Peninsula</h1>
+                            <p>Mould, algae and moss grow fast on homes in <a href="cleaning-services-mount-eliza">Mount Eliza</a>, <a href="cleaning-services-mornington">Mornington</a> and Somerville because the air is damp, shady and close to the sea. Our Mornington Peninsula pressure cleaning service removes this buildup from driveways, paths, roofs and decks, so your property looks clean and is safer to walk on. We use the right pressure for every surface, including gentle soft washing for roofs and delicate areas so nothing gets damaged. Our products are eco-friendly, and our equipment saves water. You get clear pricing, on-time arrival, and a tidy property when we finish.</p>
+                            <ul class="hc-chips">
+                                <li><a href="cleaning-services-mornington">Mornington</a></li>
+                                <li><a href="cleaning-services-mount-eliza">Mount Eliza</a></li>
+                                <li><a href="cleaning-services-frankston">Frankston</a></li>
+                                <li><a href="cleaning-services-rosebud">Rosebud</a></li>
+                                <li><a href="cleaning-services-dromana">Dromana</a></li>
+                                <li><a href="cleaning-services-rye">Rye</a></li>
+                            </ul>
                             <div class="btn-box">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="">
                                     <span class="txt">Book now</span>
@@ -285,419 +258,283 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-xl-6">
-                        <div class="service-detail-img">
-                            <img src="assets\images\cleaning\pressure-cleaning-top.png" alt="Cleaning Services"
-                                class="img-fluid rounded" />
+                    <div class="col-xl-6 col-lg-6">
+                        <div class="hc-intro__media">
+                            <img src="assets/images/cleaning/pressure-cleaning-top.png" alt="Pressure cleaning across the Mornington Peninsula">
                         </div>
                     </div>
-                    <!--End Team Details Middle Content-->
                 </div>
             </div>
         </section>
         <!--End Services Details -->
 
-        <!-- new section  -->
-        <section class="blog-one">
+        <section class="vc-trust">
             <div class="container">
-                <div class="sec-title text-center">
-                    <div class="sub-title">
-                        <div class="text">
-                            <span>
-                                <h2>Types of Pressure Washing Services for All Property Needs</h2>
-                            </span>
-                        </div>
+                <div class="vc-trust__grid">
+                    <div class="vc-trust__item">
+                        <span class="vc-trust__icon"><span class="icon-clean"></span></span>
+                        <p>Clear Upfront Pricing</p>
                     </div>
-                    <p><br></p>
-                </div>
-                <div class="row">
-
-
-
-                    <!--Start Blog One Single-->
-                    <div class="col-xl-4 col-lg-4 wow fadeInUp animated" data-wow-delay=".3s"
-                        style="visibility: visible; animation-delay: 0.3s; animation-name: fadeInUp;">
-                        <div class="blog-one__single">
-                            <div class="blog-one__single-img">
-                                <div class="inner">
-                                    <img src="assets\images\cleaning\pressure-washing-1.png" alt="#">
-                                </div>
-
-                            </div>
-
-                            <div class="blog-one__single__content">
-
-                                <h3>Driveway & pavement cleaning</h3>
-                                <br>
-                                <p>The cleaning of driveways and pavements is done using high pressure for the removal
-                                    of dirt, oil, moss, algae, tire marks, and buildup on outdoor surfaces and restores
-                                    the original look of concrete, pavers, and stone in order to reduce safety hazards
-                                    due to slippery surfaces. This service can be used on residential driveways and
-                                    walkways, as well as on commercial pavements, resulting in a clean and
-                                    well-maintained exterior of the property that is also visually appealing.</p>
-
-                            </div>
-                        </div>
+                    <div class="vc-trust__item">
+                        <span class="vc-trust__icon"><span class="icon-household"></span></span>
+                        <p>Right Method Every Surface</p>
                     </div>
-
-                    <!--End Blog One Single-->
-
-                    <!--Start Blog One Single-->
-                    <div class="col-xl-4 col-lg-4 wow fadeInUp animated" data-wow-delay=".3s"
-                        style="visibility: visible; animation-delay: 0.3s; animation-name: fadeInUp;">
-                        <div class="blog-one__single">
-                            <div class="blog-one__single-img">
-                                <div class="inner">
-                                    <img src="assets\images\cleaning\pressure-washing-2.png" alt="#">
-                                </div>
-
-                            </div>
-
-                            <div class="blog-one__single__content">
-
-                                <h3>House exterior washing</h3>
-                                <br>
-                                <p>Usually washing the exterior of a home includes cleaning the outer surfaces of the
-                                    house using a high pressure washer to remove dirt, mold, mildew, algae, cobwebs ,and
-                                    accumulated debris that have built up on the surface of your home after being
-                                    exposed to the elements for many months. This cleaning method will help to restore
-                                    the original look of the house's brick, render, or cladding, removing dirt and
-                                    stains, and improve the overall presentation of the property. </p>
-
-
-
-                            </div>
-                        </div>
+                    <div class="vc-trust__item">
+                        <span class="vc-trust__icon"><span class="icon-house"></span></span>
+                        <p>Eco-Friendly &amp; Water-Saving</p>
                     </div>
-                    <!--End Blog One Single-->
-
-                    <!--Start Blog One Single-->
-                    <div class="col-xl-4 col-lg-4 wow fadeInDown animated" data-wow-delay=".3s"
-                        style="visibility: visible; animation-delay: 0.3s; animation-name: fadeInDown;">
-                        <div class="blog-one__single">
-                            <div class="blog-one__single-img">
-                                <div class="inner">
-                                    <img src="assets\images\cleaning\pressure-washing-3.png" alt="#">
-                                </div>
-
-                            </div>
-
-                            <div class="blog-one__single__content">
-
-                                <h3>Roof & gutter cleaning</h3>
-                                <br>
-                                <p>Cleaning the roof & gutters includes using high-pressure methods and safe methods
-                                    to remove moss, algae, dirt, and debris from both the roof surface and
-                                    gutters. This prevents blockages, leaks & improves water
-                                    flow/drainage. Additionally, regular cleaning prolongs the life of a roof, protects
-                                    the foundation of the home, and provides an overall clean appearance to the exterior
-                                    of the home; therefore, keeping the house safe, maintained, and able to withstand
-                                    weather events.</p>
-
-
-
-                            </div>
-                        </div>
+                    <div class="vc-trust__item">
+                        <span class="vc-trust__icon"><span class="icon-working-time"></span></span>
+                        <p>On-Time &amp; Tidy Finish</p>
                     </div>
-                    <!--End Blog One Single-->
-
-                </div>
-                <div class="row">
-
-
-
-                    <!--Start Blog One Single-->
-
-                    <div class="col-xl-6 col-lg-6 wow fadeInDown animated" data-wow-delay=".3s"
-                        style="visibility: visible; animation-delay: 0.3s; animation-name: fadeInDown;">
-                        <div class="blog-one__single">
-                            <div class="blog-one__single-img">
-                                <div class="inner">
-                                    <img src="assets\images\cleaning\pressure-washing-4.png" alt="#">
-                                </div>
-
-                            </div>
-
-                            <div class="blog-one__single__content">
-
-                                <h3>Deck & fence cleaning</h3>
-                                <br>
-                                <p>The purpose of deck & fence cleaning is to use a pressure washer to remove dirt,
-                                    mould, algae, stains, and weather debris from wooden or outdoor surfaces. The
-                                    washing of surfaces helps restore the natural look of timber by improving the
-                                    colour, texture, and appearance. Re-cleaning surfaces will prevent deterioration and
-                                    extend the life of materials, and enhance the visual appeal of outdoor living
-                                    spaces, making decks and fences look like new, clean and well-cared for, in both
-                                    residential and commercial properties. </p>
-
-
-
-                            </div>
-                        </div>
-                    </div>
-
-                    <!--End Blog One Single-->
-
-                    <!--Start Blog One Single-->
-
-                    <div class="col-xl-6 col-lg-6 wow fadeInUp animated" data-wow-delay=".3s"
-                        style="visibility: visible; animation-delay: 0.3s; animation-name: fadeInUp;">
-                        <div class="blog-one__single">
-                            <div class="blog-one__single-img">
-                                <div class="inner">
-                                    <img src="assets\images\cleaning\pressure-washing-5.png" alt="#">
-                                </div>
-
-                            </div>
-
-                            <div class="blog-one__single__content">
-
-                                <h3>Commercial surface cleaning</h3>
-                                <br>
-                                <p>High-pressure jet washing is used for commercial surface cleaning and is generally
-                                    used to address muddy surfaces, grease stains, gum or other tough-to-remove gunk on
-                                    commercial surfaces such as driveways, sidewalks, buildings ,and loading areas. By
-                                    keeping areas clean, it helps create a safe environment for both employees and
-                                    customers. Regular cleanings will improve your property's overall appearance and
-                                    reduce the chance of slips/falls, while maintaining the long-term reliability ,and
-                                    condition of your commercial property and frequently used surfaces. </p>
-
-
-
-                            </div>
-                        </div>
-                    </div>
-                    <!--End Blog One Single-->
-
-
-
-
-
                 </div>
             </div>
         </section>
 
-        <!-- new section  -->
-
-        <!--Start Benefits Services Details -->
-        <section class="features-one features-one--about">
-            <div class="features-one__bg">
-            </div>
-            <div class="shape1 rotate-me"><img src="assets/images/shapes/thm-shape1.png" alt="#"></div>
-            <div class="shape2 rotate-me"><img src="assets/images/shapes/thm-shape1.png" alt="#"></div>
+        <!-- Properties We Pressure Wash -->
+        <section class="hc-offers">
             <div class="container">
                 <div class="sec-title text-center">
                     <div class="sub-title">
                         <div class="text">
-                            <span>
-                                <h2>Why Choose Our High Pressure Cleaning Services in Mornington Peninsula?</h2>
-                            </span>
+                            <span>Properties We Clean</span>
                         </div>
                     </div>
-
-
+                    <h2>Properties We Pressure Wash Across Mornington Peninsula</h2>
+                    <p class="hc-lead">We pressure wash homes and businesses across the Mornington Peninsula. Whatever the property type, we use the right method and pressure to remove moss, algae and grime from every surface.</p>
                 </div>
 
-
-                <div class="row service-benefits-grid">
-                    <!--Start Features One Single-->
-                    <div class="col-xl-4 col-lg-6 col-md-6 wow animated fadeInUp animated" data-wow-delay="0.1s">
-                        <div class="features-one__single style2">
-                            <div class="icon-box">
-                                <span class="icon-house"></span>
-                                <div class="round-box"></div>
-                            </div>
-
-                            <div class="text-box">
-                                <h3 class="card-text-col">Safe and Eco-Friendly Methods</h3>
-                                <p>Cleaning products have been formulated using safe materials that will not harm
-                                    humans, animals or the surrounding environment. Water-saving techniques when
-                                    cleaning with a power washer not only limit the amount of water used but also
-                                    provide effective cleaning of your surface area.</p>
+                <div class="hc-offers__list">
+                    <article class="hc-offer">
+                        <div class="hc-offer__img">
+                            <img src="assets/images/cleaning/pressure-washing-1.png" alt="Family home pressure washing">
+                        </div>
+                        <div class="hc-offer__body">
+                            <span class="hc-offer__num">01</span>
+                            <h3>Family Homes</h3>
+                            <p>We pressure wash family homes of every size. Driveways, paths, patios, walls and roofs all get the right pressure so your home looks fresh and welcoming from the street to the backyard.</p>
+                            <div class="hc-offer__cta">
+                                <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
+                                    <span class="txt">Book Now</span>
+                                </a>
                             </div>
                         </div>
-                    </div>
-                    <!--End Features One Single-->
+                    </article>
 
-                    <!--Start Features One Single-->
-                    <div class="col-xl-4 col-lg-6 col-md-6 wow animated fadeInUp animated" data-wow-delay="0.2s">
-                        <div class="features-one__single">
-                            <div class="icon-box">
-                                <span class="icon-window-cleaning"></span>
-                                <div class="round-box"></div>
-                            </div>
-                            <div class="text-box">
-                                <h3>Experienced Cleaning Specialists</h3>
-                                <p>Professional cleaners have skill through experience using the best methods to
-                                    accomplish the cleaning of your surfaces, including driveways, roofs, walls, decks,
-                                    and fences, with precision and care for both effectiveness and aesthetics as well as
-                                    longevity to the home or building being serviced.</p>
+                    <article class="hc-offer hc-offer--reverse">
+                        <div class="hc-offer__img">
+                            <img src="assets/images/cleaning/pressure-washing-2.png" alt="Beachside and holiday home pressure washing">
+                        </div>
+                        <div class="hc-offer__body">
+                            <span class="hc-offer__num">02</span>
+                            <h3>Beachside and Holiday Homes</h3>
+                            <p>Salt spray and sea air dull exteriors and decks fast. We pressure wash beachside and holiday homes to remove salt build-up and get them ready for guests before the busy summer season.</p>
+                            <div class="hc-offer__cta">
+                                <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
+                                    <span class="txt">Book Now</span>
+                                </a>
                             </div>
                         </div>
-                    </div>
-                    <!--End Features One Single-->
+                    </article>
 
-                    <!--Start Features One Single-->
-                    <div class="col-xl-4 col-lg-6 col-md-6 wow animated fadeInUp animated" data-wow-delay="0.3s">
-                        <div class="features-one__single style2">
-                            <div class="icon-box">
-                                <span class="icon-clean"></span>
-                                <div class="round-box"></div>
-                            </div>
-                            <div class="text-box">
-                                <h3 class="card-text-col">Complete Exterior Cleaning Solutions</h3>
-                                <p>Types of cleaning services offered: Pressure cleaning. Many types of locations can be
-                                    cleaned, including but not limited to; driveways, pavements, building exteriors,
-                                    roofs, guttering, decks, fencing ,and general commercial spaces.</p>
+                    <article class="hc-offer">
+                        <div class="hc-offer__img">
+                            <img src="assets/images/cleaning/Pressure-Washing-for-End-of-Lease -Cleaning.png" alt="Rental and sale property pressure washing">
+                        </div>
+                        <div class="hc-offer__body">
+                            <span class="hc-offer__num">03</span>
+                            <h3>Rental and Sale Properties</h3>
+                            <p>Getting a property ready for sale or lease? We offer fast pressure washing that lifts street appeal and helps landlords and agents make a strong first impression on buyers and tenants. Pair it with our <a href="vacate-cleaning">vacate cleaning</a> when you need a full property clean.</p>
+                            <div class="hc-offer__cta">
+                                <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
+                                    <span class="txt">Book Now</span>
+                                </a>
                             </div>
                         </div>
-                    </div>
-                    <!--End Features One Single-->
-                </div>
+                    </article>
 
-                <div class="row service-benefits-grid">
-
-                    <!--Start Features One Single-->
-                    <div class="col-xl-6 col-lg-6 col-md-6 wow animated fadeInUp animated" data-wow-delay="0.2s">
-                        <div class="features-one__single">
-                            <div class="icon-box">
-                                <span class="icon-window-cleaning"></span>
-                                <div class="round-box"></div>
-                            </div>
-
-                            <div class="text-box">
-                                <h3>Advanced Cleaning Equipment</h3>
-                                <p>Pressure washers that are high powered can effectively clean any type of surface you
-                                    may have; whether it be from dirt, stains, mould, algae or simply dirty! When using
-                                    the correct amount of pressure for your specific surface material, they will allow
-                                    you to clean deep and keep it clean for a long time, whether they are made out of
-                                    cement, tiles, brick, or wood.</p>
+                    <article class="hc-offer hc-offer--reverse">
+                        <div class="hc-offer__img">
+                            <img src="assets/images/cleaning/pressure-washing-5.png" alt="Shopfront and cafe pressure washing">
+                        </div>
+                        <div class="hc-offer__body">
+                            <span class="hc-offer__num">04</span>
+                            <h3>Shopfronts and Cafes</h3>
+                            <p>We pressure wash shopfronts, cafes, retail entrances and footpaths. We work around your trading hours so your business stays open and your customers see a clean and welcoming space.</p>
+                            <div class="hc-offer__cta">
+                                <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
+                                    <span class="txt">Book Now</span>
+                                </a>
                             </div>
                         </div>
-                    </div>
-                    <!--End Features One Single-->
-                    <!--Start Features One Single-->
-                    <div class="col-xl-6 col-lg-6 col-md-6 wow animated fadeInUp animated" data-wow-delay="0.1s">
-                        <div class="features-one__single style2">
-                            <div class="icon-box">
-                                <span class="icon-house"></span>
-                                <div class="round-box"></div>
-                            </div>
-                            <div class="text-box">
-                                <h3 class="card-text-col">Reliable & Affordable Services</h3>
-                                <p>Timely service delivery of reliable outcomes at an affordable price. For both
-                                    residential and commercial clients throughout the Mornington Peninsula, we offer
-                                    flexible scheduling options. Our strong focus on customer satisfaction ensures that
-                                    properties are left clean, safe ,and well taken care of without unnecessary delays
-                                    and/or hidden costs.
-                                </p>
+                    </article>
+
+                    <article class="hc-offer">
+                        <div class="hc-offer__img">
+                            <img src="assets/images/cleaning/pressure-washing-3.png" alt="Offices and strata pressure washing">
+                        </div>
+                        <div class="hc-offer__body">
+                            <span class="hc-offer__num">05</span>
+                            <h3>Offices and Strata Properties</h3>
+                            <p>We pressure wash offices, body corporate sites, car parks and shared areas. We remove oil stains and grime and offer one-off jobs or regular plans to keep your site clean and safe.</p>
+                            <div class="hc-offer__cta">
+                                <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
+                                    <span class="txt">Book Now</span>
+                                </a>
                             </div>
                         </div>
-                    </div>
-                    <!--End Features One Single-->
-
-
-
+                    </article>
                 </div>
             </div>
         </section>
 
-        <!--End Benefits Services Details -->
-
-
-
-
-        <!--Start Our Cleaning Process -->
-        <section class="work-process-one">
+        <!-- What We Pressure Wash -->
+        <section class="hc-why">
             <div class="container">
-                <div class="shape1"><img src="assets/images/shapes/work-process-v1-shape1.png" alt="#"></div>
+                <div class="hc-why__inner">
+                    <div class="sec-title text-center">
+                        <div class="sub-title">
+                            <div class="text">
+                                <span>Surfaces We Clean</span>
+                            </div>
+                        </div>
+                        <h2>What We Pressure Wash Across the Mornington Peninsula</h2>
+                    </div>
+                    <p class="hc-why__lead">We pressure wash almost every outdoor surface at homes and businesses across the Mornington Peninsula. Whatever has gone green, stained or slippery, we remove it safely without damaging the surface.</p>
+                    <div class="hc-why-grid hc-why-grid--3">
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-clean"></span></span>
+                            <div>
+                                <h3>Driveways and Paths</h3>
+                                <p>Pressure washing removes oil stains, tyre marks, moss and slippery build-up from concrete, pavers and exposed aggregate. Your driveway looks new again and is much safer to walk and drive on.</p>
+                            </div>
+                        </div>
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-household"></span></span>
+                            <div>
+                                <h3>Patios, Decking and Outdoor Areas</h3>
+                                <p>We wash away algae, mould and ground-in dirt from patios, timber decks, pergolas and alfresco areas. Your outdoor space is clean, safe underfoot and ready for family gatherings and summer entertaining.</p>
+                            </div>
+                        </div>
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-house"></span></span>
+                            <div>
+                                <h3>House Exteriors and Walls</h3>
+                                <p>Dirt, mould and salt spray build up on brick, render, weatherboard and cladding. We use the right pressure for each surface to remove it safely and leave your walls looking fresh and bright.</p>
+                            </div>
+                        </div>
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-window-cleaning"></span></span>
+                            <div>
+                                <h3>Roofs</h3>
+                                <p>We remove moss, lichen and stains from tile and Colorbond roofs. A clean roof lifts your home’s appearance and helps protect it from long-term build-up, so it lasts longer and looks better for years.</p>
+                            </div>
+                        </div>
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-packaging"></span></span>
+                            <div>
+                                <h3>Fences, Gates and Retaining Walls</h3>
+                                <p>We bring weathered, green or dirty fences, gates and retaining walls back to life. It’s the ideal first step before painting, staining or selling, and it makes the whole property look cared for.</p>
+                            </div>
+                        </div>
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-working-time"></span></span>
+                            <div>
+                                <h3>Shopfronts, Car Parks and Commercial Sites</h3>
+                                <p>We pressure wash footpaths, entrances, car parks, loading areas and building exteriors. We schedule around your trading hours, so your business stays open and customers see a clean, welcoming space.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process -->
+        <section class="hc-process">
+            <div class="container">
                 <div class="sec-title text-center">
                     <div class="sub-title">
                         <div class="text">
-                            <span>Our Some Work</span>
+                            <span>How It Works</span>
                         </div>
                     </div>
                     <h2>Our Pressure Washing Process</h2>
+                    <p class="hc-lead">We follow the same clear process on every job across the Mornington Peninsula. It keeps the work organised, the price fair and the result consistent for every home and business we wash.</p>
                 </div>
-                <div class="row filter-layout masonary-layout" style="position: relative; height: 450px;">
-                    <!--Start Work Process One Single-->
-                    <div class="col-xl-3 col-lg-3 col-md-6 wow fadeInLeft animated" data-wow-delay="0ms"
-                        data-wow-duration="1000ms"
-                        style="visibility: visible; animation-duration: 1000ms; animation-delay: 0ms; animation-name: fadeInLeft; position: absolute; left: 0px; top: 0px;">
-                        <div class="work-process-one__single text-center">
-                            <div class="icon-box">
-                                <span class="icon-packaging"></span>
-                            </div>
-                            <div class="content-box">
-                                <h3>Inspection & Surface Assessment</h3>
-                                <p> Every area is carefully inspected to identify dirt levels, stains, and surface type.
-                                    This helps choose the correct pressure settings and cleaning method for safe and
-                                    effective results without damaging driveways, walls, roofs, decks ,or other exterior
-                                    surfaces.</p>
-                            </div>
-                        </div>
+                <div class="hc-steps">
+                    <div class="hc-step">
+                        <div class="hc-step__num">1</div>
+                        <h3>Enquiry, Site Assessment and Quote</h3>
+                        <p>You send us details and photos of the areas you want washed. We check the surface types, size and condition of each area, then choose the right method and pressure for your property. We send a detailed written quote with clear pricing and no hidden costs.</p>
                     </div>
-                    <!--End Work Process One Single-->
-
-                    <!--Start Work Process One Single-->
-                    <div class="col-xl-3 col-lg-3 col-md-6 wow fadeInLeft animated" data-wow-delay="100ms"
-                        data-wow-duration="1000ms"
-                        style="visibility: visible; animation-duration: 1000ms; animation-delay: 100ms; animation-name: fadeInLeft; position: absolute; left: 300px; top: 0px;">
-                        <div class="work-process-one__single mt-100 text-center">
-                            <div class="icon-box">
-                                <span class="icon-working-time"></span>
-                            </div>
-                            <div class="content-box">
-                                <h3> Pre-Cleaning Preparation & Area Setup</h3>
-                                <p>All surroundings are prepared before cleaning, including removing loose debris and
-                                    protecting nearby objects. Water flow, equipment setup ,and safety checks are
-                                    completed to ensure a smooth and controlled cleaning process for residential and
-                                    commercial properties.</p>
-                            </div>
-                        </div>
+                    <div class="hc-step">
+                        <div class="hc-step__num">2</div>
+                        <h3>Scheduling and Preparation</h3>
+                        <p>Once you approve the quote, we confirm a date and time that suits you and explain what to expect on the day. Before we start, we cover plants, outdoor furniture and nearby fixtures, then test each surface and set the right pressure to avoid any damage to your property.</p>
                     </div>
-                    <!--End Work Process One Single-->
-
-                    <!--Start Work Process One Single-->
-                    <div class="col-xl-3 col-lg-3 col-md-6 wow fadeInRight animated" data-wow-delay="0ms"
-                        data-wow-duration="1000ms"
-                        style="visibility: visible; animation-duration: 1000ms; animation-delay: 0ms; animation-name: fadeInRight; position: absolute; left: 600px; top: 0px;">
-                        <div class="work-process-one__single mt-50  text-center">
-                            <div class="icon-box">
-                                <span class="icon-wash-your-hands"></span>
-                            </div>
-                            <div class="content-box">
-                                <h3>High-Pressure Washing Treatment</h3>
-                                <p>Professional pressure washing equipment is used to remove dirt, oil stains, mould,
-                                    algae ,,and grime from surfaces. Proper pressure levels ensure deep cleaning while
-                                    maintaining surface safety, restoring the original look of outdoor areas
-                                    efficiently.</p>
-                            </div>
-                        </div>
+                    <div class="hc-step">
+                        <div class="hc-step__num">3</div>
+                        <h3>Pressure Washing and Treatment</h3>
+                        <p>We pressure wash each area step by step to remove dirt, moss, algae and stains. Where needed, we apply a treatment that slows regrowth so your surfaces stay cleaner for longer.</p>
                     </div>
-                    <!--End Work Process One Single-->
-
-                    <!--Start Work Process One Single-->
-                    <div class="col-xl-3 col-lg-3 col-md-6 wow fadeInRight animated" data-wow-delay="100ms"
-                        data-wow-duration="1000ms"
-                        style="visibility: visible; animation-duration: 1000ms; animation-delay: 100ms; animation-name: fadeInRight; position: absolute; left: 900px; top: 0px;">
-                        <div class="work-process-one__single text-center">
-                            <div class="icon-box">
-                                <span class="icon-household"></span>
-                            </div>
-                            <div class="content-box">
-                                <h3>Final Rinse & Quality Check</h3>
-                                <p>After washing, all surfaces are thoroughly rinsed to remove remaining residue. A
-                                    final inspection is carried out to ensure complete cleanliness, even finishing, and
-                                    customer satisfaction, leaving the property fresh, clean, and well-maintained.</p>
-                            </div>
-                        </div>
+                    <div class="hc-step">
+                        <div class="hc-step__num">4</div>
+                        <h3>Final Inspection and Site Clean-Up</h3>
+                        <p>We check the finished work with you and fix any missed spots. We clear away debris and runoff from the site, leaving your property clean, tidy and ready for you to enjoy.</p>
                     </div>
-                    <!--End Work Process One Single-->
+           
                 </div>
             </div>
         </section>
-        <!--End Our Cleaning Process -->
+
+        <!-- Why Choose Us -->
+        <section class="hc-why">
+            <div class="container">
+                <div class="hc-why__inner">
+                    <div class="sec-title text-center">
+                        <div class="sub-title">
+                            <div class="text">
+                                <span>Why Choose Us</span>
+                            </div>
+                        </div>
+                        <h2>Why Mornington Peninsula Locals Choose Our Pressure Washing</h2>
+                    </div>
+
+                    <p class="hc-why__lead">Peninsula locals trust us because we are clear about price, careful with every surface and reliable from the first call to the final rinse. Here is what sets our pressure washing apart.</p>
+
+                    <div class="hc-why-grid">
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-house"></span></span>
+                            <div>
+                                <h3>Clear, Upfront Pricing</h3>
+                                <p>You get a written quote before we start, with no hidden costs. The price we quote is the price you pay, so you always know what to expect before any pressure washing work begins on your property.</p>
+                            </div>
+                        </div>
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-packaging"></span></span>
+                            <div>
+                                <h3>The Right Method for Every Surface</h3>
+                                <p>Concrete, pavers, timber, render and roof tiles all need different care. We choose the right pressure and technique for each surface, so we remove dirt, moss and stains without damaging the material.</p>
+                            </div>
+                        </div>
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-household"></span></span>
+                            <div>
+                                <h3>Local Knowledge</h3>
+                                <p>We live and work on the Peninsula. We understand how salt air, coastal moss and damp shade affect local properties, and we know the safest and most effective way to remove each one from your surfaces.</p>
+                            </div>
+                        </div>
+                        <div class="hc-why-item hc-why-item--detail">
+                            <span class="hc-why-item__icon"><span class="icon-clean"></span></span>
+                            <div>
+                                <h3>Reliable and Tidy</h3>
+                                <p>We arrive on time, protect your plants and outdoor furniture, and leave the area clean and tidy. You get a friendly, trustworthy team on your property from the first connection to the final rinse.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
         <!--Start CTA  -->
         <section class="cta-one">
@@ -705,10 +542,8 @@
             <div class="auto-container">
                 <div class="cta-one__inner">
                     <div class="text-box">
-                        <h2>Book Professional Cleaning Today</h2><br>
-                        <p style="color:white">Keep your property fresh, hygienic, and perfectly maintained with
-                            reliable professional cleaning services.<br> Contact our team today to schedule your
-                            cleaning service or request a customized quote.</p>
+                        <h2>Book Professional Pressure Cleaning Today</h2><br>
+                        <p style="color:white">Send a few photos of the areas you want washed and get a clear written quote within one business day.<br> Call 0429 780 896 or contact our team to schedule your pressure washing service.</p>
                     </div>
 
                     <div class="btn-box">
@@ -722,13 +557,10 @@
         <!--End  CTA  -->
 
 
-
         <!-- review section -->
         <?php include "includes/reviews.php"; ?>
         <!-- review section -->
 
-
-        <!--Start Residential & Rental -->
 
         <section class="about-two">
             <div class="sec-title text-center" style="margin-bottom:80px; z-index: 999;">
@@ -751,60 +583,46 @@
                             <li class="accordion block">
                                 <div class="acc-btn">
                                     <div class="icon-outer"><i class="icon-up-arrow"></i></div>
-                                    <h3>What is pressure washing used for?</h3>
+                                    <h3>Will pressure washing damage my surfaces?</h3>
                                 </div>
                                 <div class="acc-content">
-
-                                    <p>Pressure washing is a high-pressure water cleaning technique that is used for
-                                        removing dirt, molds, algae, grease, stains, and grimes from the exterior
-                                        surface of driveways, walls, roofs ,and other outdoor surfaces.</p>
+                                    <p>Not when it is done properly. We choose the right pressure and method for each surface from concrete and pavers to timber and render. Softer surfaces get a gentler wash so they stay safe.</p>
                                 </div>
                             </li>
                             <li class="accordion block">
                                 <div class="acc-btn">
                                     <div class="icon-outer"><i class="icon-up-arrow"></i></div>
-                                    <h3>Which surfaces can be pressure cleaned?</h3>
+                                    <h3>What chemicals do you use when pressure washing?</h3>
                                 </div>
                                 <div class="acc-content">
-
-                                    <p>It can be used on driveways, paths, house exterior, roof, gutter, deck, fence,
-                                        patio, as well as commercially for car parks, pathways ,and exterior of
-                                        buildings.</p>
+                                    <p>We use cleaning solutions suited to each surface. These can include mild detergents and mould and algae treatments. High pressure alone often cannot remove growth at the root so we treat it first.</p>
                                 </div>
                             </li>
                             <li class="accordion block">
                                 <div class="acc-btn">
                                     <div class="icon-outer"><i class="icon-up-arrow"></i></div>
-                                    <h3>Is pressure washing safe for all surfaces?</h3>
+                                    <h3>Are your chemicals safe for plants and pets?</h3>
                                 </div>
                                 <div class="acc-content">
-
-                                    <p>Yes, when done with correct pressure settings and techniques, it safely cleans
-                                        different surfaces without causing damage or wear.</p>
+                                    <p>We wet nearby plants first and keep treatments away from garden beds. We rinse every surface well and tell you how long to keep kids and pets off the area until it has fully dried.</p>
                                 </div>
                             </li>
                             <li class="accordion block">
                                 <div class="acc-btn">
                                     <div class="icon-outer"><i class="icon-up-arrow"></i></div>
-                                    <h3>How often should pressure washing be done?</h3>
+                                    <h3>How long does a pressure wash take?</h3>
                                 </div>
                                 <div class="acc-content">
-
-                                    <p>According to weather conditions, how much dirt has accumulated ,and the
-                                        surrounding environment, the majority of properties will need to be cleaned once
-                                        or twice annually.</p>
+                                    <p>Most homes take a few hours. Larger properties and roofs and commercial sites can take longer. We give you a time estimate with your written quote so you know what to expect before we start.</p>
                                 </div>
                             </li>
                             <li class="accordion block">
                                 <div class="acc-btn">
                                     <div class="icon-outer"><i class="icon-up-arrow"></i></div>
-                                    <h3>Can pressure washing remove tough stains?</h3>
+                                    <h3>Do I need to be home during the job?</h3>
                                 </div>
                                 <div class="acc-content">
-
-                                    <p>Yes, it effectively removes oil stains, tyre marks, moss, algae, grease, and
-                                        deep-set dirt from concrete and paved surfaces.
-                                    </p>
+                                    <p>Usually not. We just need access to the areas we are washing and a working outdoor tap. We let you know when we arrive and show you the finished result when you are ready.</p>
                                 </div>
                             </li>
                         </ul>
@@ -820,61 +638,46 @@
                             <li class="accordion block">
                                 <div class="acc-btn">
                                     <div class="icon-outer"><i class="icon-up-arrow"></i></div>
-                                    <h3>Do you use chemicals in pressure washing?</h3>
+                                    <h3>What if it rains on the day?</h3>
                                 </div>
                                 <div class="acc-content">
-                                    <!-- <p>We concentrate on high quality cleaning, either residential, vacate cleaning, Air BnB holiday houses, builders cleaning or commercial properties. After all, it is what we do best.</p> -->
-                                    <p>Mainly high-pressure water is utilized; however, eco-friendly cleaning fluids can
-                                        be used to remove difficult stains or excessive biological growth.</p>
-                                </div>
-                            </li>
-
-                            <li class="accordion block">
-                                <div class="acc-btn">
-                                    <div class="icon-outer"><i class="icon-up-arrow"></i></div>
-                                    <h3> How long does pressure washing take?</h3>
-                                </div>
-                                <div class="acc-content">
-                                    <!-- <p>We concentrate on high quality cleaning, either residential, vacate cleaning, Air BnB holiday houses, builders cleaning or commercial properties. After all, it is what we do best.</p> -->
-                                    <p>Time depends on the size and condition of the area. Small residential jobs take a
-                                        few hours, while larger commercial sites take longer.</p>
+                                    <p>Light rain does not stop most jobs. If the weather is too wet or windy for a safe and quality result we will reschedule to the next suitable day at no extra charge.</p>
                                 </div>
                             </li>
                             <li class="accordion block">
                                 <div class="acc-btn">
                                     <div class="icon-outer"><i class="icon-up-arrow"></i></div>
-                                    <h3>Which areas are covered by pressure washing services?</h3>
+                                    <h3>How often should I pressure wash my property?</h3>
                                 </div>
                                 <div class="acc-content">
-                                    <!-- <p>We concentrate on high quality cleaning, either residential, vacate cleaning, Air BnB holiday houses, builders cleaning or commercial properties. After all, it is what we do best.</p> -->
-                                    <p>We service the Mornington Peninsula, Frankston, Brighton, south-eastern
-                                        Melbourne, as well as the suburbs that include Rye, Sorrento, Rosebud, Dromana,
-                                        Mornington, Mount Eliza, St Kilda, Cheltenham, Donvale ,and Box Hill, Burwood
-                                    </p>
+                                    <p>Most properties need it every 12 to 24 months. Homes near the coast or in damp and shaded spots may need it more often because salt and moss and algae build up faster.</p>
                                 </div>
                             </li>
                             <li class="accordion block">
                                 <div class="acc-btn">
                                     <div class="icon-outer"><i class="icon-up-arrow"></i></div>
-                                    <h3>Why is professional pressure washing better than DIY cleaning?</h3>
+                                    <h3>Can you remove oil stains and rust marks?</h3>
                                 </div>
                                 <div class="acc-content">
-                                    <!-- <p>We concentrate on high quality cleaning, either residential, vacate cleaning, Air BnB holiday houses, builders cleaning or commercial properties. After all, it is what we do best.</p> -->
-                                    <p> Professional equipment allows for deep cleaning, controlled pressure ,and
-                                        safety, thus ensuring effectiveness without any surface damage or wastage of
-                                        water.</p>
+                                    <p>We can lift most oil stains and tyre marks and many rust marks from concrete and pavers. Older or deeper stains may fade rather than disappear. We tell you what to expect before we start.</p>
                                 </div>
                             </li>
                             <li class="accordion block">
                                 <div class="acc-btn">
                                     <div class="icon-outer"><i class="icon-up-arrow"></i></div>
-                                    <h3>Do you offer both residential and commercial pressure washing?</h3>
+                                    <h3>Do you pressure wash roofs?</h3>
                                 </div>
                                 <div class="acc-content">
-                                    <!-- <p>We concentrate on high quality cleaning, either residential, vacate cleaning, Air BnB holiday houses, builders cleaning or commercial properties. After all, it is what we do best.</p> -->
-                                    <p> Certainly, there are services available for houses, apartments, offices,
-                                        warehouses, retail shops ,and even large commercial properties that can be kept
-                                        looking neat and professional.</p>
+                                    <p>Yes. We remove moss and lichen and dirt from tile and Colorbond roofs using methods that suit the material. We do not use high pressure on fragile tiles.</p>
+                                </div>
+                            </li>
+                            <li class="accordion block">
+                                <div class="acc-btn">
+                                    <div class="icon-outer"><i class="icon-up-arrow"></i></div>
+                                    <h3>How do I get a quote?</h3>
+                                </div>
+                                <div class="acc-content">
+                                    <p>Fill in our short form or call 0429 780 896. Send a few photos of the areas you want washed and we will reply with a clear written quote within one business day.</p>
                                 </div>
                             </li>
                         </ul>
@@ -883,7 +686,6 @@
                 </div>
             </div>
         </section>
-
         <!--End  Residential & Rental -->
 
         <!--Start Footer One -->

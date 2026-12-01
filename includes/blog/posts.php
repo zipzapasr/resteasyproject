@@ -44,6 +44,33 @@ function blog_posts(int $page = 1, int $perPage = 10): array
     return $statement->fetchAll();
 }
 
+function blog_category_by_slug(string $slug): ?array
+{
+    $statement = blog_db()->prepare('SELECT * FROM categories WHERE slug = :slug LIMIT 1');
+    $statement->execute(['slug' => $slug]);
+    return $statement->fetch() ?: null;
+}
+
+function blog_posts_by_category(string $categorySlug, int $limit = 3): array
+{
+    $limit = max(1, $limit);
+    $statement = blog_db()->prepare(
+        "SELECT p.id, p.title, p.slug, p.excerpt, p.featured_image, p.image_width, p.image_height,
+                p.published_at, c.name AS category_name, c.slug AS category_slug
+         FROM posts p
+         INNER JOIN categories c ON c.id = p.category_id
+         WHERE c.slug = :slug
+           AND p.status = 'published'
+           AND p.published_at <= CURRENT_TIMESTAMP
+         ORDER BY p.published_at DESC
+         LIMIT :limit"
+    );
+    $statement->bindValue(':slug', $categorySlug, PDO::PARAM_STR);
+    $statement->bindValue(':limit', $limit, PDO::PARAM_INT);
+    $statement->execute();
+    return $statement->fetchAll();
+}
+
 function blog_post_count(): int
 {
     return (int) blog_db()->query(
