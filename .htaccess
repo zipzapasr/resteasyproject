@@ -12,6 +12,8 @@ RewriteRule ^(.*)$ https://resteasyservices.com.au/$1 [R=301,L]
 
 # ---------------------------------------------------------------------------
 # Legacy URL redirects
+Redirect 301 /house-maintenance https://resteasyservices.com.au/handyman-services
+Redirect 301 /house-maintenance.php https://resteasyservices.com.au/handyman-services
 # IMPORTANT: These rules must stay BEFORE the generic .php-to-clean-URL rule.
 # ---------------------------------------------------------------------------
 Redirect 301 /cleaning-services-burwood/cleaning-services-keysborough https://resteasyservices.com.au/cleaning-services-keysborough
@@ -46,7 +48,7 @@ Redirect 301 /cleaning-services-vermont/cleaning-services-somerville https://res
 Redirect 301 /cleaning-services-chelsea-heights/contact https://resteasyservices.com.au/contact
 Redirect 301 /cleaning-services-chelsea-heights/ndis-cleaning-services https://resteasyservices.com.au/ndis-cleaning-services
 Redirect 301 /cleaning-services-mt-waverley/cleaning-services-rosebud https://resteasyservices.com.au/cleaning-services-rosebud
-Redirect 301 /cleaning-services-mt-waverley/house-maintenance https://resteasyservices.com.au/house-maintenance
+Redirect 301 /cleaning-services-mt-waverley/house-maintenance https://resteasyservices.com.au/handyman-services
 Redirect 301 /cleaning-services-burwood/cleaning-services-camberwell https://resteasyservices.com.au/cleaning-services-camberwell
 Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-mornington https://resteasyservices.com.au/cleaning-services-mornington
 Redirect 301 /cleaning-services-mornington/cleaning-services-wheelers-hill https://resteasyservices.com.au/cleaning-services-wheelers-hill
@@ -164,7 +166,7 @@ Redirect 301 /cleaning-services-chelsea-heights/window-cleaning https://resteasy
 Redirect 301 /cleaning-services-somerville/vacate-cleaning https://resteasyservices.com.au/vacate-cleaning
 Redirect 301 /cleaning-services-somerville/areas-we-serve https://resteasyservices.com.au/cleaning-services-somerville
 Redirect 301 /cleaning-services-rye/window-cleaning https://resteasyservices.com.au/window-cleaning
-Redirect 301 /cleaning-services-rye/house-maintenance https://resteasyservices.com.au/house-maintenance
+Redirect 301 /cleaning-services-rye/house-maintenance https://resteasyservices.com.au/handyman-services
 Redirect 301 /cleaning-services-rye/cleaning-services-toorak https://resteasyservices.com.au/cleaning-services-toorak
 Redirect 301 /cleaning-services-rye/cleaning-services-somerville https://resteasyservices.com.au/cleaning-services-somerville
 Redirect 301 /cleaning-services-rye/linen-hire https://resteasyservices.com.au/linen-hire
@@ -223,7 +225,7 @@ Redirect 301 /cleaning-services-mt-waverley/cleaning-services-somerville https:/
 Redirect 301 /cleaning-services-camberwell/cleaning-services-camberwell https://resteasyservices.com.au/cleaning-services-camberwell
 Redirect 301 /cleaning-services-mt-waverley/cleaning-services-carrum-downs https://resteasyservices.com.au/cleaning-services-carrum-downs
 Redirect 301 /cleaning-services-mt-waverley/reviews https://resteasyservices.com.au/reviews
-Redirect 301 /cleaning-services-camberwell/house-maintenance https://resteasyservices.com.au/house-maintenance
+Redirect 301 /cleaning-services-camberwell/house-maintenance https://resteasyservices.com.au/handyman-services
 Redirect 301 /cleaning-services-camberwell/cleaning-services-vermont https://resteasyservices.com.au/cleaning-services-vermont
 Redirect 301 /cleaning-services-mornington/cleaning-services-frankston https://resteasyservices.com.au/cleaning-services-frankston
 Redirect 301 /cleaning-services-mornington/blog https://resteasyservices.com.au/blog
@@ -237,7 +239,7 @@ Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-burwood https:
 Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-vermont https://resteasyservices.com.au/cleaning-services-vermont
 Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-keysborough https://resteasyservices.com.au/cleaning-services-keysborough
 Redirect 301 /cleaning-services-patterson-lakes/pressure-washing https://resteasyservices.com.au/pressure-washing
-Redirect 301 /cleaning-services-patterson-lakes/house-maintenance https://resteasyservices.com.au/house-maintenance
+Redirect 301 /cleaning-services-patterson-lakes/house-maintenance https://resteasyservices.com.au/handyman-services
 Redirect 301 /cleaning-services-patterson-lakes/locksmith-services https://resteasyservices.com.au/locksmith-services
 Redirect 301 /cleaning-services-patterson-lakes/car-park-cleaning https://resteasyservices.com.au/car-park-cleaning
 Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-carrum-downs https://resteasyservices.com.au/cleaning-services-carrum-downs
@@ -265,7 +267,7 @@ Redirect 301 /cleaning-services-chelsea-heights/index.php https://resteasyservic
 Redirect 301 /cleaning-services-mt-waverley/cleaning-services-rye https://resteasyservices.com.au/cleaning-services-rye
 Redirect 301 /cleaning-services-patterson-lakes/cleaning-services-toorak https://resteasyservices.com.au/cleaning-services-toorak
 Redirect 301 /cleaning-services-chelsea-heights/cleaning-services-brighton https://resteasyservices.com.au/cleaning-services-brighton
-Redirect 301 /cleaning-services-chelsea-heights/house-maintenance https://resteasyservices.com.au/house-maintenance
+Redirect 301 /cleaning-services-chelsea-heights/house-maintenance https://resteasyservices.com.au/handyman-services
 Redirect 301 /cleaning-services-chelsea-heights/airbnb-cleaning https://resteasyservices.com.au/airbnb-cleaning
 Redirect 301 /cleaning-services-keysborough/airbnb-cleaning https://resteasyservices.com.au/airbnb-cleaning
 Redirect 301 /cleaning-services-keysborough/termsandcondition https://resteasyservices.com.au/termsandcondition
@@ -278,7 +280,7 @@ Redirect 301 /cleaning-services-keysborough/cleaning-services-vermont https://re
 Redirect 301 /cleaning-services-toorak/cleaning-services-somerville https://resteasyservices.com.au/cleaning-services-somerville
 Redirect 301 /cleaning-services-toorak/cleaning-services-keysborough https://resteasyservices.com.au/cleaning-services-keysborough
 Redirect 301 /cleaning-services-toorak/window-cleaning https://resteasyservices.com.au/window-cleaning
-Redirect 301 /cleaning-services-toorak/house-maintenance https://resteasyservices.com.au/house-maintenance
+Redirect 301 /cleaning-services-toorak/house-maintenance https://resteasyservices.com.au/handyman-services
 Redirect 301 /cleaning-services-toorak/pressure-washing https://resteasyservices.com.au/pressure-washing
 Redirect 301 /cleaning-services-toorak/cleaning-services-skye https://resteasyservices.com.au/cleaning-services-skye
 Redirect 301 /cleaning-services-toorak/car-park-cleaning https://resteasyservices.com.au/car-park-cleaning
@@ -361,7 +363,7 @@ Redirect 301 /cleaning-services-toorak/locksmith-services https://resteasyservic
 Redirect 301 /cleaning-services-toorak/privacypolicy https://resteasyservices.com.au/privacypolicy
 Redirect 301 /cleaning-services-toorak/linen-hire https://resteasyservices.com.au/linen-hire
 Redirect 301 /cleaning-services-toorak/cleaning-services-mount-eliza https://resteasyservices.com.au/cleaning-services-mount-eliza
-Redirect 301 /cleaning-services-mornington/house-maintenance https://resteasyservices.com.au/house-maintenance
+Redirect 301 /cleaning-services-mornington/house-maintenance https://resteasyservices.com.au/handyman-services
 Redirect 301 /cleaning-services-mornington/cleaning-services-boxhill https://resteasyservices.com.au/cleaning-services-boxhill
 Redirect 301 /cleaning-services-toorak/contact https://resteasyservices.com.au/contact
 Redirect 301 /cleaning-services-burwood/cleaning-services-donvale https://resteasyservices.com.au/cleaning-services-donvale
@@ -376,7 +378,7 @@ Redirect 301 /cleaning-services-burwood/pressure-washing https://resteasyservice
 Redirect 301 /cleaning-services-burwood/reviews https://resteasyservices.com.au/reviews
 Redirect 301 /cleaning-services-burwood/cleaning-services-chelsea-heights https://resteasyservices.com.au/cleaning-services-chelsea-heights
 Redirect 301 /cleaning-services-burwood/airbnb-cleaning https://resteasyservices.com.au/airbnb-cleaning
-Redirect 301 /cleaning-services-burwood/house-maintenance https://resteasyservices.com.au/house-maintenance
+Redirect 301 /cleaning-services-burwood/house-maintenance https://resteasyservices.com.au/handyman-services
 Redirect 301 /cleaning-services-burwood/areas-we-serve https://resteasyservices.com.au/cleaning-services-burwood
 Redirect 301 /cleaning-services-burwood/cleaning-services-rosebud https://resteasyservices.com.au/cleaning-services-rosebud
 Redirect 301 /cleaning-services-mornington/garden-maintenance-services https://resteasyservices.com.au/garden-maintenance-services
@@ -407,7 +409,7 @@ Redirect 301 /cleaning-services-mornington/cleaning-services-chelsea-heights htt
 Redirect 301 /cleaning-services-mornington/cleaning-services-mt-waverley https://resteasyservices.com.au/cleaning-services-mt-waverley
 Redirect 301 /cleaning-services-chelsea-heights/contact.php https://resteasyservices.com.au/contact
 Redirect 301 /cleaning-services-keysborough/cleaning-services-glen-waverley https://resteasyservices.com.au/cleaning-services-glen-waverley
-Redirect 301 /cleaning-services-keysborough/house-maintenance https://resteasyservices.com.au/house-maintenance
+Redirect 301 /cleaning-services-keysborough/house-maintenance https://resteasyservices.com.au/handyman-services
 Redirect 301 /cleaning-services-keysborough/window-cleaning https://resteasyservices.com.au/window-cleaning
 Redirect 301 /cleaning-services-keysborough/blog https://resteasyservices.com.au/blog
 Redirect 301 /cleaning-services-camberwell/house-cleaning https://resteasyservices.com.au/house-cleaning
@@ -431,7 +433,7 @@ Redirect 301 /cleaning-services-rye/cleaning-services-langwarrin https://resteas
 Redirect 301 /cleaning-services-vermont/cleaning-services-patterson-lakes https://resteasyservices.com.au/cleaning-services-patterson-lakes
 Redirect 301 /cleaning-services-skye/cleaning-services-keysborough https://resteasyservices.com.au/cleaning-services-keysborough
 Redirect 301 /cleaning-services-vermont/cleaning-services-vermont https://resteasyservices.com.au/cleaning-services-vermont
-Redirect 301 /cleaning-services-vermont/house-maintenance https://resteasyservices.com.au/house-maintenance
+Redirect 301 /cleaning-services-vermont/house-maintenance https://resteasyservices.com.au/handyman-services
 Redirect 301 /cleaning-services-rye/cleaning-services-frankston https://resteasyservices.com.au/cleaning-services-frankston
 Redirect 301 /cleaning-services-rye/vacate-cleaning https://resteasyservices.com.au/vacate-cleaning
 Redirect 301 /cleaning-services-rye/cleaning-services-skye https://resteasyservices.com.au/cleaning-services-skye
@@ -468,7 +470,7 @@ Redirect 301 /cleaning-services-skye/cleaning-services-glen-waverley https://res
 Redirect 301 /cleaning-services-langwarrin/cleaning-services-donvale https://resteasyservices.com.au/cleaning-services-donvale
 Redirect 301 /cleaning-services-langwarrin/cleaning-services-mount-eliza https://resteasyservices.com.au/cleaning-services-mount-eliza
 Redirect 301 /cleaning-services-langwarrin/cleaning-services-camberwell https://resteasyservices.com.au/cleaning-services-camberwell
-Redirect 301 /cleaning-services-somerville/house-maintenance https://resteasyservices.com.au/house-maintenance
+Redirect 301 /cleaning-services-somerville/house-maintenance https://resteasyservices.com.au/handyman-services
 Redirect 301 /cleaning-services-skye/cleaning-services-somerville https://resteasyservices.com.au/cleaning-services-somerville
 Redirect 301 /cleaning-services-skye/googlemap.php https://resteasyservices.com.au/googlemap
 Redirect 301 /cleaning-services-mount-eliza/cleaning-services-carrum-downs https://resteasyservices.com.au/cleaning-services-carrum-downs

@@ -32,7 +32,7 @@
                                                     <li><a href="car-park-cleaning">Car Park Cleaning</a></li>
                                                     <li><a href="ndis-cleaning-services">NDIS Cleaning</a></li>
                                                     <li><a href="linen-hire">Linen Hire</a></li>
-                                                    <li><a href="house-maintenance">House Maintenance</a></li>
+                                                    <li><a href="handyman-services">House Maintenance</a></li>
                                                     <li><a href="garden-maintenance-services">Gardening</a></li>
                                                     <li><a href="locksmith-services">Locksmith Services</a></li>
                                                 </ul>

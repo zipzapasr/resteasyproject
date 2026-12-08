@@ -250,7 +250,7 @@
                             </ul>
                             <div class="btn-box">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="">
-                                    <span class="txt">Book now</span>
+                                    <span class="txt">Get A Free Quote</span>
                                 </a>
                                 <a style="margin-left:5px" class="thm-btn" href="tel:0429 780 896">
                                     <span class="txt">Call Us</span>
@@ -308,14 +308,14 @@
                     <article class="hc-offer">
                         <div class="hc-offer__img">
                             <img src="assets/images/cleaning/pressure-washing-1.png" alt="Family home pressure washing">
-                        </div>
+                                </div>
                         <div class="hc-offer__body">
                             <span class="hc-offer__num">01</span>
                             <h3>Family Homes</h3>
                             <p>We pressure wash family homes of every size. Driveways, paths, patios, walls and roofs all get the right pressure so your home looks fresh and welcoming from the street to the backyard.</p>
                             <div class="hc-offer__cta">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
-                                    <span class="txt">Book Now</span>
+                                    <span class="txt">Get an instant Quote</span>
                                 </a>
                             </div>
                         </div>
@@ -324,14 +324,14 @@
                     <article class="hc-offer hc-offer--reverse">
                         <div class="hc-offer__img">
                             <img src="assets/images/cleaning/pressure-washing-2.png" alt="Beachside and holiday home pressure washing">
-                        </div>
+                                </div>
                         <div class="hc-offer__body">
                             <span class="hc-offer__num">02</span>
                             <h3>Beachside and Holiday Homes</h3>
                             <p>Salt spray and sea air dull exteriors and decks fast. We pressure wash beachside and holiday homes to remove salt build-up and get them ready for guests before the busy summer season.</p>
                             <div class="hc-offer__cta">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
-                                    <span class="txt">Book Now</span>
+                                    <span class="txt">Get an instant Quote</span>
                                 </a>
                             </div>
                         </div>
@@ -340,14 +340,14 @@
                     <article class="hc-offer">
                         <div class="hc-offer__img">
                             <img src="assets/images/cleaning/Pressure-Washing-for-End-of-Lease -Cleaning.png" alt="Rental and sale property pressure washing">
-                        </div>
+                                </div>
                         <div class="hc-offer__body">
                             <span class="hc-offer__num">03</span>
                             <h3>Rental and Sale Properties</h3>
                             <p>Getting a property ready for sale or lease? We offer fast pressure washing that lifts street appeal and helps landlords and agents make a strong first impression on buyers and tenants. Pair it with our <a href="vacate-cleaning">vacate cleaning</a> when you need a full property clean.</p>
                             <div class="hc-offer__cta">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
-                                    <span class="txt">Book Now</span>
+                                    <span class="txt">Get an instant Quote</span>
                                 </a>
                             </div>
                         </div>
@@ -356,14 +356,14 @@
                     <article class="hc-offer hc-offer--reverse">
                         <div class="hc-offer__img">
                             <img src="assets/images/cleaning/pressure-washing-5.png" alt="Shopfront and cafe pressure washing">
-                        </div>
+                </div>
                         <div class="hc-offer__body">
                             <span class="hc-offer__num">04</span>
                             <h3>Shopfronts and Cafes</h3>
                             <p>We pressure wash shopfronts, cafes, retail entrances and footpaths. We work around your trading hours so your business stays open and your customers see a clean and welcoming space.</p>
                             <div class="hc-offer__cta">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
-                                    <span class="txt">Book Now</span>
+                                    <span class="txt">Get an instant Quote</span>
                                 </a>
                             </div>
                         </div>
@@ -372,14 +372,14 @@
                     <article class="hc-offer">
                         <div class="hc-offer__img">
                             <img src="assets/images/cleaning/pressure-washing-3.png" alt="Offices and strata pressure washing">
-                        </div>
+                                </div>
                         <div class="hc-offer__body">
                             <span class="hc-offer__num">05</span>
                             <h3>Offices and Strata Properties</h3>
                             <p>We pressure wash offices, body corporate sites, car parks and shared areas. We remove oil stains and grime and offer one-off jobs or regular plans to keep your site clean and safe.</p>
                             <div class="hc-offer__cta">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
-                                    <span class="txt">Book Now</span>
+                                    <span class="txt">Get an instant Quote</span>
                                 </a>
                             </div>
                         </div>
@@ -392,9 +392,9 @@
         <section class="hc-why">
             <div class="container">
                 <div class="hc-why__inner">
-                    <div class="sec-title text-center">
-                        <div class="sub-title">
-                            <div class="text">
+                <div class="sec-title text-center">
+                    <div class="sub-title">
+                        <div class="text">
                                 <span>Surfaces We Clean</span>
                             </div>
                         </div>
@@ -466,17 +466,17 @@
                         <div class="hc-step__num">1</div>
                         <h3>Enquiry, Site Assessment and Quote</h3>
                         <p>You send us details and photos of the areas you want washed. We check the surface types, size and condition of each area, then choose the right method and pressure for your property. We send a detailed written quote with clear pricing and no hidden costs.</p>
-                    </div>
+                            </div>
                     <div class="hc-step">
                         <div class="hc-step__num">2</div>
                         <h3>Scheduling and Preparation</h3>
                         <p>Once you approve the quote, we confirm a date and time that suits you and explain what to expect on the day. Before we start, we cover plants, outdoor furniture and nearby fixtures, then test each surface and set the right pressure to avoid any damage to your property.</p>
-                    </div>
+                            </div>
                     <div class="hc-step">
                         <div class="hc-step__num">3</div>
                         <h3>Pressure Washing and Treatment</h3>
                         <p>We pressure wash each area step by step to remove dirt, moss, algae and stains. Where needed, we apply a treatment that slows regrowth so your surfaces stay cleaner for longer.</p>
-                    </div>
+                        </div>
                     <div class="hc-step">
                         <div class="hc-step__num">4</div>
                         <h3>Final Inspection and Site Clean-Up</h3>
@@ -484,7 +484,7 @@
                     </div>
            
                 </div>
-            </div>
+                            </div>
         </section>
 
         <!-- Why Choose Us -->
@@ -542,7 +542,7 @@
             <div class="auto-container">
                 <div class="cta-one__inner">
                     <div class="text-box">
-                        <h2>Book Professional Pressure Cleaning Today</h2><br>
+                        <h2>Book Professional Pressure Cleaning Today</h2>
                         <p style="color:white">Send a few photos of the areas you want washed and get a clear written quote within one business day.<br> Call 0429 780 896 or contact our team to schedule your pressure washing service.</p>
                     </div>
 
@@ -563,7 +563,7 @@
 
 
         <section class="about-two">
-            <div class="sec-title text-center" style="margin-bottom:80px; z-index: 999;">
+            <div class="sec-title text-center" >
                 <div class="sub-title">
 
                 </div>

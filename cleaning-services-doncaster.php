@@ -275,7 +275,7 @@
               <br>
               <div class="btn-box">
                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="">
-                  <span class="txt">Book now</span>
+                  <span class="txt">Get A Free Quote</span>
                 </a>
                 <a style="margin-left:5px" class="thm-btn" href="tel:0429 780 896">
                   <span class="txt">Call Us</span>
@@ -425,7 +425,7 @@
               <!-- Pressure Washing -->
               <div class="blog-one__single__content">
                 <h3 class="location-text">
-                  <a href="house-maintenance">House Maintenance Services</a>
+                  <a href="handyman-services">House Maintenance Services</a>
                 </h3>
                 <br>
                 <p>House maintenance services in Doncaster for property upkeep, repairs, and general maintenance to keep
@@ -620,21 +620,43 @@
     </section>
 
     <!--End Benefits Services Details -->
+    <section class="loc-mid-cta">
+      <div class="container">
+        <div class="loc-mid-cta__inner">
+          <div class="loc-mid-cta__copy">
+            <h2>Need a cleaner in Doncaster?</h2>
+            <p>Tell us what you need, from a regular house clean to a full holiday-rental turnover, and we’ll get a clear quote back to you.</p>
+          </div>
+          <div class="btn-box loc-mid-cta__btns">
+            <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
+              <span class="txt">Get an instant Quote</span>
+            </a>
+            <a class="thm-btn" href="tel:0429780896">
+              <span class="txt">Call Us</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!--Start CTA  -->
     <section class="cta-one">
       <div class="cta-one__bg"></div>
       <div class="auto-container">
         <div class="cta-one__inner">
           <div class="text-box">
-            <h2>Book Professional Cleaning Today</h2>
+            <h2>Book Professional Cleaning in Doncaster Today</h2>
             <br>
             <p style="color:white">Keep your property fresh, hygienic, and perfectly maintained with reliable
               professional cleaning services. <br> Contact our team today to schedule your cleaning service or request a
               customized quote. </p>
           </div>
           <div class="btn-box">
-            <a class="thm-btn" href="contact.php">
-              <span class="txt">Contact Us +</span>
+            <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
+              <span class="txt">Get A Free Quote</span>
+            </a>
+            <a class="thm-btn" href="tel:0429780896" style="margin-left:5px">
+              <span class="txt">Call Us</span>
             </a>
           </div>
         </div>
@@ -646,7 +668,7 @@
     <!-- review section -->
     <!--Start Residential & Rental -->
     <section class="about-two">
-      <div class="sec-title text-center" style="margin-bottom:80px; z-index: 999;">
+      <div class="sec-title text-center">
         <div class="sub-title"></div>
         <h4 style="font-size: 30px;">FAQS</h4>
       </div>
@@ -780,6 +802,25 @@
       </div>
     </section>
     <!--End  Residential & Rental -->
+    <section class="loc-mid-cta loc-mid-cta--after-faq">
+      <div class="container">
+        <div class="loc-mid-cta__inner">
+          <div class="loc-mid-cta__copy">
+            <h2>Ready to book cleaning in Doncaster?</h2>
+            <p>Call 0429 780 896 or send a quick booking request and we’ll help you lock in a time that suits.</p>
+          </div>
+          <div class="btn-box loc-mid-cta__btns">
+            <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
+              <span class="txt">Get A Free Quote</span>
+            </a>
+            <a class="thm-btn" href="tel:0429780896">
+              <span class="txt">Call Us</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!--Start Footer One --> <?php include "includes/footer.php"; ?>
     <!--End Footer One-->
   </div>

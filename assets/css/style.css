@@ -3931,7 +3931,7 @@ Cta One
 .cta-one {
   position: relative;
   display: block;
-  padding: 60px 0px 60px;
+  padding: 40px 0px 40px;
   /* margin-bottom: -65px; */
   z-index: 5;
 }
@@ -3994,6 +3994,7 @@ Cta One
   justify-content: center;
   gap: 14px;
   line-height: 0;
+  margin-top: 20px;
   /* padding-right: 80px; */
 }
 
@@ -11800,7 +11801,7 @@ Team Details Middle
   position: relative;
   display: block;
   /* background: #f1f3f2; */
-  padding: 60px 0px 60px;
+  padding: 40px 0px 40px;
   z-index: 1;
 }
 
@@ -15884,54 +15885,138 @@ h1 {
   color: #fff;
 }
 
+/* Legacy mobile CTA wrapper (kept hidden; replaced by .re-float-cta) */
 .footer-bottom-links-1 {
-  display: none;
+  display: none !important;
 }
 
-@media (max-width: 768px) {
-  .footer-bottom-links-1 .row {
-    display: flex !important;
+/* ---------- Floating Call / Book CTAs ---------- */
+.re-float-cta {
+  --re-cta-bg: var(--thm-primary, #ff5e15);
+  --re-cta-text: #ffffff;
+  position: fixed;
+  z-index: 99990;
+  display: flex;
+  box-shadow: -2px 4px 14px rgba(0, 0, 0, 0.18);
+}
+
+.re-float-cta__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--re-cta-bg);
+  color: var(--re-cta-text);
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transition: filter 0.2s ease, background-color 0.2s ease;
+}
+
+.re-float-cta__btn:hover,
+.re-float-cta__btn:focus {
+  color: var(--re-cta-text);
+  filter: brightness(0.95);
+  text-decoration: none;
+}
+
+.re-float-cta__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.re-float-cta__icon i {
+  font-size: 15px;
+}
+
+.re-float-cta__label {
+  line-height: 1;
+  white-space: nowrap;
+}
+
+/* Desktop / tablet: vertical rail on the right */
+@media (min-width: 769px) {
+  .re-float-cta {
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    flex-direction: column;
+    border-radius: 8px 0 0 8px;
+    overflow: hidden;
   }
-  .footer-bottom-links-1 {
-    bottom: 25px;
-    left: 0;
-    position: fixed;
-    width: 100%;
-    z-index: 999999;
+
+  .re-float-cta__btn {
+    width: 52px;
+    min-height: 150px;
+    padding: 18px 0;
+    /* Label first, icon below = icon on the left when reading the vertical text */
+    flex-direction: column-reverse;
+    gap: 12px;
+    font-size: 13px;
   }
-  .footer-bottom-links-1 {
-    display: block;
+
+  .re-float-cta__btn--call {
+    border-bottom: 2px solid rgba(255, 255, 255, 0.85);
+  }
+
+  /* Keep icons upright; only rotate the text */
+  .re-float-cta__icon {
+    transform: none;
+  }
+
+  .re-float-cta__btn--call .re-float-cta__icon i {
+    transform: rotate(90deg);
+    font-size: 16px;
+  }
+
+  .re-float-cta__btn--book .re-float-cta__icon i {
+    font-size: 16px;
+  }
+
+  .re-float-cta__label {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
   }
 }
+
+/* Mobile: full-width sticky bar at bottom of screen */
 @media (max-width: 768px) {
-  .footer-bottom-links-1 .row {
-    flex-wrap: wrap;
-    margin-left: 0 !important;
-    margin-right: 0 !important;
-    max-width: 100% !important;
+  .re-float-cta {
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    flex-direction: row;
+    border-radius: 0;
+    box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.16);
   }
-  .mobile-footer-container {
-    justify-content: space-evenly;
+
+  .re-float-cta__btn {
+    flex: 1 1 50%;
+    min-height: 56px;
+    padding: 14px 10px;
+    font-size: 14px;
+    gap: 8px;
   }
-  .footer-bottom-links-1 .link-container.call-link {
-    background: #ff5e15;
-    margin-right: 5px;
+
+  .re-float-cta__btn--call {
+    border-right: 2px solid rgba(255, 255, 255, 0.85);
   }
-  .footer-bottom-links-1 .col {
-    padding: 0;
+
+  .re-float-cta__icon i {
+    font-size: 15px;
   }
+
+  body {
+    padding-bottom: 56px;
+  }
+
   .scroll-to-top {
     display: none !important;
-  }
-  .footer-bottom-links-1 .link-container {
-    background: #ff5e15;
-    border: 4px solid hsla(0, 0%, 100%, 0);
-    border-radius: 3px;
-    box-shadow: 2px 3px 5px 0 rgba(0, 0, 0, 0.3);
-    padding-block: 7px;
-    padding-left: 15px;
-    padding-right: 15px;
-    text-align: center;
   }
 }
 
@@ -16909,7 +16994,7 @@ House Cleaning Page
 ***/
 .hc-intro {
   position: relative;
-  padding: 90px 0 80px;
+  padding: 40px 0 40px;
   background:
     radial-gradient(ellipse 80% 60% at 100% 0%, rgba(255, 94, 21, 0.08), transparent 55%),
     radial-gradient(ellipse 70% 50% at 0% 100%, rgba(0, 35, 89, 0.06), transparent 50%),
@@ -17021,7 +17106,7 @@ House Cleaning Page
 }
 
 .hc-offers {
-  padding: 90px 0 50px;
+  padding: 40px 0 40px;
   background: #f4f7fb;
 }
 
@@ -17107,7 +17192,7 @@ House Cleaning Page
 }
 
 .hc-included {
-  padding: 10px 0 80px;
+  padding: 10px 0 40px;
   background: #fff;
 }
 
@@ -17188,7 +17273,7 @@ House Cleaning Page
 
 .hc-why {
   position: relative;
-  padding: 90px 0;
+  padding: 40px 0;
   background: linear-gradient(135deg, #002359 0%, #0a3a7a 55%, #123f7a 100%);
   overflow: hidden;
 }
@@ -17314,7 +17399,7 @@ House Cleaning Page
 }
 
 .hc-process {
-  padding: 90px 0 80px;
+  padding: 40px 0 40px;
   background: #fff;
 }
 
@@ -17376,7 +17461,7 @@ House Cleaning Page
 }
 
 .hc-faq {
-  padding: 90px 0;
+  padding: 40px 0;
   background:
     radial-gradient(ellipse 70% 50% at 0% 0%, rgba(255, 94, 21, 0.06), transparent 55%),
     #fff;
@@ -17413,11 +17498,32 @@ House Cleaning Page
   font-weight: 700;
 }
 
+.hc-why-item--detail h3 a {
+  color: #fff;
+  transition: color 0.2s ease;
+}
+
+.hc-why-item--detail h3 a:hover,
+.hc-why-item--detail h3 a:focus {
+  color: var(--thm-primary);
+}
+
 .hc-why-item--detail p {
   font-weight: 400;
   font-size: 14px;
   line-height: 1.7;
   color: rgba(255, 255, 255, 0.88);
+}
+
+.hc-why-item--detail p a {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.hc-why-item--detail p a:hover,
+.hc-why-item--detail p a:focus {
+  color: var(--thm-primary);
 }
 
 .hc-why-carousel {
@@ -17513,7 +17619,7 @@ House Cleaning Page
 }
 
 .hc-prep {
-  padding: 90px 0 80px;
+  padding: 40px 0 40px;
   background: #f4f7fb;
 }
 
@@ -17576,7 +17682,6 @@ House Cleaning Page
 
 .vc-trust {
   padding: 0 0 20px;
-  margin-top: -28px;
   position: relative;
   z-index: 2;
 }
@@ -17999,5 +18104,88 @@ a.nearby-areas__tag:focus-visible::before {
 .location-page .cta-one__inner .btn-box,
 .rye-page .cta-one__inner .btn-box {
   margin-top: 24px;
+}
+
+.loc-mid-cta {
+  padding: 56px 0;
+  background: #f4f7fb;
+}
+
+.loc-mid-cta--after-faq {
+  background: #ffffff;
+  border-top: 1px solid #e8eef5;
+}
+
+.loc-mid-cta__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  background: #ffffff;
+  border: 1px solid #e4ebf3;
+  border-radius: 18px;
+  padding: 28px 32px;
+  box-shadow: 0 10px 30px rgba(0, 35, 89, 0.05);
+}
+
+.loc-mid-cta--after-faq .loc-mid-cta__inner {
+  background: #f4f7fb;
+}
+
+.loc-mid-cta__copy {
+  max-width: 640px;
+}
+
+.loc-mid-cta__copy h2 {
+  margin: 0 0 8px;
+  color: var(--thm-black);
+  font-size: 28px;
+  line-height: 1.3;
+  font-weight: 700;
+}
+
+.loc-mid-cta__copy p {
+  margin: 0;
+  color: #56616d;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.loc-mid-cta__btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.loc-mid-cta__btns .thm-btn {
+  margin-left: 0 !important;
+}
+
+@media (max-width: 991px) {
+  .loc-mid-cta__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px;
+  }
+
+  .loc-mid-cta__copy h2 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 575px) {
+  .loc-mid-cta {
+    padding: 40px 0;
+  }
+
+  .loc-mid-cta__btns {
+    width: 100%;
+  }
+
+  .loc-mid-cta__btns .thm-btn {
+    flex: 1 1 calc(50% - 5px);
+    text-align: center;
+  }
 }
 

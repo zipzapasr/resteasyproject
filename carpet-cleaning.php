@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Carpet Cleaning Mornington Peninsula | Expert Carpet Care</title>
+    <title>Carpet Cleaning Mornington Peninsula | Deep Steam Cleaning</title>
     <meta name="description"
         content="Carpet cleaning services in Mornington Peninsula areas for households and offices, getting rid of dirt, stains, and bad odors to have fresh carpets." />
     <meta name="keywords"
@@ -13,7 +13,7 @@
     <link rel="canonical" href="https://resteasyservices.com.au/carpet-cleaning" />
 
     <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="Carpet Cleaning Mornington Peninsula | Expert Carpet Care" />
+    <meta property="og:title" content="Carpet Cleaning Mornington Peninsula | Deep Steam Cleaning" />
     <meta property="og:description"
         content="Carpet cleaning services in Mornington Peninsula areas for households and offices, getting rid of dirt, stains, and bad odors to have fresh carpets." />
     <meta property="og:type" content="website" />
@@ -24,7 +24,7 @@
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Carpet Cleaning Mornington Peninsula | Expert Carpet Care" />
+    <meta name="twitter:title" content="Carpet Cleaning Mornington Peninsula | Deep Steam Cleaning" />
     <meta name="twitter:description"
         content="Carpet cleaning services in Mornington Peninsula areas for households and offices, getting rid of dirt, stains, and bad odors to have fresh carpets." />
     <meta name="twitter:image" content="https://resteasyservices.com.au/assets/images/resources/main-logo2.png" />
@@ -266,7 +266,7 @@
                             </ul>
                             <div class="btn-box">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="">
-                                    <span class="txt">Book now</span>
+                                    <span class="txt">Get A Free Quote</span>
                                 </a>
                                 <a style="margin-left:5px" class="thm-btn" href="tel:0429 780 896">
                                     <span class="txt">Call Us</span>
@@ -331,7 +331,7 @@
                             <p>The carpets in your home take a lot of daily wear. Dust, spills, pet hair and dirt from shoes all end up deep in the fibres, and a vacuum can’t get it all out. Our steam cleaning pulls out that built-up dirt and grime and lifts the stains too. When we’re done, your carpets look cleaner and feel fresh again.</p>
                             <div class="hc-offer__cta">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
-                                    <span class="txt">Book Now</span>
+                                    <span class="txt">Get an instant Quote</span>
                                 </a>
                             </div>
                         </div>
@@ -347,7 +347,7 @@
                             <p>Office carpets get walked on all day, so dirt, spills and bad smells build up fast. We use hot water to wash out the grime that’s stuck deep in the carpet. It works well for offices, retail stores, clinics and studios, and it keeps your space looking tidy for staff and customers.</p>
                             <div class="hc-offer__cta">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
-                                    <span class="txt">Book Now</span>
+                                    <span class="txt">Get an instant Quote</span>
                                 </a>
                             </div>
                         </div>
@@ -363,7 +363,7 @@
                             <p>Before your final inspection, the carpet needs to look its best. Over a tenancy, normal living leaves dust, spills and marks behind. We use hot water extraction to clear that build-up from the fibres, so the carpet is ready for handover. It’s a great choice for rentals where the carpet needs a clean before you move out of the unit. Pair it with our <a href="vacate-cleaning">vacate cleaning</a> service when you need a full property clean.</p>
                             <div class="hc-offer__cta">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
-                                    <span class="txt">Book Now</span>
+                                    <span class="txt">Get an instant Quote</span>
                                 </a>
                             </div>
                         </div>
@@ -528,7 +528,7 @@
             <div class="auto-container">
                 <div class="cta-one__inner">
                     <div class="text-box">
-                        <h2>Book Professional Carpet Cleaning Today</h2><br>
+                        <h2>Book Professional Carpet Cleaning Today</h2>
                         <p style="color:white">Keep your carpets clean, fresh and hygienic with reliable professional carpet cleaning across the Mornington Peninsula.<br> Contact our team today to schedule your service or request a free quote.</p>
                     </div>
 
@@ -549,7 +549,7 @@
 
 
         <section class="about-two">
-            <div class="sec-title text-center" style="margin-bottom:80px; z-index: 999;">
+            <div class="sec-title text-center">
                 <div class="sub-title">
 
                 </div>

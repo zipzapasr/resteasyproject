@@ -503,7 +503,7 @@
                         <div class="vc-extra__body">
                             <h3>Recurring Airbnb Cleaning</h3>
                             <p>Keep your property consistently fresh between bookings by scheduling cleaning around your hosting calendar. Ideal for busy hosts and regular guest turnover.</p>
-                            <a data-bs-toggle="modal" data-bs-target="#exampleModal" href="">Book now <span class="icon-right"></span></a>
+                            <a data-bs-toggle="modal" data-bs-target="#exampleModal" href="">Get an instant Quote <span class="icon-right"></span></a>
                         </div>
                     </article>
                     <article class="vc-extra">
@@ -513,7 +513,7 @@
                         <div class="vc-extra__body">
                             <h3>Deep Airbnb Cleaning</h3>
                             <p>Give your property extra attention when regular turnover cleaning isn’t enough. Detailed cleaning targets built-up dirt, overlooked areas and high-use spaces.</p>
-                            <a data-bs-toggle="modal" data-bs-target="#exampleModal" href="">Book now <span class="icon-right"></span></a>
+                            <a data-bs-toggle="modal" data-bs-target="#exampleModal" href="">Get an instant Quote <span class="icon-right"></span></a>
                         </div>
                     </article>
                     <article class="vc-extra">
@@ -523,7 +523,7 @@
                         <div class="vc-extra__body">
                             <h3>One-Time Airbnb Cleaning</h3>
                             <p>Need a clean before your next booking or preparing a new property for guests? One-time cleaning provides a flexible solution without an ongoing schedule.</p>
-                            <a data-bs-toggle="modal" data-bs-target="#exampleModal" href="">Book now <span class="icon-right"></span></a>
+                            <a data-bs-toggle="modal" data-bs-target="#exampleModal" href="">Get an instant Quote <span class="icon-right"></span></a>
                         </div>
                     </article>
                 </div>
@@ -536,7 +536,7 @@
             <div class="auto-container">
                 <div class="cta-one__inner">
                     <div class="text-box">
-                        <h2>Book Professional Airbnb Cleaning Today</h2><br>
+                        <h2>Book Professional Airbnb Cleaning Today</h2>
                         <p style="color:white">Keep your holiday rental fresh, organised, and ready for the next check-in with reliable turnover cleaning across the Mornington Peninsula.<br> Contact our team today to schedule your cleaning service or request a quote.</p>
                     </div>
 

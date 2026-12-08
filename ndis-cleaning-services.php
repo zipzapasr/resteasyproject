@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>NDIS Cleaning Mornington Peninsula | Rest Easy Services</title>
+    <title>NDIS Cleaning Mornington Peninsula | NDIS-Trained Cleaners</title>
     <meta name="description"
         content="Friendly NDIS cleaning on the Mornington Peninsula. Police-checked cleaners for kitchen, bathroom, laundry and regular home cleaning with clear pricing." />
     <meta name="keywords"
@@ -13,7 +13,7 @@
     <link rel="canonical" href="https://resteasyservices.com.au/ndis-cleaning-services" />
 
     <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="NDIS Cleaning Mornington Peninsula | Rest Easy Services" />
+    <meta property="og:title" content="NDIS Cleaning Mornington Peninsula | NDIS-Trained Cleaners" />
     <meta property="og:description"
         content="Friendly NDIS cleaning on the Mornington Peninsula. Police-checked cleaners for kitchen, bathroom, laundry and regular home cleaning with clear pricing." />
     <meta property="og:type" content="website" />
@@ -24,7 +24,7 @@
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="NDIS Cleaning Mornington Peninsula | Rest Easy Services" />
+    <meta name="twitter:title" content="NDIS Cleaning Mornington Peninsula | NDIS-Trained Cleaners" />
     <meta name="twitter:description"
         content="Friendly NDIS cleaning on the Mornington Peninsula. Police-checked cleaners for kitchen, bathroom, laundry and regular home cleaning with clear pricing." />
     <meta name="twitter:image" content="https://resteasyservices.com.au/assets/images/resources/main-logo2.png" />
@@ -253,7 +253,7 @@
                             </ul>
                             <div class="btn-box">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="">
-                                    <span class="txt">Book now</span>
+                                    <span class="txt">Get A Free Quote</span>
                                 </a>
                                 <a style="margin-left:5px" class="thm-btn" href="tel:0429 780 896">
                                     <span class="txt">Call Us</span>
@@ -318,7 +318,7 @@
                             <p>Wipe benchtops, the stovetop and the outside of appliances. Clean the sink and tap, clean the microwave inside and out, mop the floor, and empty the bin and take out the rubbish.</p>
                             <div class="hc-offer__cta">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
-                                    <span class="txt">Book Now</span>
+                                    <span class="txt">Get an instant Quote</span>
                                 </a>
                             </div>
                         </div>
@@ -334,7 +334,7 @@
                             <p>Clean and sanitise the toilet, shower, bath and basin. Wipe mirrors and surfaces, then mop the floor so the bathroom stays hygienic and comfortable.</p>
                             <div class="hc-offer__cta">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
-                                    <span class="txt">Book Now</span>
+                                    <span class="txt">Get an instant Quote</span>
                                 </a>
                             </div>
                         </div>
@@ -350,7 +350,7 @@
                             <p>Dust furniture and surfaces, vacuum carpets and rugs, mop hard floors, and tidy and make the bed so your living spaces feel fresh and organised.</p>
                             <div class="hc-offer__cta">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
-                                    <span class="txt">Book Now</span>
+                                    <span class="txt">Get an instant Quote</span>
                                 </a>
                             </div>
                         </div>
@@ -366,7 +366,7 @@
                             <p>Wash, dry and fold clothes, change bed linen and put clean items away. Extra help can include wiping doors, handles and light switches, cleaning windows inside and sills, taking out the recycling, and one-off deep cleans.</p>
                             <div class="hc-offer__cta">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
-                                    <span class="txt">Book Now</span>
+                                    <span class="txt">Get an instant Quote</span>
                                 </a>
                             </div>
                         </div>
@@ -530,7 +530,7 @@
             <div class="auto-container">
                 <div class="cta-one__inner">
                     <div class="text-box">
-                        <h2>Need Reliable NDIS Cleaning Support?</h2><br>
+                        <h2>Need Reliable NDIS Cleaning Support?</h2>
                         <p style="color:white">Contact our team today to discuss your NDIS domestic assistance requirements<br> and receive a free quote tailored to your needs.</p>
                     </div>
 
@@ -551,7 +551,7 @@
 
 
         <section class="about-two">
-            <div class="sec-title text-center" style="margin-bottom:80px; z-index: 999;">
+            <div class="sec-title text-center">
                 <div class="sub-title">
 
                 </div>

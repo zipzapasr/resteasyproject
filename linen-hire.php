@@ -269,7 +269,7 @@
                                 make the beds too.</p>
                             <div class="btn-box">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="">
-                                    <span class="txt">Book now</span></a>
+                                    <span class="txt">Get A Free Quote</span></a>
                                 <a style="margin-left:5px" class="thm-btn" href="tel:0429 780 896"><span
                                         class="txt">Call Us</span></a>
                             </div>
@@ -322,7 +322,7 @@
                                     all of those homes can go on the one order.</p>
                                 <div class="hc-offer__cta">
                                     <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
-                                        <span class="txt">Book Now</span>
+                                        <span class="txt">Get an instant Quote</span>
                                     </a>
                                 </div>
                             </div>
@@ -344,7 +344,7 @@
                                     rooms.</p>
                                 <div class="hc-offer__cta">
                                     <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
-                                        <span class="txt">Book Now</span>
+                                        <span class="txt">Get an instant Quote</span>
                                     </a>
                                 </div>
                             </div>
@@ -363,7 +363,7 @@
                                     by.</p>
                                 <div class="hc-offer__cta">
                                     <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
-                                        <span class="txt">Book Now</span>
+                                        <span class="txt">Get an instant Quote</span>
                                     </a>
                                 </div>
                             </div>
@@ -382,7 +382,7 @@
                                     day.</p>
                                 <div class="hc-offer__cta">
                                     <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
-                                        <span class="txt">Book Now</span>
+                                        <span class="txt">Get an instant Quote</span>
                                     </a>
                                 </div>
                             </div>
@@ -557,7 +557,7 @@
             <div class="auto-container">
                 <div class="cta-one__inner">
                     <div class="text-box">
-                        <h2>Book Linen Hire Today</h2><br>
+                        <h2>Book Linen Hire Today</h2>
                         <p style="color:white">Keep your property stocked with fresh, hygienic linen for every guest.
                             Contact our team today to schedule linen hire or request a customized quote.</p>
                     </div>
@@ -582,7 +582,7 @@
         <!--Start FAQs -->
       
 <section class="about-two">
-    <div class="sec-title text-center" style="margin-bottom:80px; z-index: 999;">
+    <div class="sec-title text-center" >
         <div class="sub-title">
 
         </div>

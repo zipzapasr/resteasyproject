@@ -209,7 +209,7 @@
         align-items: center;
         justify-content: space-between;
         cursor: pointer;
-        padding: 14px 0;
+        /* padding: 14px 0; */
         border-bottom: 1px solid rgba(255,255,255,0.1);
     }
     .re-footer__accordion-header .re-footer__section-title { margin: 0; }
@@ -320,7 +320,7 @@
             </div>
 
             <!-- ===== Column 2: Quick Links ===== -->
-            <div class="col-lg-2 col-md-12 mb-4 mb-lg-0">
+            <div class="col-lg-2 col-md-12 mb-lg-0">
                 <div class="re-footer__quick-links-section re-footer__accordion" id="re-footer-quicklinks">
                     <div class="re-footer__accordion-header" onclick="reFooterToggle('re-footer-quicklinks')">
                         <p class="re-footer__section-title">Quick Links</p>
@@ -366,7 +366,7 @@
                             <li><a href="airbnb-cleaning">Airbnb Cleaning</a></li>
                             <li><a href="car-park-cleaning">Car Park Cleaning</a></li>
                             <li><a href="ndis-cleaning-services">NDIS Cleaning</a></li>
-                            <li><a href="house-maintenance">House Maintenance</a></li>
+                            <li><a href="handyman-services">House Maintenance</a></li>
                             <li><a href="locksmith-services">Locksmith</a></li>
                             <li><a href="garden-maintenance-services">Gardening</a></li>
                         </ul>
@@ -381,7 +381,7 @@
                             <li><a href="linen-hire">Linen Hire</a></li>
                             <li><a href="window-cleaning">Window Cleaning</a></li>
                             <li><a href="ndis-cleaning-services">NDIS Cleaning</a></li>
-                            <li><a href="house-maintenance">House Maintenance</a></li>
+                            <li><a href="handyman-services">House Maintenance</a></li>
                             <li><a href="locksmith-services">Locksmith</a></li>
                             <li><a href="garden-maintenance-services">Gardening</a></li>
                         </ul>
@@ -544,17 +544,17 @@ function reFooterToggle(id) {
         </div>
     </div>
 </div>
-<div class="footer-bottom-links-1">
-            <div class="mobile-footer-container row">
-                <div  class="col-sm-5 col link-container call-link">
-                    <a style="color:white" href="tel:0429 780 896">
- CALL US</a>
-                </div>
-                 <div class="col-sm-5 col link-container social-link ">
-                    <a style="color:white" id="footer-mobile-whatsapp" href="" target="_blank" data-bs-toggle="modal" data-bs-target="#exampleModal" > Book Now</a>
-                </div>
-            </div>
-        </div>
+<!-- Floating CTAs: desktop side + mobile full-width sticky bar -->
+<aside class="re-float-cta" aria-label="Quick contact">
+    <a class="re-float-cta__btn re-float-cta__btn--call" href="tel:0429780896">
+        <span class="re-float-cta__icon" aria-hidden="true"><i class="fas fa-mobile-alt"></i></span>
+        <span class="re-float-cta__label">CALL US</span>
+    </a>
+    <a class="re-float-cta__btn re-float-cta__btn--book" href="#" data-bs-toggle="modal" data-bs-target="#exampleModal">
+        <span class="re-float-cta__icon" aria-hidden="true"><i class="far fa-calendar-alt"></i></span>
+        <span class="re-float-cta__label">BOOK NOW</span>
+    </a>
+</aside>
     <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
         <div class="modal-dialog modal-dialog-centered">
             <div class="modal-content">

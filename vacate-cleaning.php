@@ -269,7 +269,7 @@
                             </ul>
                             <div class="btn-box">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="">
-                                    <span class="txt">Book now</span>
+                                    <span class="txt">Get A Free Quote</span>
                                 </a>
                                 <a style="margin-left:5px" class="thm-btn" href="tel:0429 780 896">
                                     <span class="txt">Call Us</span>
@@ -614,7 +614,7 @@
             <div class="auto-container">
                 <div class="cta-one__inner">
                     <div class="text-box">
-                        <h2>Book Your Bond Clean Today</h2><br>
+                        <h2>Book Your Bond Clean Today</h2>
                         <p style="color:white">Leave the property inspection-ready with professional end of lease cleaning across the Mornington Peninsula.<br> Contact our team today to schedule your clean or request a quote.</p>
                     </div>
 

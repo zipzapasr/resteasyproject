@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Professional Window Cleaning Mornington Peninsula</title>
+    <title>Window Cleaning Mornington Peninsula | Streak-Free Results</title>
     <meta name="description"
         content="Professional window cleaning across the Mornington Peninsula for homes and businesses. Streak-free glass, frames, sills, tracks and screens in Mornington, Dromana, Rosebud, Rye and surrounds." />
     <meta name="keywords"
@@ -13,7 +13,7 @@
     <link rel="canonical" href="https://resteasyservices.com.au/window-cleaning" />
 
     <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="Professional Window Cleaning Mornington Peninsula" />
+    <meta property="og:title" content="Window Cleaning Mornington Peninsula | Streak-Free Results" />
     <meta property="og:description"
         content="Professional window cleaning across the Mornington Peninsula for homes and businesses. Streak-free glass, frames, sills, tracks and screens." />
     <meta property="og:type" content="website" />
@@ -24,7 +24,7 @@
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Professional Window Cleaning Mornington Peninsula" />
+    <meta name="twitter:title" content="Window Cleaning Mornington Peninsula | Streak-Free Results" />
     <meta name="twitter:description"
         content="Professional window cleaning in Mornington Peninsula for homes and businesses. Streak-free glass services in Safety Beach, Rosebud, Dromana & more." />
     <meta name="twitter:image" content="https://resteasyservices.com.au/assets/images/resources/main-logo2.png" />
@@ -270,7 +270,7 @@
                             </ul>
                             <div class="btn-box">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="">
-                                    <span class="txt">Book now</span>
+                                    <span class="txt">Get A Free Quote</span>
                                 </a>
                                 <a style="margin-left:5px" class="thm-btn" href="tel:0429 780 896">
                                     <span class="txt">Call Us</span>
@@ -341,7 +341,7 @@
                             <p>Whether you need a one-off clean, seasonal refresh or regular maintenance, the service can be arranged around your property and cleaning schedule.</p>
                             <div class="hc-offer__cta">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
-                                    <span class="txt">Book Now</span>
+                                    <span class="txt">Get an instant Quote</span>
                                 </a>
                             </div>
                         </div>
@@ -358,7 +358,7 @@
                             <p>The service can include accessible glass, frames, sills, tracks and screens where required, with the cleaning approach tailored to the property's size, window types and access requirements.</p>
                             <div class="hc-offer__cta">
                                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
-                                    <span class="txt">Book Now</span>
+                                    <span class="txt">Get an instant Quote</span>
                                 </a>
                             </div>
                         </div>
@@ -584,7 +584,7 @@
             <div class="auto-container">
                 <div class="cta-one__inner">
                     <div class="text-box">
-                        <h2>Book Professional Window Cleaning Today</h2><br>
+                        <h2>Book Professional Window Cleaning Today</h2>
                         <p style="color:white">Keep your windows clean, clear and streak-free with reliable professional window cleaning across the Mornington Peninsula.<br> Contact our team today to schedule your service or request a free quote.</p>
                     </div>
 
@@ -608,7 +608,7 @@
         <!--Start Residential & Rental -->
 
         <section class="about-two">
-            <div class="sec-title text-center" style="margin-bottom:80px; z-index: 999;">
+            <div class="sec-title text-center" >
                 <div class="sub-title">
 
                 </div>

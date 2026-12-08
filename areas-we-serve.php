@@ -835,7 +835,7 @@ function render_suburb_chip($name, $suburb_pages) {
                     <a class="aws-svc" href="pressure-washing"><i class="fas fa-shower"></i><strong>Pressure Washing</strong></a>
                     <a class="aws-svc" href="garden-maintenance-services"><i class="fas fa-leaf"></i><strong>Gardening Services</strong></a>
                     <a class="aws-svc" href="linen-hire"><i class="fas fa-bed"></i><strong>Linen Hire</strong></a>
-                    <a class="aws-svc" href="house-maintenance"><i class="fas fa-tools"></i><strong>House Maintenance</strong></a>
+                    <a class="aws-svc" href="handyman-services"><i class="fas fa-tools"></i><strong>House Maintenance</strong></a>
                     <a class="aws-svc" href="locksmith-services"><i class="fas fa-lock"></i><strong>Locksmith Services</strong></a>
                     <a class="aws-svc" href="ndis-cleaning-services"><i class="fas fa-hands-helping"></i><strong>NDIS Cleaning</strong></a>
                     <a class="aws-svc" href="car-park-cleaning"><i class="fas fa-parking"></i><strong>Car Park Cleaning</strong></a>

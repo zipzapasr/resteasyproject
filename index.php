@@ -75,7 +75,7 @@
                     "itemListElement": [
                         { "@type": "ListItem", "position": 1, "item": { "@type": "Service", "name": "House cleaning", "url": "https://resteasyservices.com.au/house-cleaning" } },
                         { "@type": "ListItem", "position": 2, "item": { "@type": "Service", "name": "Linen hire", "url": "https://resteasyservices.com.au/linen-hire" } },
-                        { "@type": "ListItem", "position": 3, "item": { "@type": "Service", "name": "House Maintenance", "url": "https://resteasyservices.com.au/house-maintenance" } },
+                        { "@type": "ListItem", "position": 3, "item": { "@type": "Service", "name": "House Maintenance", "url": "https://resteasyservices.com.au/handyman-services" } },
                         { "@type": "ListItem", "position": 4, "item": { "@type": "Service", "name": "Garden maintenance", "url": "https://resteasyservices.com.au/garden-maintenance-services" } },
                         { "@type": "ListItem", "position": 5, "item": { "@type": "Service", "name": "NDIS cleaning", "url": "https://resteasyservices.com.au/ndis-cleaning-services" } },
                         { "@type": "ListItem", "position": 6, "item": { "@type": "Service", "name": "Locksmith", "url": "https://resteasyservices.com.au/locksmith-services" } },
@@ -234,7 +234,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <div class="btn-box">
 
                                     <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="">
-                                        <span class="txt">Book now</span>
+                                        <span class="txt">Get A Free Quote</span>
                                     </a>
                                     <a style="margin-left:5px" class="thm-btn" href="tel:0429 780 896">
                                         <span class="txt">Call Us</span>
@@ -281,7 +281,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <div class="btn-box">
 
                                     <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="">
-                                        <span class="txt">Book now</span>
+                                        <span class="txt">Get A Free Quote</span>
                                     </a>
                                     <a style="margin-left:5px" class="thm-btn" href="tel:0429 780 896">
                                         <span class="txt">Call Us</span>
@@ -325,7 +325,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <div class="btn-box">
 
                                     <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="">
-                                        <span class="txt">Book now</span>
+                                        <span class="txt">Get A Free Quote</span>
                                     </a>
                                     <a style="margin-left:5px" class="thm-btn" href="tel:0429 780 896">
                                         <span class="txt">Call Us</span>
@@ -370,7 +370,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <div class="btn-box">
 
                                     <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="">
-                                        <span class="txt">Book now</span>
+                                        <span class="txt">Get A Free Quote</span>
                                     </a>
                                     <a style="margin-left:5px" class="thm-btn" href="tel:0429 780 896">
                                         <span class="txt">Call Us</span>
@@ -415,7 +415,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <div class="btn-box">
 
                                     <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="">
-                                        <span class="txt">Book now</span>
+                                        <span class="txt">Get A Free Quote</span>
                                     </a>
                                     <a style="margin-left:5px" class="thm-btn" href="tel:0429 780 896">
                                         <span class="txt">Call Us</span>
@@ -460,7 +460,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <div class="btn-box">
 
                                     <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="">
-                                        <span class="txt">Book now</span>
+                                        <span class="txt">Get A Free Quote</span>
                                     </a>
                                     <a style="margin-left:5px" class="thm-btn" href="tel:0429 780 896">
                                         <span class="txt">Call Us</span>
@@ -713,12 +713,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <div class="feature-three__single-icon">
                                 <span class="icon-oosouji"></span>
                             </div>
-                            <h2><a href="house-maintenance">House Maintenance Services</a></h2>
+                            <h2><a href="handyman-services">House Maintenance Services</a></h2>
                             <div class="border-box"></div>
                             <p>Loose handles, broken fixtures, minor repairs — small issues can become bigger problems.
                                 We help keep your property functional, safe, and looking its best.</p>
                             <div class="btn-box">
-                                <a href="house-maintenance">View more <span class="icon-right"></span></a>
+                                <a href="handyman-services">View more <span class="icon-right"></span></a>
                             </div>
                         </div>
                     </div>
@@ -1056,7 +1056,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <br />
                     <div class="btn-box">
                         <a class="thm-btn" href="#" data-bs-toggle="modal" data-bs-target="#exampleModal">
-                            <span class="txt">Book Now</span>
+                            <span class="txt">Get an instant Quote</span>
                         </a>
                         <a class="thm-btn" href="tel:0429780896">
                             <span class="txt">Call Us</span>

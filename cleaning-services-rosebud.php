@@ -264,7 +264,7 @@
               <br>
               <div class="btn-box">
                 <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="">
-                  <span class="txt">Book now</span>
+                  <span class="txt">Get A Free Quote</span>
                 </a>
                 <a style="margin-left:5px" class="thm-btn" href="tel:0429 780 896">
                   <span class="txt">Call Us</span>
@@ -465,7 +465,7 @@
               <!-- Pressure Washing -->
               <div class="blog-one__single__content">
                 <h3 class="location-text">
-                  <a href="house-maintenance">Home Maintenance</a>
+                  <a href="handyman-services">Home Maintenance</a>
                 </h3>
                 <br>
                 <p>Minor repairs and general upkeep alongside the cleaning. Good for holiday homes, where small jobs pile up unnoticed between visits.</p>
@@ -642,6 +642,25 @@
         </div>
       </div>
     </section>
+    <section class="loc-mid-cta">
+      <div class="container">
+        <div class="loc-mid-cta__inner">
+          <div class="loc-mid-cta__copy">
+            <h2>Need a cleaner in Rosebud?</h2>
+            <p>Tell us what you need, from a regular house clean to a full holiday-rental turnover, and we’ll get a clear quote back to you.</p>
+          </div>
+          <div class="btn-box loc-mid-cta__btns">
+            <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
+              <span class="txt">Get an instant Quote</span>
+            </a>
+            <a class="thm-btn" href="tel:0429780896">
+              <span class="txt">Call Us</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
 
     <!--Start CTA  -->
     <section class="cta-one">
@@ -649,13 +668,16 @@
       <div class="auto-container">
         <div class="cta-one__inner">
           <div class="text-box">
-            <h2>Book Professional Cleaning Today</h2>
+            <h2>Book Professional Cleaning in Rosebud Today</h2>
           
             <p style="color:white">Keep your property fresh, hygienic, and perfectly maintained with reliable professional cleaning services. Contact our team today to schedule your cleaning service or request a customised quote.</p>
           </div>
           <div class="btn-box">
-            <a class="thm-btn" href="contact.php">
-              <span class="txt">Contact Us +</span>
+            <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
+              <span class="txt">Get A Free Quote</span>
+            </a>
+            <a class="thm-btn" href="tel:0429780896" style="margin-left:5px">
+              <span class="txt">Call Us</span>
             </a>
           </div>
         </div>
@@ -801,6 +823,25 @@
       </div>
     </section>
     <!--End  Residential & Rental -->
+    <section class="loc-mid-cta loc-mid-cta--after-faq">
+      <div class="container">
+        <div class="loc-mid-cta__inner">
+          <div class="loc-mid-cta__copy">
+            <h2>Ready to book cleaning in Rosebud?</h2>
+            <p>Call 0429 780 896 or send a quick booking request and we’ll help you lock in a time that suits.</p>
+          </div>
+          <div class="btn-box loc-mid-cta__btns">
+            <a class="thm-btn" data-bs-toggle="modal" data-bs-target="#exampleModal" href="#">
+              <span class="txt">Get A Free Quote</span>
+            </a>
+            <a class="thm-btn" href="tel:0429780896">
+              <span class="txt">Call Us</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!--Start Footer One --> <?php include "includes/footer.php"; ?>
     <!--End Footer One-->
   </div>
