@@ -575,6 +575,7 @@ function reFooterToggle(id) {
                             method="POST" target="gform_hidden_iframe_modal" class="comment-one__form"
                             data-google-form="1"
                             data-enquiry-email-url="<?php echo htmlspecialchars($resteasyEnquiryEmailUrl, ENT_QUOTES, 'UTF-8'); ?>"
+                            data-page-url-entry="<?php echo htmlspecialchars($googleForm['fields']['url'] ?? '', ENT_QUOTES, 'UTF-8'); ?>"
                             autocomplete="off">
                             <div class="row">
                                 <div class="col-xl-6 col-lg-12">
@@ -637,6 +638,11 @@ function reFooterToggle(id) {
                                     </div>
                                     <br>
 
+                                    <?php if (!empty($googleForm['fields']['url'])): ?>
+                                    <input type="hidden"
+                                        name="<?php echo htmlspecialchars($googleForm['fields']['url'], ENT_QUOTES, 'UTF-8'); ?>"
+                                        data-enquiry-field="page_url" value="">
+                                    <?php endif; ?>
                                     <input type="hidden" name="fvv" value="1">
                                     <input type="hidden" name="fbzx"
                                         value="<?php echo htmlspecialchars($googleForm['fbzx'], ENT_QUOTES, 'UTF-8'); ?>">

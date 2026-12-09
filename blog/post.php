@@ -86,6 +86,7 @@ $googleForm = $resteasyGoogleForm;
                           class="comment-one__form blog-sidebar__form"
                           data-google-form="1"
                           data-enquiry-email-url="<?= htmlspecialchars($resteasyEnquiryEmailUrl, ENT_QUOTES, 'UTF-8') ?>"
+                          data-page-url-entry="<?= htmlspecialchars($googleForm['fields']['url'] ?? '', ENT_QUOTES, 'UTF-8') ?>"
                           autocomplete="on">
                         <div class="comment-form__input-box">
                             <input type="text" placeholder="Full name *"
@@ -112,6 +113,11 @@ $googleForm = $resteasyGoogleForm;
                                       name="<?= htmlspecialchars($googleForm['fields']['message'], ENT_QUOTES, 'UTF-8') ?>"
                                       data-enquiry-field="message" rows="4"></textarea>
                         </div>
+                        <?php if (!empty($googleForm['fields']['url'])): ?>
+                        <input type="hidden"
+                               name="<?= htmlspecialchars($googleForm['fields']['url'], ENT_QUOTES, 'UTF-8') ?>"
+                               data-enquiry-field="page_url" value="">
+                        <?php endif; ?>
                         <input type="hidden" name="fvv" value="1">
                         <input type="hidden" name="fbzx" value="<?= htmlspecialchars($googleForm['fbzx'], ENT_QUOTES, 'UTF-8') ?>">
                         <input type="hidden" name="pageHistory" value="0">

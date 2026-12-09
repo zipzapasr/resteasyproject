@@ -16,6 +16,9 @@ $resteasyGoogleForm = array(
         'suburb' => 'entry.1778987614',
         'service' => 'entry.814260044',
         'message' => 'entry.230954203',
+        // Set after adding a Short answer question titled "Url" on the Google Form.
+        // Prefilled link will look like: ...?entry.XXXXXXXX=https://...
+        'url' => '',
     ),
 );
 $resteasyEnquiryEmailUrl = '/assets/inc/sendemail.php';

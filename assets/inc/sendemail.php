@@ -36,6 +36,10 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
     $service = isset($_POST['service']) ? trim($_POST['service']) : '';
     $subject = isset($_POST['subject']) ? trim($_POST['subject']) : '';
     $message = isset($_POST['message']) ? trim($_POST['message']) : '';
+    $pageUrl = isset($_POST['page_url']) ? trim($_POST['page_url']) : '';
+    if ($pageUrl === '' && !empty($_SERVER['HTTP_REFERER'])) {
+        $pageUrl = trim((string) $_SERVER['HTTP_REFERER']);
+    }
     
     // Validation
     if (empty($name)) {
@@ -112,6 +116,10 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
                     <div class='label'>Message:</div>
                     <div class='value'>" . nl2br(htmlspecialchars($message ?: 'Not provided')) . "</div>
                 </div>
+                <div class='field'>
+                    <div class='label'>Page URL:</div>
+                    <div class='value'>" . htmlspecialchars($pageUrl ?: 'Not provided') . "</div>
+                </div>
             </div>
             <div class='footer'>
                 This enquiry was submitted from the Rest Easy Services website.
@@ -136,7 +144,8 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
         'suburb' => $suburb,
         'service' => $service,
         'subject' => $subject,
-        'message' => $message
+        'message' => $message,
+        'page_url' => $pageUrl
     )) . "\n";
     $saved = @file_put_contents($submissionsFile, $entry, FILE_APPEND | LOCK_EX);
 

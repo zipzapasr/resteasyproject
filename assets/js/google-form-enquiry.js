@@ -1,7 +1,39 @@
 /**
  * When a Google Form is submitted (spreadsheet), also send a detailed enquiry email.
+ * Also injects the current page URL into the Google Form "Url" field when configured.
  */
 (function () {
+    function currentPageUrl() {
+        try {
+            return window.location.href || '';
+        } catch (e) {
+            return '';
+        }
+    }
+
+    function ensurePageUrlField(form) {
+        var entry = (form.getAttribute('data-page-url-entry') || '').trim();
+        if (!entry) return null;
+
+        var input = form.querySelector('input[data-enquiry-field="page_url"]');
+        if (!input) {
+            input = form.querySelector('input[name="' + entry.replace(/"/g, '\\"') + '"]');
+        }
+        if (!input) {
+            input = document.createElement('input');
+            input.type = 'hidden';
+            input.name = entry;
+            input.setAttribute('data-enquiry-field', 'page_url');
+            form.appendChild(input);
+        } else {
+            input.name = entry;
+            input.type = 'hidden';
+            input.setAttribute('data-enquiry-field', 'page_url');
+        }
+        input.value = currentPageUrl();
+        return input;
+    }
+
     function collectEnquiry(form) {
         var data = { subject: 'New Enquiry from Website' };
         form.querySelectorAll('[data-enquiry-field]').forEach(function (el) {
@@ -9,6 +41,7 @@
             if (!key) return;
             data[key] = (el.value || '').trim();
         });
+        data.page_url = currentPageUrl();
         if (data.service) {
             data.subject = 'Website Enquiry: ' + data.service;
         }
@@ -53,7 +86,24 @@
         if (form.dataset.enquiryEmailBound === '1') return;
         form.dataset.enquiryEmailBound = '1';
 
+        ensurePageUrlField(form);
+
         form.addEventListener('submit', function () {
+            ensurePageUrlField(form);
+
+            // Until Google Form has a dedicated Url question/entry ID,
+            // append the page URL into the message so it still appears in the sheet.
+            var pageUrl = currentPageUrl();
+            var msgEl = form.querySelector('[data-enquiry-field="message"]');
+            if (msgEl && pageUrl) {
+                var current = (msgEl.value || '').trim();
+                if (current.indexOf('Page URL:') === -1) {
+                    msgEl.value = current
+                        ? (current + '\n\nPage URL: ' + pageUrl)
+                        : ('Page URL: ' + pageUrl);
+                }
+            }
+
             var enquiry = collectEnquiry(form);
             sendEnquiryEmail(form, enquiry);
             prependServiceToMessage(form);
